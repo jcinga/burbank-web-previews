@@ -47,6 +47,7 @@
     if (C.preferredWindows) return C.preferredWindows.map(function (w, i) { return 'w' + i; });
     for (var t = parseHM(h[0]); t + step <= parseHM(h[1]); t += step) {
       if (isToday && t <= nowMins + 30) continue;
+      if (C.breaks && C.breaks[d.getDay()]) { var bk = C.breaks[d.getDay()]; if (t < parseHM(bk[1]) && t + step > parseHM(bk[0])) continue; }
       out.push(t);
     }
     return out;
