@@ -24,6 +24,7 @@
   }
 
   function parseHM(s) { var p = String(s).split(':'); return (+p[0]) * 60 + (+(p[1] || 0)); }
+  function slotText(v) { return typeof v === 'string' && v.charAt(0) === 'w' ? (C.preferredWindows[+v.slice(1)] || v) : fmtTime(v); }
   function fmtTime(min) { var h = Math.floor(min / 60), m = min % 60, ap = h >= 12 ? 'PM' : 'AM', hh = h % 12 || 12; return hh + ':' + (m < 10 ? '0' : '') + m + ' ' + ap; }
   function nowLA() {
     try {
@@ -43,6 +44,7 @@
   function slotsFor(d, isToday, nowMins) {
     var h = hoursFor(d); if (!h) return [];
     var step = C.slotMinutes || 30, out = [];
+    if (C.preferredWindows) return C.preferredWindows.map(function (w, i) { return 'w' + i; });
     for (var t = parseHM(h[0]); t + step <= parseHM(h[1]); t += step) {
       if (isToday && t <= nowMins + 30) continue;
       out.push(t);
@@ -63,7 +65,7 @@
   /* ---------- DOM ---------- */
   var root = el('div', 'db-root'); root.id = 'db-root';
   root.setAttribute('data-mode', C.mode === 'dark' ? 'dark' : 'light');
-  var col = { accent: C.accent, accentHover: C.accentHover, onAccent: C.onAccent, surface: C.surface, text: C.text, muted: C.muted, tint: C.tint, border: C.border, bg: C.bg, headBg: C.headBg, headText: C.headText };
+  var col = { accent: C.accent, accentHover: C.accentHover, onAccent: C.onAccent, surface: C.surface, text: C.text, muted: C.muted, tint: C.tint, border: C.border, bg: C.bg, headBg: C.headBg, headText: C.headText, accentText: C.accentText };
   for (var k in col) if (col[k]) root.style.setProperty('--db-' + k.replace(/[A-Z]/g, function (c) { return '-' + c.toLowerCase(); }), col[k]);
   if (C.fontBody) root.style.setProperty('--db-font', C.fontBody);
   if (C.fontHead) root.style.setProperty('--db-font-head', C.fontHead);
@@ -76,6 +78,7 @@
   var title = el('div', 'db-title', C.name); title.id = 'db-title';
   hl.appendChild(title); hl.appendChild(el('span', 'db-badge', C.badge || 'Interactive Booking Demo'));
   var x = el('button', 'db-x', '\u00d7'); x.type = 'button'; x.setAttribute('aria-label', 'Close booking');
+  if (C.closeLabel) x.setAttribute('aria-label', C.closeLabel);
   head.appendChild(hl); head.appendChild(x);
 
   var body = el('div', 'db-body');
@@ -106,12 +109,12 @@
     b.addEventListener('click', function () { state.visit = v; refresh(); });
     vt.appendChild(b);
   });
-  var vtRow = el('div', 'db-vtrow'); vtRow.appendChild(el('span', 'db-lbl', 'Visit type')); vtRow.appendChild(vt);
+  var vtRow = el('div', 'db-vtrow'); vtRow.appendChild(el('span', 'db-lbl', C.visitLabel || 'Visit type')); vtRow.appendChild(vt);
   s1.appendChild(vtRow);
   if (C.visitNote) s1.appendChild(el('p', 'db-note', C.visitNote));
 
   /* Step 2 */
-  var s2 = section(2, 'Pick a date & time');
+  var s2 = section(2, C.dateLabel || 'Pick a date & time');
   var dates = el('div', 'db-dates'); dates.setAttribute('role', 'radiogroup'); dates.setAttribute('aria-label', 'Date');
   var slots = el('div', 'db-slots');
   var days = [];
@@ -135,11 +138,11 @@
     var n = nowLA(), list = slotsFor(state.day.d, sameDay(state.day.d, n.d), n.mins);
     var groups = [['Morning', function (t) { return t < 12 * 60; }], ['Midday', function (t) { return t >= 12 * 60 && t < 14 * 60; }], ['Afternoon', function (t) { return t >= 14 * 60 && t < 17 * 60; }], ['Evening', function (t) { return t >= 17 * 60; }]];
     groups.forEach(function (g) {
-      var items = list.filter(g[1]); if (!items.length) return;
-      var w = el('div', 'db-sg'); w.appendChild(el('div', 'db-sgt', g[0]));
+      var items = C.preferredWindows ? (g[0] === 'Morning' ? list : []) : list.filter(g[1]); if (!items.length) return;
+      var w = el('div', 'db-sg'); if (!C.preferredWindows) w.appendChild(el('div', 'db-sgt', g[0]));
       var row = el('div', 'db-sgr');
       items.forEach(function (t) {
-        var b = el('button', 'db-slot', fmtTime(t)); b.type = 'button'; b.dataset.t = String(t);
+        var b = el('button', 'db-slot', slotText(t)); b.type = 'button'; b.dataset.t = String(t);
         b.addEventListener('click', function () { state.slot = t; refresh(); });
         row.appendChild(b);
       });
@@ -150,7 +153,7 @@
   if (C.hoursNote) s2.appendChild(el('p', 'db-note', C.hoursNote));
 
   /* Step 3 */
-  var s3 = section(3, 'Your details');
+  var s3 = section(3, C.detailsLabel || 'Your details');
   var grid = el('div', 'db-grid');
   function field(label, name, type, req, ph, ac) {
     var w = el('label', 'db-field'); var l = el('span', 'db-lbl', label + (req ? '' : ' (optional)'));
@@ -176,13 +179,13 @@
   var done = el('div', 'db-done'); done.hidden = true;
   var chk = el('div', 'db-check'); chk.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   done.appendChild(chk);
-  done.appendChild(el('h3', 'db-done-h', 'Request received (demo)'));
+  done.appendChild(el('h3', 'db-done-h', C.confirmHeading || 'Request received (demo)'));
   done.appendChild(el('p', 'db-done-s', 'Here\u2019s what your ' + (C.customerWord || 'patient') + '\u2019s request summary would look like:'));
   var card = el('dl', 'db-card'); done.appendChild(card);
   var call = el('div', 'db-callout', C.demoCallout || 'Interactive demo preview \u2014 no real appointment was booked and nothing was sent. On your live site, requests go straight to your email or phone by text (or sync with your booking calendar) and send the patient an automatic confirmation.');
   done.appendChild(call);
   var dAct = el('div', 'db-dact');
-  var again = el('button', 'db-again', 'Try Another Slot'); again.type = 'button';
+  var again = el('button', 'db-again', C.againLabel || 'Try Another Slot'); again.type = 'button';
   var closeB = el('button', 'db-doneb', 'Done'); closeB.type = 'button';
   dAct.appendChild(again); dAct.appendChild(closeB); done.appendChild(dAct);
 
@@ -195,11 +198,11 @@
     Array.prototype.forEach.call(svcWrap.children, function (b) { var on = b.dataset.value === state.service; b.classList.toggle('db-on', on); b.setAttribute('aria-checked', String(on)); });
     Array.prototype.forEach.call(vt.children, function (b) { var on = b.dataset.value === state.visit; b.classList.toggle('db-on', on); b.setAttribute('aria-checked', String(on)); });
     Array.prototype.forEach.call(dates.children, function (b) { var o = days[+b.dataset.i]; var on = !!(state.day && o && sameDay(o.d, state.day.d)); b.classList.toggle('db-on', on); b.setAttribute('aria-checked', String(on)); });
-    Array.prototype.forEach.call(slots.querySelectorAll('.db-slot'), function (b) { b.classList.toggle('db-on', +b.dataset.t === state.slot); });
+    Array.prototype.forEach.call(slots.querySelectorAll('.db-slot'), function (b) { b.classList.toggle('db-on', b.dataset.t === String(state.slot)); });
     var parts = [];
     if (state.service) parts.push(state.service);
-    if (state.day && state.slot != null) parts.push(DAY[state.day.d.getDay()].slice(0, 3) + ' ' + MON[state.day.d.getMonth()] + ' ' + state.day.d.getDate() + ' \u00b7 ' + fmtTime(state.slot));
-    summary.textContent = parts.length ? parts.join('  \u2022  ') : 'Select a service, date and time';
+    if (state.day && state.slot != null) parts.push(DAY[state.day.d.getDay()].slice(0, 3) + ' ' + MON[state.day.d.getMonth()] + ' ' + state.day.d.getDate() + ' \u00b7 ' + slotText(state.slot));
+    summary.textContent = parts.length ? parts.join('  \u2022  ') : (C.summaryPlaceholder || 'Select a service, date and time');
     summary.classList.toggle('db-sel-empty', !parts.length);
   }
 
@@ -213,8 +216,8 @@
   formView.addEventListener('submit', function (e) {
     e.preventDefault();
     var missing = [];
-    if (!state.service) missing.push('a service');
-    if (!state.day || state.slot == null) missing.push('a date and time');
+    if (!state.service) missing.push(C.missingService || 'a service');
+    if (!state.day || state.slot == null) missing.push(C.missingTime || 'a date and time');
     var nm = fName.value.trim(), ph = fPhone.value.trim();
     if (!nm) missing.push('your name');
     if (ph.replace(/\D/g, '').length < 7) missing.push('a valid phone number');
@@ -226,7 +229,7 @@
     }
     err.textContent = '';
     card.innerHTML = '';
-    [['Service', state.service], ['Visit type', state.visit], ['Date & time', dateLong(state.day.d) + ' at ' + fmtTime(state.slot)], ['Name', nm], ['Phone', ph]].concat(fEmail.value.trim() ? [['Email', fEmail.value.trim()]] : []).concat(fNotes.value.trim() ? [['Notes', fNotes.value.trim()]] : []).forEach(function (r) {
+    [[C.serviceRowLabel || 'Service', state.service], [C.visitLabel || 'Visit type', state.visit], [C.preferredWindows ? (C.dateRowLabel || 'Preferred day & time') : 'Date & time', dateLong(state.day.d) + (C.preferredWindows ? ' \u00b7 ' : ' at ') + slotText(state.slot)], ['Name', nm], ['Phone', ph]].concat(fEmail.value.trim() ? [['Email', fEmail.value.trim()]] : []).concat(fNotes.value.trim() ? [['Notes', fNotes.value.trim()]] : []).forEach(function (r) {
       card.appendChild(el('dt', '', r[0])); card.appendChild(el('dd', '', r[1]));
     });
     formView.hidden = true; done.hidden = false; body.scrollTop = 0;

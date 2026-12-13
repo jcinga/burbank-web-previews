@@ -91,3 +91,10 @@ position:fixed;inset:0;z-index:2147483100;font:15px/1.5 var(--db-font);color:var
 }
 @media(max-width:380px){.db-svcs{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.db-root *,.db-root{transition:none!important;animation:none!important}}
+/* Optional per-site polish (only applies when the page config sets these colors) */
+.db-root .db-svc.db-on .db-svc-n{color:var(--db-accent-text,var(--db-accent))}
+.db-root .db-again{color:var(--db-accent-text,var(--db-accent))}
+.db-root[data-mode=dark] .db-err{color:#ff8a80}
+.db-root[data-mode=dark] .db-backdrop{background:rgba(0,0,0,.66)}
+.db-root[data-mode=dark] .db-modal{border:1px solid var(--db-border)}
+.db-vt{flex-wrap:wrap}
