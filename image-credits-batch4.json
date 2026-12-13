@@ -1,0 +1,75 @@
+{
+ "good-lock-and-key": [
+  {
+   "file": "assets/good-lock-and-key-photo.jpg",
+   "what": "Silver door handle and deadbolt with a bunch of keys hanging from it",
+   "photographer": "Alena Darmel",
+   "source": "https://www.pexels.com/photo/keys-inserted-in-the-lock-of-a-door-7641991/",
+   "license": "Pexels License (free to use)"
+  }
+ ],
+ "golden-state-lock": [
+  {
+   "file": "assets/golden-state-lock-photo.jpg",
+   "what": "Ring of metal keys on a dark surface",
+   "photographer": "George Becker",
+   "source": "https://www.pexels.com/photo/114741/",
+   "license": "Pexels License (free to use)"
+  }
+ ],
+ "valley-auto-repair": [
+  {
+   "file": "assets/valley-auto-repair-photo.jpg",
+   "what": "Brake caliper and rotor close-up",
+   "photographer": "Erik Mclean",
+   "source": "https://www.pexels.com/photo/34277926/",
+   "license": "Pexels License (free to use)"
+  },
+  {
+   "file": "assets/valley-auto-repair-photo2.jpg",
+   "what": "Drilled and slotted brake disc on dark background",
+   "photographer": "Jae Park",
+   "source": "https://www.pexels.com/photo/4022543/",
+   "license": "Pexels License (free to use)"
+  }
+ ],
+ "dorys-hair-design": [
+  {
+   "file": "assets/dorys-hair-design-photo.jpg",
+   "what": "Pearl hair accessories next to a gold frame",
+   "photographer": "Nataliya Vaitkevich",
+   "source": "https://www.pexels.com/photo/8100400/",
+   "license": "Pexels License (free to use)"
+  }
+ ],
+ "the-dalina-way": [
+  {
+   "file": "assets/the-dalina-way-model.jpg",
+   "what": "Back view of a woman with long wavy blonde hair (stock model, not Dalina/client)",
+   "photographer": "Fernanda Neitzel",
+   "source": "https://www.pexels.com/photo/long-wavy-blonde-hair-against-neutral-background-34606770/",
+   "license": "Pexels License (free to use)"
+  },
+  {
+   "file": "assets/the-dalina-way-model2.jpg",
+   "what": "Portrait of young woman with long brown hair (stock model, not Dalina/client)",
+   "photographer": "Michael Obstoj",
+   "source": "https://www.pexels.com/photo/portrait-of-a-smiling-woman-with-long-brown-hair-31853088/",
+   "license": "Pexels License (free to use)"
+  }
+ ],
+ "half-baked-co": [
+  {
+   "file": "assets/half-baked-co-*.jpg (cake, food1, cupcake, croissants)",
+   "what": "Food photos from the business's own website halfbaked.co (Jerry approved use)",
+   "source": "https://www.halfbaked.co/"
+  }
+ ],
+ "sweet-butter-kitchen": [
+  {
+   "file": "assets/sweet-butter-kitchen-*.jpg (pancakes, burrito, sandwich, latte, catering, picnic)",
+   "what": "Food photos from the business's own website sweetbutterkitchen.com (Jerry approved use)",
+   "source": "https://www.sweetbutterkitchen.com/"
+  }
+ ]
+}
