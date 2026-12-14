@@ -1,0 +1,253 @@
+{
+ "campbells-automotive": [
+  {
+   "file": "assets/campbells-automotive-sign.jpg",
+   "what": "Campbell's Automotive Repair sign",
+   "by": "Campbell's own photo from campbellsautomotive.com",
+   "source": "https://campbellsautomotive.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/campbells-automotive-bay.jpg",
+   "what": "Service bay with a car on the lift",
+   "by": "Campbell's own photo from campbellsautomotive.com",
+   "source": "https://campbellsautomotive.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/campbells-automotive-engine.jpg",
+   "what": "Stock photo of a generic car engine bay (not this shop)",
+   "by": "Cemrecan Yurtman",
+   "source": "https://www.pexels.com/photo/close-up-of-the-engine-bay-of-a-car-24819303/",
+   "license": "Pexels License"
+  }
+ ],
+ "gregs-tune-up": [
+  {
+   "file": "assets/gregs-tune-up-engine.jpg",
+   "what": "Stock photo of a generic car engine (not this shop)",
+   "by": "Joaquin Delgado",
+   "source": "https://www.pexels.com/photo/close-up-of-car-engine-and-parts-19963425/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/gregs-tune-up-wrenches.jpg",
+   "what": "Stock photo of wrenches on a pegboard (not this shop)",
+   "by": "Ayub Abdul Rahman",
+   "source": "https://www.pexels.com/photo/set-of-wrenches-14637832/",
+   "license": "Pexels License"
+  }
+ ],
+ "union-bakery": [
+  {
+   "file": "assets/union-bakery-loaves.jpg",
+   "what": "Stock photo of bread loaves (not Union Bakery's bread)",
+   "by": "Umar Aliyu",
+   "source": "https://www.pexels.com/photo/freshly-baked-bread-loaves-in-warm-bakery-setting-33387837/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/union-bakery-pastry.jpg",
+   "what": "Stock photo of pastries (not Union Bakery's)",
+   "by": "Inti Tupac Liberman",
+   "source": "https://www.pexels.com/photo/close-up-of-pastries-5373220/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/union-bakery-case.jpg",
+   "what": "Stock photo of assorted pastries (not Union Bakery's)",
+   "by": "Richard L",
+   "source": "https://www.pexels.com/photo/assorted-freshly-baked-pastries-in-a-bakery-display-32846791/",
+   "license": "Pexels License"
+  }
+ ],
+ "tonys-deli": [
+  {
+   "file": "assets/tonys-deli-sandwich.jpg",
+   "what": "Sandwich on red-check paper",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/menu",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/tonys-deli-sub.jpg",
+   "what": "Sub sandwich",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/tonys-deli-cobb.jpg",
+   "what": "Cobb salad",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/tonys-deli-cookies.jpg",
+   "what": "Chocolate chip cookies",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/menu",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/tonys-deli-lasagna.jpg",
+   "what": "Pasta plate",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/tonys-deli-bowl.jpg",
+   "what": "Salad bowl",
+   "by": "Tony's own photo from tonysdelicafe.dudasites.com",
+   "source": "https://tonysdelicafe.dudasites.com/menu",
+   "license": "the business's own photo"
+  }
+ ],
+ "charlies-sewer": [
+  {
+   "file": "assets/charlies-sewer-pipes.jpg",
+   "what": "Stock photo of copper pipes (not this company's work)",
+   "by": "Magda Ehlers",
+   "source": "https://www.pexels.com/photo/copper-pipes-on-black-background-3721272/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/charlies-sewer-fitting.jpg",
+   "what": "Stock photo of a brass pipe fitting",
+   "by": "Nic Wood",
+   "source": "https://www.pexels.com/photo/plumbing-fittings-28178447/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/charlies-sewer-wrench.jpg",
+   "what": "Stock photo of a red pipe wrench",
+   "by": "Vural Yavas",
+   "source": "https://www.pexels.com/photo/vintage-red-pipe-wrench-on-black-background-35869441/",
+   "license": "Pexels License"
+  }
+ ],
+ "dylan-keith-salon": [
+  {
+   "file": "assets/dylan-keith-salon-scissors.jpg",
+   "what": "Stock photo of hair scissors, comb and brushes (not this salon)",
+   "by": "Nataliya Vaitkevich",
+   "source": "https://www.pexels.com/photo/black-handled-scissors-beside-stainless-steel-scissors-8468129/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/dylan-keith-salon-mirror.jpg",
+   "what": "Stock photo of a gold mirror and styling products (not this salon)",
+   "by": "Ron Lach",
+   "source": "https://www.pexels.com/photo/hairdresser-tools-and-cosmetics-10317444/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/dylan-keith-salon-tools.jpg",
+   "what": "Stock photo of hairdressing tools",
+   "by": "RDNE Stock project",
+   "source": "https://www.pexels.com/photo/tools-at-barbershop-7697711/",
+   "license": "Pexels License"
+  }
+ ],
+ "square-deal-barbershop": [
+  {
+   "file": "assets/square-deal-barbershop-chair.jpg",
+   "what": "Barber chair inside the shop",
+   "by": "Square Deal's own photo from squaredealbarber.com",
+   "source": "https://squaredealbarber.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/square-deal-barbershop-front.jpg",
+   "what": "Shop storefront",
+   "by": "Square Deal's own photo from squaredealbarber.com",
+   "source": "https://squaredealbarber.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/square-deal-barbershop-sign.jpg",
+   "what": "Square Deal sign",
+   "by": "Square Deal's own photo from squaredealbarber.com",
+   "source": "https://squaredealbarber.com/",
+   "license": "the business's own photo"
+  },
+  {
+   "file": "assets/square-deal-barbershop-night.jpg",
+   "what": "Storefront at night",
+   "by": "Square Deal's own photo from squaredealbarber.com",
+   "source": "https://squaredealbarber.com/",
+   "license": "the business's own photo"
+  }
+ ],
+ "ocean-view-tailor": [
+  {
+   "file": "assets/ocean-view-tailor-flatlay.jpg",
+   "what": "Stock photo of thread spools, tape measure and sewing supplies (not this shop)",
+   "by": "Jahra Tasfia Reza",
+   "source": "https://www.pexels.com/photo/sewing-essentials-on-wooden-table-flat-lay-39053511/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/ocean-view-tailor-spools.jpg",
+   "what": "Stock photo of thread spools and a tape measure",
+   "by": "Kafeel Ahmed",
+   "source": "https://www.pexels.com/photo/sewing-reel-of-yarn-placed-between-measuring-tape-and-wicker-ball-5591342/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/ocean-view-tailor-machine.jpg",
+   "what": "Stock photo of a sewing machine needle (not this shop)",
+   "by": "Kemal Berkay Dogan",
+   "source": "https://www.pexels.com/photo/close-up-shot-of-a-sewing-machine-15125919/",
+   "license": "Pexels License"
+  }
+ ],
+ "france-cafe": [
+  {
+   "file": "assets/france-cafe-breads.jpg",
+   "what": "Stock photo of a croissant, baguette and loaf (not France Cafe's baking)",
+   "by": "Mariana Kurnyk",
+   "source": "https://www.pexels.com/photo/flatlay-photography-of-variety-of-breads-1775053/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/france-cafe-croissants.jpg",
+   "what": "Stock photo of croissants (not France Cafe's)",
+   "by": "Valeria Boltneva",
+   "source": "https://www.pexels.com/photo/a-display-of-croissants-and-bread-on-a-counter-27969785/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/france-cafe-crepe.jpg",
+   "what": "Stock photo of a crêpe with strawberries (not France Cafe's)",
+   "by": "Eileen lamb",
+   "source": "https://www.pexels.com/photo/photo-of-crepe-beside-strawberry-3225499/",
+   "license": "Pexels License"
+  }
+ ],
+ "deluxe-shoe-repair": [
+  {
+   "file": "assets/deluxe-shoe-repair-oxfords.jpg",
+   "what": "Stock photo of brown leather oxford shoes (not this shop's work)",
+   "by": "Noah Smith",
+   "source": "https://www.pexels.com/photo/brown-leather-shoes-on-black-leather-surface-6753683/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/deluxe-shoe-repair-tools.jpg",
+   "what": "Stock photo of leatherworking tools on a cutting mat (not this shop)",
+   "by": "Vlada Karpovich",
+   "source": "https://www.pexels.com/photo/tools-on-the-table-4452611/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/deluxe-shoe-repair-awl.jpg",
+   "what": "Stock photo of leather crafting tools",
+   "by": "cottonbro studio",
+   "source": "https://www.pexels.com/photo/close-up-shot-of-leather-workshop-tools-6653239/",
+   "license": "Pexels License"
+  }
+ ]
+}
