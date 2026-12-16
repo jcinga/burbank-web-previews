@@ -1,0 +1,218 @@
+{
+ "burbank-motor-works": [
+  {
+   "file": "assets/burbank-motor-works-engine.jpg",
+   "what": "Stock photo of a car engine bay (not this shop or a customer's car)",
+   "by": "Jagjeet Dhuna",
+   "source": "https://www.pexels.com/photo/close-up-of-turbocharged-car-engine-bay-31618512/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/burbank-motor-works-sockets.jpg",
+   "what": "Stock photo of a ratchet and socket set (not this shop's tools)",
+   "by": "Sylwester Ficek",
+   "source": "https://www.pexels.com/photo/comprehensive-ratchet-and-socket-set-close-up-31501005/",
+   "license": "Pexels License"
+  }
+ ],
+ "portobellos-cuisine": [
+  {
+   "file": "assets/portobellos-cuisine-ravioli.jpg",
+   "what": "Portobello's mushroom ravioli (as captioned on the restaurant's site)",
+   "by": "Portobello's own photo from portobellosmontrose.com",
+   "source": "https://www.portobellosmontrose.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/portobellos-cuisine-milanese.jpg",
+   "what": "Breaded chicken topped with diced tomatoes (photo from the restaurant's site)",
+   "by": "Portobello's own photo from portobellosmontrose.com",
+   "source": "https://www.portobellosmontrose.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/portobellos-cuisine-salmon.jpg",
+   "what": "Salmon Limon (as captioned on the restaurant's site)",
+   "by": "Portobello's own photo from portobellosmontrose.com",
+   "source": "https://www.portobellosmontrose.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/portobellos-cuisine-dining.jpg",
+   "what": "Dining room photo from the restaurant's site",
+   "by": "Portobello's own photo from portobellosmontrose.com",
+   "source": "https://www.portobellosmontrose.com/",
+   "license": "used to show the business its own photo"
+  }
+ ],
+ "masis-bakery": [
+  {
+   "file": "assets/masis-bakery-napoleon.jpg",
+   "what": "Chocolate Napoleon slice (product photo from the bakery's site)",
+   "by": "Masis Bakery's own product photo from masisbakery.com",
+   "source": "https://masisbakery.com/pastries/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/masis-bakery-creamhorn.jpg",
+   "what": "Cream horn (product photo from the bakery's site)",
+   "by": "Masis Bakery's own product photo from masisbakery.com",
+   "source": "https://masisbakery.com/pastries/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/masis-bakery-tart.jpg",
+   "what": "Mini blueberry tart (product photo from the bakery's site)",
+   "by": "Masis Bakery's own product photo from masisbakery.com",
+   "source": "https://masisbakery.com/pastries/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/masis-bakery-cheesecake.jpg",
+   "what": "Cheesecake slice (product photo from the bakery's site)",
+   "by": "Masis Bakery's own product photo from masisbakery.com",
+   "source": "https://masisbakery.com/pastries/",
+   "license": "used to show the business its own photo"
+  }
+ ],
+ "victors-shoe-repair": [
+  {
+   "file": "assets/victors-shoe-repair-shop.jpg",
+   "what": "Inside the shop — boots, polishes and supplies (photo from the shop's site)",
+   "by": "Victor's own photo from its Wix site",
+   "source": "https://shoerepairburbank.wixsite.com/victorsshoerepair",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/victors-shoe-repair-truck.jpg",
+   "what": "Shoe-shaped 'shoe repair' vehicle (photo from the shop's site)",
+   "by": "Victor's own photo from its Wix site",
+   "source": "https://shoerepairburbank.wixsite.com/victorsshoerepair",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/victors-shoe-repair-sneaker.jpg",
+   "what": "Gray leather sneaker (photo from the shop's site)",
+   "by": "Photo from Victor's Wix site",
+   "source": "https://shoerepairburbank.wixsite.com/victorsshoerepair",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/victors-shoe-repair-boots.jpg",
+   "what": "Stock photo of black leather cowboy boots (not this shop's work or a customer)",
+   "by": "Mike C",
+   "source": "https://www.pexels.com/photo/close-up-of-black-leather-cowboy-boots-38897092/",
+   "license": "Pexels License"
+  }
+ ],
+ "inails-spa-burbank": [
+  {
+   "file": "assets/inails-spa-burbank-polish.jpg",
+   "what": "Stock photo of nail polish bottles (not this salon's products)",
+   "by": "Rohit Sharma",
+   "source": "https://www.pexels.com/photo/close-up-of-colorful-nail-polish-bottles-29228997/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/inails-spa-burbank-bottles.jpg",
+   "what": "Stock photo of five nail polish bottles (not this salon's products)",
+   "by": "April Choitz",
+   "source": "https://www.pexels.com/photo/colorful-nail-polish-bottles-on-white-surface-29100941/",
+   "license": "Pexels License"
+  }
+ ],
+ "anthonys-cleaners": [
+  {
+   "file": "assets/anthonys-cleaners-logo.jpg",
+   "what": "Anthony's Cleaners logo (from the business's own site)",
+   "by": "Anthony's own image from anthonyscleanersalterations.com",
+   "source": "https://www.anthonyscleanersalterations.com/",
+   "license": "used to show the business its own photo"
+  },
+  {
+   "file": "assets/anthonys-cleaners-hangers.jpg",
+   "what": "Stock photo of wooden hangers in a closet (not this shop)",
+   "by": "Engin Akyurt",
+   "source": "https://www.pexels.com/photo/organized-wooden-hangers-in-minimalist-closet-39875855/",
+   "license": "Pexels License"
+  }
+ ],
+ "rose-electric": [
+  {
+   "file": "assets/rose-electric-panel.jpg",
+   "what": "Stock photo of a circuit breaker panel (not this company's work)",
+   "by": "ranjeet .",
+   "source": "https://www.pexels.com/photo/electrical-circuit-breaker-panel-with-color-coded-wiring-28950842/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/rose-electric-ev.jpg",
+   "what": "Stock photo of an electric vehicle charging port (not this company's work)",
+   "by": "Timothy Huliselan",
+   "source": "https://www.pexels.com/photo/electric-connector-van-18555543/",
+   "license": "Pexels License"
+  }
+ ],
+ "mode-de-paris-tailoring": [
+  {
+   "file": "assets/mode-de-paris-tailoring-pins.jpg",
+   "what": "Stock photo of sewing pins in a pincushion (not this shop)",
+   "by": "Pato Mec",
+   "source": "https://www.pexels.com/photo/colorful-sewing-pins-on-cushion-in-artistic-light-38281127/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/mode-de-paris-tailoring-thread.jpg",
+   "what": "Stock photo of thread spools (not this shop)",
+   "by": "Mario H",
+   "source": "https://www.pexels.com/photo/colorful-spools-of-thread-for-sewing-projects-28529347/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/mode-de-paris-tailoring-embroidery.jpg",
+   "what": "Stock photo of floral embroidery in a hoop (not this shop's work)",
+   "by": "Saliha Nur Söğütlü",
+   "source": "https://www.pexels.com/photo/colorful-embroidery-floral-pattern-in-hoop-35360708/",
+   "license": "Pexels License"
+  }
+ ],
+ "doggy-world-grooming": [
+  {
+   "file": "assets/doggy-world-grooming-shihtzu.jpg",
+   "what": "Stock photo of a Shih Tzu (not a Doggy World client)",
+   "by": "Christopher Welsch Leveroni",
+   "source": "https://www.pexels.com/photo/adorable-shih-tzu-dog-portrait-in-studio-39001665/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/doggy-world-grooming-bandana.jpg",
+   "what": "Stock photo of a small dog in a bandana (not a Doggy World client)",
+   "by": "Goochie Poochie Grooming",
+   "source": "https://www.pexels.com/photo/studio-shot-of-dog-with-red-bandana-3361723/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/doggy-world-grooming-tools.jpg",
+   "what": "Stock photo of grooming scissors and trimmer (not this shop)",
+   "by": "Goochie Poochie Grooming",
+   "source": "https://www.pexels.com/photo/trimmer-and-scissors-for-grooming-19145890/",
+   "license": "Pexels License"
+  }
+ ],
+ "tujunga-cleaners": [
+  {
+   "file": "assets/tujunga-cleaners-hangers.jpg",
+   "what": "Stock photo of wooden hangers on a clothing rack (not this shop)",
+   "by": "EVG Kowalievska",
+   "source": "https://www.pexels.com/photo/closeup-photography-of-clothes-hanger-1148962/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "assets/tujunga-cleaners-rack.jpg",
+   "what": "Stock photo of clothes on hangers (not this shop)",
+   "by": "Swarup Sarkar",
+   "source": "https://www.pexels.com/photo/row-of-clothes-on-hangers-20064857/",
+   "license": "Pexels License"
+  }
+ ]
+}
