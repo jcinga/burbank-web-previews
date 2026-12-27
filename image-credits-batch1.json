@@ -1,0 +1,105 @@
+{
+  "premier-1-plumbing": [
+    {
+      "file": "assets/premier-1-plumbing-copper.jpg",
+      "what": "Stock photo of copper plumbing pipes (not this business's work)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/copper-pipes-on-black-background-3721272/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/premier-1-plumbing-faucet.jpg",
+      "what": "Stock photo of a modern bathroom sink and brass faucet (not this business's work)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/elegant-marble-sink-with-gold-faucet-in-modern-bathroom-29544765/",
+      "license": "Pexels License"
+    }
+  ],
+  "honey-do-handyman": [
+    {
+      "file": "assets/honey-do-handyman-tools.jpg",
+      "what": "Stock photo of woodworking tools on a workbench (not this contractor's tools)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/artisan-woodworking-tools-on-a-workbench-29537620/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/honey-do-handyman-kitchen.jpg",
+      "what": "Stock photo of a remodeled kitchen with wooden cabinets (not this contractor's project)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/modern-kitchen-interior-with-wooden-cabinets-35419419/",
+      "license": "Pexels License"
+    }
+  ],
+  "rockys-commercial-auto": [
+    {
+      "file": "assets/rockys-commercial-auto-wheel.jpg",
+      "what": "Stock photo of a car wheel, tire, and brake caliper (not this shop or a customer's car)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/close-up-of-a-sporty-car-wheel-with-red-brake-caliper-38170295/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/rockys-commercial-auto-engine.jpg",
+      "what": "Stock photo of a mechanic with a ratchet over an engine bay (not this shop)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/a-mechanic-holding-a-ratchet-over-an-engine-bay-8478205/",
+      "license": "Pexels License"
+    }
+  ],
+  "prosecco-trattoria": [
+    {
+      "file": "assets/prosecco-trattoria-ravioli.jpg",
+      "what": "Stock photo of plated Italian ravioli (not photographed at this restaurant)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/italian-ravioli-dish-with-creamy-sauce-30302239/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/prosecco-trattoria-bruschetta.jpg",
+      "what": "Stock photo of tomato and mozzarella bruschetta (not photographed at this restaurant)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/italian-bruschetta-with-tomato-and-mozzarella-38441715/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/prosecco-trattoria-tiramisu.jpg",
+      "what": "Stock photo of tiramisu and espresso (not photographed at this restaurant)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/close-up-of-espresso-cup-and-tiramisu-dessert-38074079/",
+      "license": "Pexels License"
+    }
+  ],
+  "mk-beauty-salon": [
+    {
+      "file": "assets/mk-beauty-salon-lashes.jpg",
+      "what": "Stock photo of eyelash extension tweezers on a gold tray (not this studio)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/eyelash-extension-tweezers-on-gold-tray-5128316/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/mk-beauty-salon-brushes.jpg",
+      "what": "Stock photo of arranged makeup brushes and cosmetics (not this studio)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/elegantly-arranged-makeup-brushes-and-cosmetics-33365013/",
+      "license": "Pexels License"
+    }
+  ],
+  "fades-and-blades": [
+    {
+      "file": "assets/fades-and-blades-tools.jpg",
+      "what": "Stock photo of barbershop tools on a counter (not this shop)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/tools-at-barbershop-7697711/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/fades-and-blades-chair.jpg",
+      "what": "Stock photo of a leather barber chair (not this shop)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/leather-chair-in-hair-salon-18702143/",
+      "license": "Pexels License"
+    }
+  ]
+}
