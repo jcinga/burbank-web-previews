@@ -1,206 +1,354 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>ABC Auto Electric — La Crescenta, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --dark:#11151c; --steel:#1b222d; --volt:#e8c52b; --volt-dk:#c7a616;
-  --bg:#f3f4f6; --surface:#ffffff; --ink:#11151c; --muted:#4b5563; --line:#d5d9e0;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'IBM Plex Mono',monospace}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-
-.prev-bar{background:#090b0f;color:#c9d1dd;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:2px solid var(--volt)}
-.prev-bar strong{color:var(--volt)}
-
-header.nav{position:sticky;top:0;z-index:40;background:var(--dark);color:#fff;border-bottom:1px solid #263040}
-.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:12px}
-.bolt-badge{width:38px;height:38px;background:var(--volt);color:var(--dark);font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:18px;display:grid;place-items:center;clip-path:polygon(12% 0,100% 0,88% 100%,0 100%)}
-.brand-name{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em;text-transform:uppercase}
-.brand-sub{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--volt)}
-.nav-links{display:flex;gap:22px;font-size:14px;color:#b8c2d1}
-.nav-links a:hover{color:var(--volt)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:4px;font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:14px;letter-spacing:.03em;text-transform:uppercase;cursor:pointer;border:1.5px solid transparent;transition:all .15s}
-.btn-volt{background:var(--volt);color:var(--dark)}
-.btn-volt:hover{background:#f5d547}
-.btn-outline-light{border-color:#445268;color:#fff;background:transparent}
-.btn-outline-light:hover{border-color:var(--volt);color:var(--volt)}
-.btn-dark{background:var(--dark);color:#fff}
-.btn-dark:hover{background:var(--steel)}
-
-/* Technical Dark Hero */
-.hero{background:var(--dark);color:#fff;padding:56px 0 68px;background-image:radial-gradient(#263040 1px,transparent 1px);background-size:24px 24px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.spec-tag{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--volt);border:1px solid rgba(232,197,43,.4);background:rgba(232,197,43,.08);padding:5px 12px;margin-bottom:18px}
-h1{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:clamp(42px,5.5vw,66px);line-height:1.0;text-transform:uppercase;letter-spacing:-.01em;margin:0 0 14px}
-.hero-sub{font-size:20px;color:var(--volt);font-weight:600;margin:0 0 14px}
-.hero-lead{font-size:16px;color:#c2cbd8;margin:0 0 28px;max-width:520px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.spec-frame{background:var(--steel);border:1px solid #2e3a4d;padding:12px}
-.spec-frame img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.spec-meta{display:flex;justify-content:space-between;padding:10px 4px 2px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#a5b2c4}
-
-/* Diagnostic Services Grid */
-.sec{padding:72px 0}
-.sec-kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#91770a;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:6px}
-h2{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,40px);text-transform:uppercase;line-height:1.08;margin:0 0 12px}
-.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
-.srv-card{background:var(--surface);border:1px solid var(--line);padding:26px;position:relative}
-.srv-card::before{content:"";position:absolute;top:0;left:0;width:4px;height:100%;background:var(--volt)}
-.srv-code{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);margin-bottom:10px}
-.srv-card h3{font-family:'Chakra Petch',sans-serif;font-size:20px;text-transform:uppercase;margin:0 0 8px}
-.srv-card p{margin:0;font-size:14.5px;color:var(--muted)}
-
-/* Owner Vic Band */
-.vic-band{background:var(--steel);color:#fff;padding:64px 0}
-.vic-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;align-items:center}
-.vic-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;border:2px solid #2e3a4d}
-.vic-band p{color:#c5cfdc;font-size:15.5px}
-
-/* Hours & Location */
-.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.card{background:var(--surface);border:1px solid var(--line);padding:32px}
-.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.row:last-of-type{border-bottom:none}
-
-footer{background:#090b0f;color:#9aa6b8;padding:40px 0 34px;font-size:13px}
-.foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:18px;border-bottom:1px solid #232c3a}
-.foot-credits{margin-top:16px;font-size:12px;color:#748196;line-height:1.7}
-.foot-credits a{color:var(--volt);text-decoration:underline}
-
-@media(max-width:880px){
-  .nav-links{display:none}
-  .hero-grid,.srv-grid,.vic-grid,.loc-grid{grid-template-columns:1fr}
-}
+  :root {
+    --bg: #0e1013;
+    --cell: #15181d;
+    --cell-hi: #1b1f26;
+    --volt: #f2d600;
+    --ink: #eef1f4;
+    --muted: #9aa3ae;
+    --line: #2a3038;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.55;
+  }
+  .preview-bar {
+    background: #08090b;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 7px 16px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .bento-frame {
+    max-width: 1320px;
+    margin: 0 auto;
+    border-left: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    background: var(--line);
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1px;
+  }
+  .cell {
+    background: var(--cell);
+    padding: 28px;
+    min-width: 0;
+  }
+  .cell.photo {
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    background: #0c0e11;
+  }
+  .cell.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .photo-tag {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background: rgba(14,16,19,0.88);
+    border: 1px solid var(--line);
+    color: var(--volt);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    text-transform: uppercase;
+  }
+  /* Top Strip Cell */
+  .c-topbar {
+    grid-column: span 12;
+    padding: 14px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    background: #111419;
+  }
+  .brand-lock { display: flex; align-items: center; gap: 14px; }
+  .brand-lock img {
+    height: 36px;
+    width: auto;
+    background: #ffffff;
+    padding: 4px 8px;
+    border-radius: 2px;
+  }
+  .mono-meta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .top-links { display: flex; gap: 22px; align-items: center; font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
+  .top-links a { color: var(--ink); text-decoration: none; }
+  .top-links a:hover { color: var(--volt); }
+  /* Hero Title Cell */
+  .c-hero {
+    grid-column: span 8;
+    padding: 44px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .kicker {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--volt);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+  }
+  .c-hero h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(44px, 5.5vw, 72px);
+    line-height: 0.98;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    margin: 0 0 18px;
+    color: #fff;
+  }
+  .c-hero p.lead {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 580px;
+    margin: 0 0 28px;
+  }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .btn-volt {
+    background: var(--volt);
+    color: #0e1013;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 14px 26px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-volt:hover { background: #ffe433; }
+  .btn-wire {
+    border: 1px solid var(--line);
+    color: var(--ink);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    padding: 13px 20px;
+    text-decoration: none;
+    background: var(--cell-hi);
+  }
+  /* Tall Tools Photo Cell */
+  .c-tall-photo {
+    grid-column: span 4;
+    grid-row: span 2;
+    min-height: 460px;
+  }
+  /* Wide Engine Bay Photo Cell */
+  .c-wide-photo {
+    grid-column: span 8;
+    height: 240px;
+  }
+  /* Diagnostic Capability Matrix Cell */
+  .c-matrix {
+    grid-column: span 7;
+    padding: 34px 32px;
+  }
+  .c-matrix h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 28px;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+  }
+  .sys-table { width: 100%; border-collapse: collapse; }
+  .sys-table tr { border-top: 1px solid var(--line); }
+  .sys-table tr:last-child { border-bottom: 1px solid var(--line); }
+  .sys-table td { padding: 15px 8px; vertical-align: top; }
+  .sys-code {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--volt);
+    white-space: nowrap;
+    width: 90px;
+  }
+  .sys-name { font-weight: 600; color: #fff; width: 170px; font-size: 15px; }
+  .sys-desc { color: var(--muted); font-size: 14px; }
+  /* Stacked Diagnostic Detail Photos */
+  .c-stack {
+    grid-column: span 5;
+    padding: 0;
+    background: var(--line);
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 1px;
+  }
+  .c-stack .photo { min-height: 230px; }
+  /* Bottom Row: Owner Vic + Lift Photo + Hours/Location */
+  .c-owner { grid-column: span 4; }
+  .c-owner h3 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+  }
+  .c-owner p { color: var(--muted); font-size: 14.5px; margin: 0 0 12px; }
+  .c-lift { grid-column: span 4; min-height: 270px; }
+  .c-hours { grid-column: span 4; background: var(--cell-hi); }
+  .c-hours h3 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+    color: var(--volt);
+  }
+  .hr-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+  }
+  .hr-row span:first-child { color: var(--muted); }
+  .addr-block { margin-top: 16px; font-size: 13.5px; color: var(--ink); }
+  .addr-block a { color: var(--volt); text-decoration: none; }
+  /* Footer Cell */
+  .c-footer {
+    grid-column: span 12;
+    background: #0c0e11;
+    padding: 22px 28px;
+    font-size: 12.5px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .c-hero, .c-tall-photo, .c-wide-photo, .c-matrix, .c-stack, .c-owner, .c-lift, .c-hours {
+      grid-column: span 12;
+      grid-row: auto;
+    }
+    .c-tall-photo { min-height: 300px; }
+  }
 </style>
 </head>
 <body>
-<div class="prev-bar"><strong>Website Preview</strong> for ABC Auto Electric · La Crescenta, CA — Independent redesign concept with interactive chat &amp; appointment demos.</div>
+<div class="preview-bar">Website Preview for ABC Auto Electric · La Crescenta, CA — Independent redesign concept with interactive chat &amp; appointment demos.</div>
 
-<header class="nav">
-  <div class="wrap nav-row">
-    <a class="brand" href="#">
-      <span class="bolt-badge">⚡</span>
-      <span>
-        <span class="brand-name">ABC Auto Electric</span><br>
-        <span class="brand-sub">FOOTHILL BLVD · EST. 1988</span>
-      </span>
-    </a>
-    <nav class="nav-links">
-      <a href="#services">Diagnostics &amp; Repair</a>
-      <a href="#about">Owner Vic</a>
-      <a href="#hours">Hours &amp; Shop</a>
-    </nav>
-    <div style="display:flex;gap:10px">
-      <a class="btn btn-outline-light" href="tel:+18182482886">(818) 248-2886</a>
-      <button class="btn btn-volt" data-open-booking>Book Bay</button>
+<div class="bento-frame">
+  <div class="cell c-topbar">
+    <div class="brand-lock">
+      <img src="../assets/real-abc-auto-electric-logo.png" alt="ABC Auto Electric logo">
+      <span class="mono-meta">FOOTHILL BLVD · LA CRESCENTA · EST. 1988</span>
+    </div>
+    <div class="top-links">
+      <a href="#matrix">CAPABILITIES</a>
+      <a href="#shop">OWNER VIC</a>
+      <a href="#hours">HOURS &amp; BAY</a>
+      <a href="tel:+18182482886" style="color:var(--volt);">(818) 248-2886</a>
     </div>
   </div>
-</header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
+  <div class="cell c-hero">
     <div>
-      <div class="spec-tag">LA CRESCENTA · OWNER-OPERATED SINCE 1988</div>
+      <p class="kicker">Independent Crescenta Valley Diagnostic Bay · Since 1988</p>
       <h1>ABC Auto Electric</h1>
-      <p class="hero-sub">Diagnostics, A/C and brakes — done right on Foothill.</p>
-      <p class="hero-lead">Owner Vic and his experienced team have kept Crescenta Valley vehicles running reliably for nearly four decades.</p>
-      <div class="hero-ctas">
-        <button class="btn btn-volt" data-open-booking>Schedule Service</button>
-        <a class="btn btn-outline-light" href="tel:+18182482886">Call (818) 248-2886</a>
-      </div>
-      <div class="mono" style="font-size:12.5px;color:#9aa6b8">3711 FOOTHILL BLVD, LA CRESCENTA, CA 91214 · OPEN SATURDAYS 8 AM – 1 PM</div>
+      <p class="lead">Diagnostics, A/C, electrical, and brakes — done right on Foothill Boulevard. Owner Vic and his experienced technicians have kept La Crescenta vehicles running reliably for nearly four decades.</p>
     </div>
-    <div class="spec-frame">
-      <img src="../assets/abc-auto-electric-battery.jpg" alt="Close-up of a car battery in an engine bay — stock photo">
-      <div class="spec-meta">
-        <span>DIAGNOSTIC BAY · LA CRESCENTA</span>
-        <span>CALL FOR A QUOTE</span>
-      </div>
+    <div class="hero-btns">
+      <button class="btn-volt" type="button" data-open-booking>Book Diagnostic Bay</button>
+      <a class="btn-wire" href="tel:+18182482886">CALL VIC: (818) 248-2886</a>
     </div>
   </div>
-</section>
 
-<section class="sec" id="services">
-  <div class="wrap">
-    <div class="sec-kicker">Shop Capabilities</div>
+  <div class="cell photo c-tall-photo">
+    <img src="../assets/real-abc-auto-electric-tools.jpg" alt="Shop tool wall at ABC Auto Electric">
+    <div class="photo-tag">SHOP TOOL WALL // ABCAE.COM</div>
+  </div>
+
+  <div class="cell photo c-wide-photo">
+    <img src="../assets/real-abc-auto-electric-bay.jpg" alt="Technician working on engine bay from ABC Auto Electric">
+    <div class="photo-tag">3711 FOOTHILL BLVD · DIAGNOSTIC SERVICE</div>
+  </div>
+
+  <div class="cell c-matrix" id="matrix">
+    <p class="kicker">Shop Capabilities</p>
     <h2>Diagnostics, Electrical &amp; Maintenance</h2>
-    <div class="srv-grid">
-      <div class="srv-card"><div class="srv-code">SYS // 01</div><h3>Engine Diagnostics</h3><p>Check-engine lights, drivability and performance problems diagnosed accurately.</p></div>
-      <div class="srv-card"><div class="srv-code">SYS // 02</div><h3>Lube, Oil &amp; Filters</h3><p>Regular oil changes and filter service to extend engine life.</p></div>
-      <div class="srv-card"><div class="srv-code">SYS // 03</div><h3>Belts &amp; Hoses</h3><p>Inspection and replacement before wear leads to a breakdown.</p></div>
-      <div class="srv-card"><div class="srv-code">SYS // 04</div><h3>Air Conditioning</h3><p>A/C diagnosis and repair to keep your cabin cool in valley summers.</p></div>
-      <div class="srv-card"><div class="srv-code">SYS // 05</div><h3>Brake Repair</h3><p>Pads, rotors and complete brake system service.</p></div>
-      <div class="srv-card"><div class="srv-code">SYS // 06</div><h3>Other Car Services</h3><p>Have another issue? Call Vic at (818) 248-2886 to ask about your vehicle.</p></div>
+    <table class="sys-table">
+      <tr><td class="sys-code">SYS // 01</td><td class="sys-name">Engine Diagnostics</td><td class="sys-desc">Check-engine lights, drivability, and performance problems diagnosed accurately.</td></tr>
+      <tr><td class="sys-code">SYS // 02</td><td class="sys-name">Lube, Oil &amp; Filters</td><td class="sys-desc">Regular oil changes and filter service to extend engine life.</td></tr>
+      <tr><td class="sys-code">SYS // 03</td><td class="sys-name">Belts &amp; Hoses</td><td class="sys-desc">Inspection and replacement before wear leads to a roadside breakdown.</td></tr>
+      <tr><td class="sys-code">SYS // 04</td><td class="sys-name">Air Conditioning</td><td class="sys-desc">A/C diagnosis and repair to keep your cabin cool in valley summers.</td></tr>
+      <tr><td class="sys-code">SYS // 05</td><td class="sys-name">Brake Repair</td><td class="sys-desc">Pads, rotors, and complete brake system service.</td></tr>
+      <tr><td class="sys-code">SYS // 06</td><td class="sys-name">Other Car Services</td><td class="sys-desc">Have another electrical or mechanical issue? Call Vic at (818) 248-2886.</td></tr>
+    </table>
+  </div>
+
+  <div class="c-stack">
+    <div class="cell photo">
+      <img src="../assets/real-abc-auto-electric-alternator.jpg" alt="Alternator and belt assembly from ABC Auto Electric">
+      <div class="photo-tag">CHARGING &amp; ELECTRICAL</div>
+    </div>
+    <div class="cell photo">
+      <img src="../assets/real-abc-auto-electric-ac.jpg" alt="A/C diagnostic manifold gauges from ABC Auto Electric">
+      <div class="photo-tag">A/C PRESSURE DIAGNOSTICS</div>
     </div>
   </div>
-</section>
 
-<section class="vic-band" id="about">
-  <div class="wrap vic-grid">
-    <img src="../assets/abc-auto-electric-engine.jpg" alt="Clean automotive engine bay — stock photo">
-    <div>
-      <div class="spec-tag">CRESCENTA VALLEY INDEPENDENT SHOP</div>
-      <h2 style="color:#fff">Trusted on Foothill Since 1988</h2>
-      <p>ABC Auto Electric is an independent auto repair shop on Foothill Boulevard in La Crescenta, owned and operated by Vic since 1988.</p>
-      <p>Their commitment is straightforward: earn your trust by delivering the service you expect — with experienced technicians and regular maintenance that makes your car last longer.</p>
-      <p style="font-size:13.5px;color:var(--volt);margin-top:16px">Prices are quoted by vehicle and job — call (818) 248-2886 for a quote.</p>
-    </div>
+  <div class="cell c-owner" id="shop">
+    <p class="kicker">Owner-Operated</p>
+    <h3>Trusted on Foothill Since 1988</h3>
+    <p>ABC Auto Electric is an independent auto repair shop on Foothill Boulevard in La Crescenta, owned and operated by Vic since 1988.</p>
+    <p>Their commitment is straightforward: earn your trust by delivering the service you expect — with experienced technicians and regular maintenance that makes your car last longer.</p>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--volt);">Prices quoted by vehicle &amp; job — call (818) 248-2886.</p>
   </div>
-</section>
 
-<section class="sec" id="hours">
-  <div class="wrap loc-grid">
-    <div class="card">
-      <div class="sec-kicker">Shop Location</div>
-      <h2 style="font-size:26px">Visit or Call</h2>
-      <div class="row"><span>Address</span><strong>3711 Foothill Blvd, La Crescenta, CA 91214</strong></div>
-      <div class="row"><span>Phone</span><strong><a href="tel:+18182482886">(818) 248-2886</a></strong></div>
-      <div class="row"><span>Email</span><strong><a href="mailto:vic@abcae.com">vic@abcae.com</a></strong></div>
-      <div style="margin-top:20px">
-        <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=3711+Foothill+Blvd%2C+La+Crescenta%2C+CA+91214" target="_blank" rel="noopener">Directions on Google Maps</a>
-      </div>
-    </div>
-    <div class="card">
-      <div class="sec-kicker">Shop Hours</div>
-      <h2 style="font-size:26px">Mon – Sat Schedule</h2>
-      <div class="row"><span>Monday – Friday</span><strong>8:00 AM – 5:00 PM</strong></div>
-      <div class="row"><span>Saturday</span><strong>8:00 AM – 1:00 PM</strong></div>
-      <div class="row"><span>Sunday</span><strong>Closed</strong></div>
-      <p style="font-size:13px;color:var(--muted);margin:14px 0 18px">Hours from abcae.com (please call to confirm weekday closing time).</p>
-      <button class="btn btn-volt" style="width:100%" data-open-booking>Request Appointment (Demo)</button>
-    </div>
+  <div class="cell photo c-lift">
+    <img src="../assets/real-abc-auto-electric-lift.jpg" alt="Service bay with vehicle on hydraulic lift from ABC Auto Electric">
+    <div class="photo-tag">SERVICE BAY // LA CRESCENTA</div>
   </div>
-</section>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div><strong style="color:#fff">ABC Auto Electric</strong> · 3711 Foothill Blvd, La Crescenta, CA 91214</div>
-      <div>This is an independent preview, not the official website of ABC Auto Electric.</div>
+  <div class="cell c-hours" id="hours">
+    <h3>Hours &amp; Location</h3>
+    <div class="hr-row"><span>MON – FRI</span><span>8:00 AM – 5:00 PM</span></div>
+    <div class="hr-row"><span>SATURDAY</span><span>8:00 AM – 1:00 PM</span></div>
+    <div class="hr-row"><span>SUNDAY</span><span>CLOSED</span></div>
+    <div class="addr-block">
+      <strong>3711 Foothill Blvd, La Crescenta, CA 91214</strong><br>
+      Phone: <a href="tel:+18182482886">(818) 248-2886</a> · Email: vic@abcae.com<br>
+      <span style="font-size:12px;color:var(--muted);">Hours per abcae.com — please call to confirm weekday closing time.</span>
     </div>
-    <div class="foot-credits">
-      <strong>Image credits:</strong>
-      Car battery in engine bay stock photo (not photographed at this shop) via <a href="https://www.pexels.com/photo/close-up-of-car-battery-in-engine-bay-37177070/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-      Automotive engine bay stock photo (not photographed at this shop) via <a href="https://www.pexels.com/photo/black-and-silver-car-engine-bay-4116207/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-    </div>
+    <button class="btn-volt" type="button" data-open-booking style="margin-top:16px;width:100%;">Request Appointment (Demo)</button>
   </div>
-</footer>
 
+  <div class="cell c-footer">
+    <span><strong>ABC Auto Electric · 3711 Foothill Blvd, La Crescenta, CA 91214</strong> — This is an independent preview, not the official website of ABC Auto Electric.</span>
+    <span>Image credits: All 5 shop/diagnostic photos and logo sourced directly from abcae.com.</span>
+  </div>
+</div>
 <script id="dc-config">window.DEMO_CHAT_CONFIG={"name":"ABC Auto Electric","phone":"(818) 248-2886","phoneTel":"+18182482886","address":"3711 Foothill Blvd, La Crescenta, CA 91214","colors":{"primary":"#f5d000","onPrimary":"#111111","surface":"#1b1e22","text":"#e9ecef","tint":"#47421b","muted":"#9b9ea1","border":"#726514","ring":"#1b1e22"},"hours":[["Monday – Friday","8:00 AM – 5:00 PM"],["Saturday","8:00 AM – 1:00 PM"],["Sunday","Closed"]],"days":["Closed","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 1:00 PM"],"services":["Engine diagnostics (check-engine lights, drivability, performance)","Lube, oil & filters","Belts & hoses","Air conditioning (A/C diagnosis and repair)","Brake repair (pads, rotors, brake system service)","Other car services—call to ask about your vehicle"],"pricing":{"summary":"Their website doesn’t publish prices, so the shop quotes by phone.","note":"Call (818) 248-2886 for a quote."},"book":{"text":"Appointments are made by phone—call (818) 248-2886 (open Saturdays, too)."},"launchLabel":"Ask us anything","email":"vic@abcae.com","hoursNote":"Hours are from the shop’s website—please call to confirm.","extras":[{"k":["owner","owned","how long","since","history","vic"],"a":"ABC Auto Electric is an independent shop on Foothill Boulevard in La Crescenta, owned and operated by Vic since 1988."}],"mapsUrl":"https://www.google.com/maps/dir/?api=1&destination=3711%20Foothill%20Blvd%2C%20La%20Crescenta%2C%20CA%2091214","accent":"#d4ae12","accentHover":"#b5930c","onAccent":"#11151c","surface":"#ffffff","bg":"#f3f4f6","text":"#11151c","muted":"#4b5563","tint":"#fef9db","border":"#d1d5db","headBg":"#11151c","headText":"#f3f4f6","fontBody":"'DM Sans',system-ui,sans-serif","fontHead":"'Chakra Petch',sans-serif"};</script>
 <script src="../assets/chat-widget.js" defer></script>
 <script id="db-config">window.DEMO_BOOKING_CONFIG={"name":"ABC Auto Electric","mode":"dark","accent":"#d4ae12","accentHover":"#b5930c","onAccent":"#11151c","surface":"#ffffff","bg":"#f3f4f6","text":"#11151c","muted":"#4b5563","tint":"#fef9db","border":"#d1d5db","headBg":"#11151c","headText":"#f3f4f6","fontBody":"'DM Sans',system-ui,sans-serif","fontHead":"'Chakra Petch',sans-serif","badge":"Interactive Booking Demo","serviceLabel":"Choose a service","services":[{"name":"Engine diagnostics","desc":"Check-engine lights, drivability and performance problems."},{"name":"Lube, oil & filters","desc":"Regular oil changes to extend engine life."},{"name":"Belts & hoses","desc":"Inspection and replacement."},{"name":"Air conditioning","desc":"A/C diagnosis and repair."},{"name":"Brake repair","desc":"Pads, rotors and brake system service."},{"name":"Other car services","desc":"Call to ask about your vehicle."}],"visitLabel":"How should we follow up?","visitTypes":["Drop-Off","Call to Discuss"],"dateLabel":"Pick a preferred day & time","weekdayHours":[null,["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["08:00","13:00"]],"slotMinutes":30,"hoursNote":"Demo times shown only for the listed hours (Monday – Friday, 8:00 AM – 5:00 PM; Saturday, 8:00 AM – 1:00 PM; closed Sunday). Hours from the shop’s website — please call to confirm.","notesLabel":"Vehicle & issue","notesPlaceholder":"Optional: vehicle year, make, model and the issue","submitLabel":"Request Service Time (Demo)","confirmHeading":"Service request received (demo)","customerWord":"customer","demoCallout":"Interactive demo preview — no real appointment was made and nothing was sent. On your live site, service requests go straight to your email or phone by text (or sync with your booking calendar), and the customer gets an automatic confirmation. For anything urgent, customers can still call (818) 248-2886."};</script>

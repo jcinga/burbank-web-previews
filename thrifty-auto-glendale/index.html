@@ -1,205 +1,351 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Thrifty Auto Parts &amp; Service — Glendale, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Roboto+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --bg:#faf6ee; --surface:#ffffff; --cobalt:#1b3f73; --cobalt2:#132e56;
-  --rust:#c94c24; --rust-hi:#df5c32; --ink:#1e2329; --muted:#575f68; --line:#dcd3c3;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'Roboto Mono',monospace}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  :root {
+    --paper: #f3ede0;
+    --paper-tint: #ebe3d2;
+    --ink: #1a1916;
+    --muted: #524d44;
+    --cobalt: #1d4073;
+    --rust: #a33b26;
+    --rule: #2a2722;
+    --rule-soft: #c7bda8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Newsreader', Georgia, serif;
+    line-height: 1.6;
+  }
+  .preview-bar {
+    background: var(--ink);
+    color: #e6dfd0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    padding: 7px 16px;
+    text-align: center;
+  }
+  .sheet {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 28px 32px 48px;
+  }
+  /* Newspaper Masthead */
+  header.masthead {
+    text-align: center;
+    border-top: 4px double var(--rule);
+    border-bottom: 4px double var(--rule);
+    padding: 22px 0 18px;
+    margin-bottom: 0;
+  }
+  .masthead-logo {
+    display: inline-block;
+    background: #232220;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+  }
+  .masthead-logo img { height: 42px; width: auto; display: block; }
+  .masthead h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+    color: var(--ink);
+  }
+  .masthead-deck {
+    font-style: italic;
+    font-size: 19px;
+    color: var(--rust);
+    margin: 0;
+  }
+  .edition-bar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 4px;
+    border-bottom: 2px solid var(--rule);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+  .edition-bar a { color: var(--cobalt); font-weight: 600; text-decoration: none; }
 
-.prev-bar{background:var(--cobalt2);color:#dce6f4;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:3px solid var(--rust)}
-.prev-bar strong{color:#ffd2bf}
+  /* 3-Column Broadsheet Front Page */
+  .broadsheet-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1.25fr 0.9fr;
+    gap: 0;
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: 30px;
+    margin-bottom: 32px;
+  }
+  .col {
+    padding: 0 24px;
+    border-right: 1px solid var(--rule-soft);
+  }
+  .col:first-child { padding-left: 0; }
+  .col:last-child { padding-right: 0; border-right: none; }
+  .col-kicker {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin: 0 0 6px;
+  }
+  .col h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    line-height: 1.12;
+    margin: 0 0 14px;
+  }
+  .dropcap::first-letter {
+    float: left;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 54px;
+    line-height: 0.85;
+    padding: 4px 8px 0 0;
+    color: var(--cobalt);
+    font-weight: 800;
+  }
+  .col p { font-size: 16px; margin: 0 0 14px; color: #2b2925; }
+  .cutout {
+    margin: 0 0 16px;
+    border: 1px solid var(--rule);
+    padding: 6px;
+    background: #fbf8f1;
+  }
+  .cutout img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.04) saturate(0.88);
+  }
+  .cutout figcaption {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    padding: 7px 4px 2px;
+    line-height: 1.4;
+  }
+  .bulletin-box {
+    border-top: 3px solid var(--cobalt);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper-tint);
+    padding: 16px;
+    margin-bottom: 18px;
+  }
+  .bulletin-box h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    margin: 0 0 8px;
+    color: var(--cobalt);
+  }
+  .bulletin-box ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
+  .bulletin-box li { margin-bottom: 6px; }
+  .btn-cobalt {
+    display: inline-block;
+    background: var(--cobalt);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-cobalt:hover { background: #16325c; }
 
-header.nav{position:sticky;top:0;z-index:40;background:var(--surface);border-bottom:2px solid var(--cobalt)}
-.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
-.brand-name{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase;letter-spacing:.02em;color:var(--cobalt);line-height:1}
-.brand-sub{font-size:12px;font-weight:600;color:var(--rust);letter-spacing:.08em;text-transform:uppercase}
-.nav-links{display:flex;gap:22px;font-size:15px;font-weight:600;color:var(--cobalt)}
-.nav-links a:hover{color:var(--rust)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;border:2px solid transparent;transition:all .15s}
-.btn-rust{background:var(--rust);color:#fff}
-.btn-rust:hover{background:var(--rust-hi)}
-.btn-cobalt{background:var(--cobalt);color:#fff}
-.btn-cobalt:hover{background:var(--cobalt2)}
-.btn-outline{border-color:var(--cobalt);color:var(--cobalt);background:transparent}
-.btn-outline:hover{background:var(--cobalt);color:#fff}
+  /* Full-Service Classifieds Directory (2-col newspaper list) */
+  .directory-head {
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  .directory-head h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    margin: 0;
+  }
+  .directory-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 40px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 2px solid var(--rule);
+    margin-bottom: 36px;
+  }
+  .dir-item {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .dir-item h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  .dir-item p { margin: 0; font-size: 15px; color: var(--muted); }
 
-/* Garage Banner Hero */
-.hero{padding:48px 0 60px}
-.hero-ticket{background:var(--surface);border:2px solid var(--cobalt);box-shadow:8px 8px 0 var(--cobalt);overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr}
-.hero-copy{padding:44px 40px}
-.stamp{display:inline-block;border:2px solid var(--rust);color:var(--rust);font-family:'Roboto Mono',monospace;font-size:12px;font-weight:500;padding:4px 10px;text-transform:uppercase;margin-bottom:16px}
-h1{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(46px,5.6vw,70px);line-height:.96;text-transform:uppercase;color:var(--cobalt);margin:0 0 12px}
-.hero-sub{font-size:21px;font-weight:700;color:var(--rust);margin:0 0 12px}
-.hero-lead{font-size:16px;color:var(--muted);margin:0 0 26px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
-.hero-img{position:relative;min-height:360px}
-.hero-img img{width:100%;height:100%;object-fit:cover}
-
-/* Promise Strip */
-.promises{background:var(--cobalt);color:#fff;padding:24px 0}
-.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.p-item strong{font-family:'Barlow Condensed',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.03em;display:block;color:#ffd2bf}
-.p-item span{font-size:14.5px;color:#d7e3f4}
-
-/* Checklist Services + Tall Tools Photo */
-.sec{padding:68px 0}
-.sec-kicker{font-family:'Roboto Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--rust);font-weight:500;margin-bottom:6px}
-h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(34px,4vw,48px);text-transform:uppercase;color:var(--cobalt);line-height:1;margin:0 0 14px}
-.check-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:32px;align-items:start;margin-top:28px}
-.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.check-item{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--cobalt);padding:18px 20px}
-.check-item h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;text-transform:uppercase;color:var(--cobalt);margin:0 0 4px}
-.check-item p{margin:0;font-size:14.5px;color:var(--muted)}
-.tools-col{background:var(--surface);border:2px solid var(--line);padding:10px}
-.tools-col img{width:100%;aspect-ratio:9/15;object-fit:cover}
-
-/* Shop Info */
-.info-band{background:#f0e9db;border-top:1px solid var(--line);padding:64px 0}
-.info-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px}
-.card{background:var(--surface);border:1.5px solid var(--cobalt);padding:30px}
-.row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
-.row:last-of-type{border-bottom:none}
-
-footer{background:var(--cobalt2);color:#c4d4ea;padding:38px 0 32px;font-size:13px}
-.foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.15)}
-.foot-credits{margin-top:14px;font-size:12px;color:#98b0d1;line-height:1.7}
-.foot-credits a{color:#ffd2bf;text-decoration:underline}
-
-@media(max-width:880px){
-  .nav-links{display:none}
-  .hero-ticket,.p-grid,.check-layout,.check-grid,.info-grid{grid-template-columns:1fr}
-  .tools-col img{aspect-ratio:4/3}
-}
+  /* Perforated Shop-Ticket Callout */
+  .ticket {
+    border: 2px dashed var(--rust);
+    background: #fbf8f0;
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr auto;
+    gap: 28px;
+    align-items: center;
+    margin-bottom: 32px;
+  }
+  .ticket-stamp {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 6px;
+  }
+  .ticket h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    margin: 0 0 8px;
+  }
+  .ticket p { margin: 0; font-size: 15px; color: var(--muted); }
+  .ticket-hours {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    line-height: 1.75;
+    border-left: 1px solid var(--rule-soft);
+    padding-left: 22px;
+  }
+  footer {
+    border-top: 1px solid var(--rule-soft);
+    padding-top: 18px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer p { margin: 4px 0; }
+  @media (max-width: 880px) {
+    .broadsheet-grid, .directory-cols, .ticket { grid-template-columns: 1fr; }
+    .col { padding: 0 0 24px; border-right: none; border-bottom: 1px solid var(--rule-soft); margin-bottom: 24px; }
+    .ticket-hours { border-left: none; border-top: 1px solid var(--rule-soft); padding: 14px 0 0; }
+  }
 </style>
 </head>
 <body>
-<div class="prev-bar"><strong>Website Preview</strong> for Thrifty Auto Parts &amp; Service · Glendale, CA — Independent redesign concept with interactive chat &amp; estimate demos.</div>
+<div class="preview-bar">Website Preview for Thrifty Auto Parts &amp; Service · Glendale, CA — Independent redesign concept with interactive chat &amp; estimate demos.</div>
 
-<header class="nav">
-  <div class="wrap nav-row">
+<div class="sheet">
+  <header class="masthead">
+    <div class="masthead-logo"><img src="../assets/real-thrifty-auto-glendale-logo.png" alt="Thrifty Auto Parts &amp; Service logo"></div>
+    <h1>Thrifty Auto Parts &amp; Service</h1>
+    <p class="masthead-deck">Honest Repairs. No Surprises. Family Owned &amp; Operated in Glendale Since 1980.</p>
+  </header>
+
+  <div class="edition-bar">
+    <span>GLENDALE EDITION · EST. 1980</span>
+    <span>1125 EAST COLORADO ST., #A, GLENDALE, CA 91208</span>
+    <span>PHONES: <a href="tel:+18182400260">(818) 240-0260</a> · <a href="tel:+18182400263">(818) 240-0263</a></span>
+  </div>
+
+  <section class="broadsheet-grid">
+    <div class="col">
+      <p class="col-kicker">Glendale Garage Report</p>
+      <h2>Built on Repeat Customers Since 1980</h2>
+      <p class="dropcap">Thrifty Auto Parts and Service is a family owned and operated repair shop on East Colorado Street in Glendale. Their goal is simple: superior quality service that turns first-time visitors into repeat customers.</p>
+      <p>From routine tire rotations and factory-recommended 15k/30k/60k/90k inspections to major engine and drivetrain overhauls, their mechanics safety-inspect every vehicle and personally point out current and foreseeable problems before work begins.</p>
+      <button class="btn-cobalt" type="button" data-open-booking>Request a Free Estimate</button>
+    </div>
+
+    <div class="col">
+      <figure class="cutout">
+        <img src="../assets/thrifty-auto-glendale-brakes.jpg" alt="Brake rotor and caliper maintenance">
+        <figcaption>FIG. 1 — Standard and ABS brake inspection, preventive maintenance, and full bumper-to-bumper service.</figcaption>
+      </figure>
+      <figure class="cutout" style="margin-bottom:0;">
+        <img src="../assets/thrifty-auto-glendale-tools.jpg" alt="Mechanic hand tools arranged in shop">
+        <figcaption>FIG. 2 — All parts and service guaranteed by a family-run Glendale team.</figcaption>
+      </figure>
+    </div>
+
+    <div class="col">
+      <div class="bulletin-box">
+        <h3>Shop Guarantees</h3>
+        <ul>
+          <li><strong>Free Estimates:</strong> Call or stop by East Colorado St. before committing to any work.</li>
+          <li><strong>Safety-Inspected:</strong> Mechanics personally point out current and foreseeable issues.</li>
+          <li><strong>Guaranteed Work:</strong> All parts and service guaranteed.</li>
+        </ul>
+      </div>
+      <p class="col-kicker">Direct Desk</p>
+      <p style="font-size:14.5px;"><strong>Primary:</strong> (818) 240-0260<br><strong>Line 2:</strong> (818) 240-0263<br><strong>Email:</strong> ed@thriftyautopartsandservice.com</p>
+      <p style="font-size:14px;color:var(--muted);">Prices are not published online — call or stop by for a free estimate tailored to your vehicle.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="directory-head">
+      <p class="col-kicker">Full-Service Repair Checklist</p>
+      <h2>Bumper-to-Bumper Maintenance &amp; Repair</h2>
+    </div>
+    <div class="directory-cols">
+      <div class="dir-item"><h3>Brakes</h3><p>Standard and ABS brake inspection and repair.</p></div>
+      <div class="dir-item"><h3>Engine</h3><p>Diagnostics &amp; performance; major and minor repair.</p></div>
+      <div class="dir-item"><h3>Electrical</h3><p>Batteries, starting &amp; charging, and electronic systems.</p></div>
+      <div class="dir-item"><h3>Heating &amp; A/C</h3><p>Complete climate system diagnosis and service.</p></div>
+      <div class="dir-item"><h3>Steering &amp; Suspension</h3><p>Including wheel alignment, mounting, and balancing.</p></div>
+      <div class="dir-item"><h3>Drivetrain</h3><p>Axle/CV joints, driveshafts, clutches, differentials, and 4WD.</p></div>
+      <div class="dir-item"><h3>Preventive Maintenance</h3><p>Quick lube &amp; oil change, factory-recommended 15k/30k/60k/90k inspections.</p></div>
+      <div class="dir-item"><h3>Exhaust, Radiator &amp; Towing</h3><p>Exhaust systems, radiator repair/replacement, towing &amp; roadside assistance.</p></div>
+    </div>
+  </section>
+
+  <section class="ticket" id="hours">
     <div>
-      <div class="brand-name">Thrifty Auto Parts &amp; Service</div>
-      <div class="brand-sub">Family Owned in Glendale · Since 1980</div>
+      <div class="ticket-stamp">SHOP WORK ORDER · FREE ESTIMATE STUB</div>
+      <h3>Drop In or Book Ahead</h3>
+      <p>1125 East Colorado St., #A, Glendale, CA 91208<br>Call (818) 240-0260 or (818) 240-0263 — free estimates on every job.</p>
     </div>
-    <nav class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#about">Our Shop</a>
-      <a href="#hours">Hours &amp; Location</a>
-    </nav>
-    <div style="display:flex;gap:10px">
-      <a class="btn btn-outline" href="tel:+18182400260">(818) 240-0260</a>
-      <button class="btn btn-rust" data-open-booking>Free Estimate</button>
+    <div class="ticket-hours">
+      <strong>MON – FRI:</strong> 8:00 AM – 5:00 PM<br>
+      <strong>SATURDAY:</strong> 9:00 AM – 3:00 PM<br>
+      <strong>SUNDAY:</strong> By appointment only
     </div>
-  </div>
-</header>
+    <div>
+      <button class="btn-cobalt" type="button" data-open-booking>Book Service (Demo)</button>
+    </div>
+  </section>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-ticket">
-      <div class="hero-copy">
-        <div class="stamp">Family Owned · Glendale · Est. 1980</div>
-        <h1>Thrifty Auto Parts &amp; Service</h1>
-        <p class="hero-sub">Honest repairs. No surprises.</p>
-        <p class="hero-lead">A family-run Glendale shop that safety-inspects every car, explains what it needs, and gives free estimates — from tire rotations to full overhauls.</p>
-        <div class="hero-ctas">
-          <button class="btn btn-rust" data-open-booking>Request a Free Estimate</button>
-          <a class="btn btn-cobalt" href="tel:+18182400260">Call (818) 240-0260</a>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="../assets/thrifty-auto-glendale-brakes.jpg" alt="Automotive brake maintenance in a workshop — stock photo">
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="promises">
-  <div class="wrap p-grid">
-    <div class="p-item"><strong>Free Estimates</strong><span>Call or stop by East Colorado St. before you commit to any work.</span></div>
-    <div class="p-item"><strong>Safety-Inspected</strong><span>Mechanics personally point out current and foreseeable problems.</span></div>
-    <div class="p-item"><strong>Guaranteed Work</strong><span>All parts and service guaranteed by a family-run Glendale team.</span></div>
-  </div>
+  <footer>
+    <p>Thrifty Auto Parts &amp; Service · 1125 East Colorado St., #A, Glendale, CA 91208</p>
+    <p>This is an independent preview, not the official website of Thrifty Auto Parts &amp; Service.</p>
+    <p>Image credits: Official Thrifty Auto Parts &amp; Service logo from glendalemechanic.com. Brake maintenance and mechanic tools cutout photos via Pexels (Pexels License; official site contains only 277px thumbnails).</p>
+  </footer>
 </div>
-
-<section class="sec" id="services">
-  <div class="wrap">
-    <div class="sec-kicker">Full-Service Repair Checklist</div>
-    <h2>Bumper-to-Bumper Maintenance &amp; Repair</h2>
-    <div class="check-layout">
-      <div class="check-grid">
-        <div class="check-item"><h3>Brakes</h3><p>Standard and ABS brake inspection and repair.</p></div>
-        <div class="check-item"><h3>Engine</h3><p>Diagnostics &amp; performance; major and minor repair.</p></div>
-        <div class="check-item"><h3>Electrical</h3><p>Batteries, starting &amp; charging, and electronic systems.</p></div>
-        <div class="check-item"><h3>Heating &amp; A/C</h3><p>Complete climate system diagnosis and service.</p></div>
-        <div class="check-item"><h3>Steering &amp; Suspension</h3><p>Including wheel alignment, mounting, and balancing.</p></div>
-        <div class="check-item"><h3>Drivetrain</h3><p>Axle/CV joints, driveshafts, clutches, differentials, and 4WD.</p></div>
-        <div class="check-item"><h3>Preventive Maintenance</h3><p>Quick lube &amp; oil change, factory-recommended 15k/30k/60k/90k inspections.</p></div>
-        <div class="check-item"><h3>Exhaust, Radiator &amp; Towing</h3><p>Exhaust systems, radiator repair/replacement, towing &amp; roadside assistance.</p></div>
-      </div>
-      <div class="tools-col">
-        <img src="../assets/thrifty-auto-glendale-tools.jpg" alt="Assorted mechanic hand tools on a garage workbench — stock photo">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="info-band" id="about">
-  <div class="wrap info-grid" id="hours">
-    <div class="card">
-      <div class="sec-kicker">About Our Glendale Shop</div>
-      <h2 style="font-size:32px">Built on Repeat Customers</h2>
-      <p style="color:var(--muted)">Thrifty Auto Parts and Service is a family owned and operated repair shop in Glendale. Their goal is simple: superior quality service that turns first-time visitors into repeat customers.</p>
-      <p style="color:var(--muted)">They specialize in preventive maintenance, guarantee all parts and service, and their mechanics personally point out current and foreseeable problems so there are no surprises.</p>
-      <div class="row"><span>Address</span><strong>1125 East Colorado St., #A, Glendale, CA 91208</strong></div>
-      <div class="row"><span>Phones</span><strong><a href="tel:+18182400260">(818) 240-0260</a> · <a href="tel:+18182400263">(818) 240-0263</a></strong></div>
-      <div class="row"><span>Email</span><strong><a href="mailto:ed@thriftyautopartsandservice.com">ed@thriftyautopartsandservice.com</a></strong></div>
-    </div>
-    <div class="card">
-      <div class="sec-kicker">Shop Hours</div>
-      <h2 style="font-size:32px">Drop In or Book Ahead</h2>
-      <div class="row"><span>Monday – Friday</span><strong>8:00 AM – 5:00 PM</strong></div>
-      <div class="row"><span>Saturday</span><strong>9:00 AM – 3:00 PM</strong></div>
-      <div class="row"><span>Sunday</span><strong>By appointment only</strong></div>
-      <p style="font-size:13.5px;color:var(--muted);margin:14px 0 20px">Prices aren't published online — call or stop by for a free estimate.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button class="btn btn-rust" style="flex:1" data-open-booking>Book Service (Demo)</button>
-        <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=1125+E+Colorado+St%2C+Glendale%2C+CA+91208" target="_blank" rel="noopener">Directions</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div><strong style="color:#fff">Thrifty Auto Parts &amp; Service</strong> · 1125 East Colorado St., #A, Glendale, CA 91208</div>
-      <div>This is an independent preview, not the official website of Thrifty Auto Parts &amp; Service.</div>
-    </div>
-    <div class="foot-credits">
-      <strong>Image credits:</strong>
-      Automotive brake maintenance stock photo (not photographed at this shop) via <a href="https://www.pexels.com/photo/automotive-brake-maintenance-in-workshop-30470930/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-      Mechanic hand tools stock photo (not photographed at this shop) via <a href="https://www.pexels.com/photo/assorted-hand-tools-on-workbench-in-garage-29785581/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-    </div>
-  </div>
-</footer>
-
 <script id="dc-config">window.DEMO_CHAT_CONFIG={"name":"Thrifty Auto Parts & Service","phone":"(818) 240-0260","phoneTel":"+18182400260","address":"1125 East Colorado St., #A, Glendale, CA 91208","colors":{"primary":"#c8321f","onPrimary":"#ffffff","surface":"#f4ecdc","text":"#1d1d1b","tint":"#efd8c7","muted":"#66635d","border":"#e7b4a3","ring":"#f4ecdc"},"hours":[["Monday – Friday","8:00 AM – 5:00 PM"],["Saturday","9:00 AM – 3:00 PM"],["Sunday","By appointment only"]],"days":["By appointment only","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","9:00 AM – 3:00 PM"],"services":["Brakes (standard and ABS)","Engine diagnostics & performance, major and minor repair","Electrical (batteries, starting & charging, electronic systems)","Heating & A/C","Steering & suspension (alignment, mounting and balancing)","Drivetrain (axle/CV joints, driveshafts, clutches, differentials, 4WD)","Maintenance (quick lube, oil change, 15k/30k/60k/90k inspections)","Exhaust, radiator, towing & roadside assistance"],"pricing":{"summary":"Their site doesn’t publish prices—they offer free estimates, so call or stop by.","note":"Call (818) 240-0260."},"book":{"text":"Call (818) 240-0260 or stop by for a free estimate."},"launchLabel":"Ask us anything","email":"ed@thriftyautopartsandservice.com","altPhones":["Also: (818) 240-0263"],"extras":[{"k":["free","estimate","estimates"],"a":"Yes—free estimates. Call (818) 240-0260 or stop by the shop."},{"k":["tow","towing","roadside"],"a":"Their site lists towing & roadside assistance among their services—call (818) 240-0260 for details."},{"k":["guarantee","guaranteed","warranty"],"a":"Their site says they guarantee all parts and service."}],"mapsUrl":"https://www.google.com/maps/dir/?api=1&destination=1125%20E%20Colorado%20St%2C%20Glendale%2C%20CA%2091208","accent":"#c94c24","accentHover":"#a83c1a","onAccent":"#ffffff","surface":"#ffffff","bg":"#faf6ee","text":"#1e2329","muted":"#575f68","tint":"#f7e5de","border":"#dcd3c3","headBg":"#1b3f73","headText":"#faf6ee","fontBody":"'Source Sans 3',system-ui,sans-serif","fontHead":"'Barlow Condensed',sans-serif"};</script>
 <script src="../assets/chat-widget.js" defer></script>
 <script id="db-config">window.DEMO_BOOKING_CONFIG={"name":"Thrifty Auto Parts & Service","mode":"light","accent":"#c94c24","accentHover":"#a83c1a","onAccent":"#ffffff","surface":"#ffffff","bg":"#faf6ee","text":"#1e2329","muted":"#575f68","tint":"#f7e5de","border":"#dcd3c3","headBg":"#1b3f73","headText":"#faf6ee","fontBody":"'Source Sans 3',system-ui,sans-serif","fontHead":"'Barlow Condensed',sans-serif","badge":"Interactive Booking Demo","serviceLabel":"Choose a service","services":[{"name":"Brakes","desc":"Standard and ABS."},{"name":"Engine","desc":"Diagnostics & performance; major and minor repair."},{"name":"Electrical","desc":"Batteries, starting & charging, electronic systems."},{"name":"Heating & A/C","desc":"Climate system service."},{"name":"Steering & suspension","desc":"Including alignment, mounting and balancing."},{"name":"Drivetrain","desc":"Axle/CV joints, driveshafts, clutches, differentials, 4WD."},{"name":"Maintenance","desc":"Quick lube & oil change, 15k/30k/60k/90k inspections."},{"name":"Exhaust, radiator & towing","desc":"Exhaust, radiator repair, towing & roadside assistance."},{"name":"Auto parts inquiry","desc":"Ask about a part for your vehicle."}],"visitLabel":"Request type","visitTypes":["Service Drop-Off","Parts Check"],"dateLabel":"Pick a preferred day & time","weekdayHours":[null,["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["08:00","17:00"],["09:00","15:00"]],"slotMinutes":30,"hoursNote":"Demo times shown only for the listed hours (Monday – Friday, 8:00 AM – 5:00 PM; Saturday, 9:00 AM – 3:00 PM). Sunday is by appointment only — call (818) 240-0260.","notesLabel":"Vehicle & details","notesPlaceholder":"Optional: vehicle year, make, model — or the part you need","submitLabel":"Request Service Time (Demo)","confirmHeading":"Request received (demo)","customerWord":"customer","demoCallout":"Interactive demo preview — no real appointment was made and nothing was sent. On your live site, service and parts requests go straight to your email or phone by text (or sync with your booking calendar), and the customer gets an automatic confirmation. For anything urgent, customers can still call (818) 240-0260."};</script>

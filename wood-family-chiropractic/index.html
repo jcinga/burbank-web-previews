@@ -1,230 +1,329 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Wood Family Chiropractic — Burbank, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --bg:#f8f7f3; --surface:#ffffff; --euc:#1f4b47; --euc2:#153633;
-  --sage:#d9e5e1; --clay:#b97a56; --ink:#1a2b29; --muted:#546664; --line:#d3dfdc;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'IBM Plex Mono',monospace}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-
-.prev-bar{background:var(--euc2);color:#d7e7e4;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:2px solid var(--clay)}
-.prev-bar strong{color:#f0c4a8}
-
-header.nav{position:sticky;top:0;z-index:40;background:rgba(248,247,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0}
-.brand-name{font-family:'DM Serif Display',Georgia,serif;font-size:23px;color:var(--euc);line-height:1.1}
-.brand-sub{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);font-weight:700}
-.nav-links{display:flex;gap:22px;font-size:14px;font-weight:600;color:var(--muted)}
-.nav-links a:hover{color:var(--euc)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;border:1.5px solid transparent;transition:all .15s}
-.btn-euc{background:var(--euc);color:#fff}
-.btn-euc:hover{background:var(--euc2)}
-.btn-clay{background:var(--clay);color:#fff}
-.btn-clay:hover{background:#9f6443}
-.btn-outline{border-color:var(--euc);color:var(--euc);background:transparent}
-.btn-outline:hover{background:var(--euc);color:#fff}
-
-/* Calm Wellness Split Hero */
-.hero{padding:56px 0 68px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.free-badge{display:inline-flex;align-items:center;gap:8px;background:var(--sage);color:var(--euc);padding:7px 14px;border-radius:999px;font-size:12.5px;font-weight:700;margin-bottom:18px}
-h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(42px,5.4vw,66px);line-height:1.04;color:var(--euc);margin:0 0 16px}
-.hero-sub{font-size:19px;font-weight:600;color:var(--clay);margin:0 0 12px}
-.hero-lead{font-size:16px;color:var(--muted);margin:0 0 28px;max-width:520px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
-.hero-photo{border-radius:20px;overflow:hidden;box-shadow:0 24px 48px rgba(31,75,71,.12);border:1px solid var(--line)}
-.hero-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
-
-/* Modalities Grid */
-.sec{padding:68px 0}
-.sec-kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--clay);font-weight:500;margin-bottom:6px}
-h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(30px,3.8vw,44px);line-height:1.1;color:var(--euc);margin:0 0 12px}
-.mod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
-.mod-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
-.mod-card h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;color:var(--euc);margin:0 0 8px}
-.mod-card p{margin:0;font-size:14px;color:var(--muted)}
-
-/* Dr. Ron Wood Bio Band */
-.bio-band{background:var(--sage);padding:68px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.bio-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
-.bio-photo{border-radius:18px;overflow:hidden;border:4px solid #fff;box-shadow:0 18px 36px rgba(31,75,71,.1)}
-.bio-photo img{width:100%;aspect-ratio:3/4;max-height:460px;object-fit:cover}
-
-/* Insurance & Pricing */
-.ins-card{background:var(--euc);color:#fff;border-radius:18px;padding:40px;margin-bottom:36px}
-.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}
-.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600}
-.rate-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
-.rate-strip strong{display:block;font-family:'DM Serif Display',serif;font-size:22px;color:#f0c4a8;font-weight:400}
-.rate-strip span{font-size:13.5px;color:#cfe2df}
-
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px}
-.h-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
-.h-row:last-of-type{border-bottom:none}
-
-footer{background:var(--euc2);color:#c3dad6;padding:40px 0 34px;font-size:13px}
-.foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14)}
-.foot-credits{margin-top:14px;font-size:12px;color:#93b3ae;line-height:1.7}
-.foot-credits a{color:#f0c4a8;text-decoration:underline}
-
-@media(max-width:960px){
-  .mod-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:820px){
-  .nav-links{display:none}
-  .hero-grid,.bio-grid,.rate-strip,.visit-grid,.mod-grid{grid-template-columns:1fr}
-}
+  :root {
+    --alabaster: #f7f5f0;
+    --sage-pale: #e8eee9;
+    --eucalyptus: #335447;
+    --clay: #a86446;
+    --ink: #1e2a25;
+    --muted: #58655e;
+    --rule: #d7dfd9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--alabaster);
+    color: var(--ink);
+    font-family: 'DM Sans', system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  .preview-bar {
+    background: var(--eucalyptus);
+    color: #e4ede8;
+    font-size: 12px;
+    padding: 7px 16px;
+    text-align: center;
+  }
+  /* 50/50 Full-Height Split-Screen Hero */
+  header.split-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 86vh;
+    border-bottom: 1px solid var(--rule);
+  }
+  .split-photo {
+    position: relative;
+    min-height: 460px;
+    overflow: hidden;
+  }
+  .split-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .split-copy {
+    padding: 44px 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--alabaster);
+  }
+  .split-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .split-nav a { color: var(--eucalyptus); text-decoration: none; margin-left: 18px; font-weight: 500; }
+  .hero-body { margin: auto 0; padding: 36px 0; }
+  .pill {
+    display: inline-block;
+    background: var(--sage-pale);
+    color: var(--eucalyptus);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .split-copy h1 {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(38px, 4.4vw, 56px);
+    line-height: 1.08;
+    margin: 0 0 18px;
+    color: var(--eucalyptus);
+    font-weight: 600;
+  }
+  .split-copy p.lead {
+    font-size: 17.5px;
+    color: var(--muted);
+    max-width: 480px;
+    margin: 0 0 28px;
+  }
+  .cta-pair { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+  .btn-euc {
+    background: var(--eucalyptus);
+    color: #fff;
+    border: none;
+    padding: 14px 26px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-euc:hover { background: #274338; }
+  .phone-link {
+    color: var(--clay);
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  .split-foot {
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+    padding-top: 16px;
+  }
+  /* Zig-Zag Alternating Editorial Bands */
+  .zigzag {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    border-bottom: 1px solid var(--rule);
+  }
+  .zz-text {
+    padding: 68px 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .zz-text.tinted { background: var(--sage-pale); }
+  .zz-media img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+    display: block;
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--clay);
+    margin: 0 0 10px;
+  }
+  .zz-text h2 {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 34px;
+    line-height: 1.18;
+    margin: 0 0 16px;
+    color: var(--eucalyptus);
+  }
+  .zz-text p { margin: 0 0 14px; color: var(--muted); font-size: 16px; }
+  /* Clean 2-col Modalities Index inside Zig-Zag */
+  .mod-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 28px;
+    margin-top: 8px;
+  }
+  .mod-item { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .mod-item h3 { font-family: 'Lora', Georgia, serif; font-size: 18px; margin: 0 0 4px; color: var(--eucalyptus); }
+  .mod-item p { font-size: 14px; margin: 0; color: var(--muted); }
+  .ins-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 14px 0 20px;
+  }
+  .ins-tags span {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    color: var(--eucalyptus);
+  }
+  /* Open Uncluttered Hours & Booking Band */
+  .open-hours {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 72px 32px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .open-hours h2 {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 34px;
+    color: var(--eucalyptus);
+    margin: 8px 0 14px;
+  }
+  .hr-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 15.5px;
+  }
+  footer {
+    background: var(--sage-pale);
+    border-top: 1px solid var(--rule);
+    padding: 26px 32px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  footer p { margin: 4px auto; max-width: 860px; }
+  @media (max-width: 900px) {
+    header.split-hero, .zigzag, .open-hours { grid-template-columns: 1fr; }
+    .split-copy, .zz-text { padding: 36px 24px; }
+    .mod-list { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
-<div class="prev-bar"><strong>Website Preview</strong> for Wood Family Chiropractic · Burbank, CA — Independent redesign concept with interactive chat &amp; appointment demos.</div>
+<div class="preview-bar">Website Preview for Wood Family Chiropractic · Burbank, CA — Independent redesign concept with interactive chat &amp; appointment demos.</div>
 
-<header class="nav">
-  <div class="wrap nav-row">
-    <div>
-      <div class="brand-name">Wood Family Chiropractic</div>
-      <div class="brand-sub">Burbank · Second-Generation Care</div>
+<header class="split-hero">
+  <div class="split-photo">
+    <img src="../assets/wood-family-chiropractic-room.jpg" alt="Calm chiropractic wellness treatment room">
+  </div>
+  <div class="split-copy">
+    <div class="split-nav">
+      <span>Burbank · Est. Second Generation</span>
+      <div>
+        <a href="#treatments">Treatments</a>
+        <a href="#doctor">Dr. Wood</a>
+        <a href="#insurance">Insurance</a>
+        <a href="#hours">Hours</a>
+      </div>
     </div>
-    <nav class="nav-links">
-      <a href="#care">Treatments</a>
-      <a href="#doctor">Dr. Ron Wood</a>
-      <a href="#insurance">Insurance &amp; Rates</a>
-      <a href="#hours">Hours</a>
-    </nav>
-    <div style="display:flex;gap:10px">
-      <a class="btn btn-outline" href="tel:+18185571337">(818) 557-1337</a>
-      <button class="btn btn-euc" data-open-booking>Free Consultation</button>
+
+    <div class="hero-body">
+      <div class="pill">✦ Free Initial Consultation for New Patients</div>
+      <h1>Wood Family Chiropractic</h1>
+      <p class="lead">Finding the cause — not just masking the pain. Second-generation chiropractic care, rehabilitation, and Swedish massage on West Olive Avenue in Burbank, led by Dr. Ron A. Wood, D.C.</p>
+      <div class="cta-pair">
+        <button class="btn-euc" type="button" data-open-booking>Book Free Consultation</button>
+        <a class="phone-link" href="tel:+18185571337">Call (818) 557-1337</a>
+      </div>
+    </div>
+
+    <div class="split-foot">
+      2811 W. Olive Ave., Burbank, CA 91505 · Monday, Wednesday &amp; Friday 9:00 AM – 6:00 PM
     </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="free-badge">✦ Free Initial Consultation for New Patients</div>
-      <h1>Wood Family Chiropractic</h1>
-      <p class="hero-sub">Finding the cause — not just masking the pain.</p>
-      <p class="hero-lead">Second-generation chiropractic care, rehabilitation, and Swedish massage on West Olive Avenue in Burbank, led by Dr. Ron A. Wood, D.C.</p>
-      <div class="hero-ctas">
-        <button class="btn btn-euc" data-open-booking>Book Free Consultation</button>
-        <a class="btn btn-outline" href="tel:+18185571337">Call (818) 557-1337</a>
-      </div>
-      <div class="mono" style="font-size:12.5px;color:var(--muted)">2811 W. OLIVE AVE., BURBANK, CA 91505 · MON / WED / FRI 9 AM – 6 PM</div>
-    </div>
-    <div class="hero-photo">
-      <img src="../assets/wood-family-chiropractic-room.jpg" alt="Calm wellness treatment room with massage table — stock photo">
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="care">
-  <div class="wrap">
-    <div class="sec-kicker">Chiropractic &amp; Wellness Modalities</div>
-    <h2>Hands-On Care &amp; Rehabilitation</h2>
-    <div class="mod-grid">
-      <div class="mod-card"><h3>Spinal Adjustments</h3><p>Correct misalignments and reduced motion of the spine.</p></div>
-      <div class="mod-card"><h3>Ultrasound</h3><p>Reduces inflammation, swelling and pain in deep tissue.</p></div>
-      <div class="mod-card"><h3>Electrical Stimulation</h3><p>Interferential and muscle stimulation for pain and spasm.</p></div>
-      <div class="mod-card"><h3>Intersegmental Traction</h3><p>Gentle relief for disc problems and nerve compression.</p></div>
-      <div class="mod-card"><h3>Therapeutic Massage</h3><p>Swedish massage in ½-hour, 1-hour and 1½-hour sessions.</p></div>
-      <div class="mod-card"><h3>Orthopedic Appliances</h3><p>Custom-fitted supports designed to aid healing.</p></div>
-      <div class="mod-card"><h3>Therapeutic Exercise</h3><p>Targeted movement to keep the body balanced between visits.</p></div>
-      <div class="mod-card"><h3>Wellness Supplementation</h3><p>Supporting nutrients to assist recovery and daily wellness.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="bio-band" id="doctor">
-  <div class="wrap bio-grid">
-    <div>
-      <div class="sec-kicker">Clinic Director</div>
+<main>
+  <!-- Zig-Zag Band 1: Text Left / Photo Right -->
+  <section class="zigzag" id="doctor">
+    <div class="zz-text">
+      <p class="eyebrow">Clinic Director</p>
       <h2>Ron A. Wood, D.C.</h2>
-      <p style="font-size:16px;color:var(--ink)">Clinic director Ron A. Wood, D.C. is the second in his family to dedicate his life to chiropractic care.</p>
-      <p style="font-size:15.5px;color:var(--muted)">He trained at the Los Angeles College of Chiropractic and in spinal cord injury and stroke rehabilitation at Cal State Northridge. The clinic's goal is clear: find the underlying cause of your problem and correct it — not just treat the symptoms.</p>
-      <div style="margin-top:24px">
-        <button class="btn btn-clay" data-open-booking>Schedule Your Free First Visit</button>
-      </div>
+      <p>Clinic director Ron A. Wood, D.C. is the second in his family to dedicate his life to chiropractic care. He trained at the Los Angeles College of Chiropractic and in spinal cord injury and stroke rehabilitation at Cal State Northridge.</p>
+      <p>The clinic’s goal is clear: find the underlying cause of your problem and correct it — not just treat the symptoms.</p>
+      <div><button class="btn-euc" type="button" data-open-booking style="margin-top:8px;">Schedule Your Free First Visit</button></div>
     </div>
-    <div class="bio-photo">
-      <img src="../assets/wood-family-chiropractic-towels.jpg" alt="Calm wellness studio interior with rolled towels — stock photo">
+    <div class="zz-media">
+      <img src="../assets/wood-family-chiropractic-towels.jpg" alt="Rolled linen towels and calm wellness setting">
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec" id="insurance">
-  <div class="wrap">
-    <div class="ins-card">
-      <div class="sec-kicker" style="color:#f0c4a8">Insurance &amp; Payment Options</div>
-      <h2 style="color:#fff">Insurance Accepted — Claims Processed for You</h2>
-      <div class="pill-row">
-        <span class="pill">All PPO Plans</span>
-        <span class="pill">American Specialty Health (ASH)</span>
-        <span class="pill">Optum Health Plans (ACN)</span>
-        <span class="pill">Motion Picture</span>
-        <span class="pill">SAG</span>
-        <span class="pill">Most Group Insurance Plans</span>
-      </div>
-      <div class="rate-strip">
-        <div><strong>Free Initial Consultation</strong><span>One complimentary initial consultation for new patients.</span></div>
-        <div><strong>Insurance Billing</strong><span>Claims processed for you — you pay your deductible or coinsurance.</span></div>
-        <div><strong>Cash Rates Available</strong><span>Call for current cash rates. Cash or check only — no credit/debit cards.</span></div>
+  <!-- Zig-Zag Band 2: Modalities Left / Insurance Right -->
+  <section class="zigzag" id="treatments">
+    <div class="zz-text">
+      <p class="eyebrow">Chiropractic &amp; Wellness Modalities</p>
+      <h2>Hands-On Care &amp; Rehabilitation</h2>
+      <div class="mod-list">
+        <div class="mod-item"><h3>Spinal Adjustments</h3><p>Correct misalignments and reduced motion of the spine.</p></div>
+        <div class="mod-item"><h3>Ultrasound</h3><p>Reduces inflammation, swelling, and pain in deep tissue.</p></div>
+        <div class="mod-item"><h3>Electrical Stimulation</h3><p>Interferential and muscle stimulation for pain and spasm.</p></div>
+        <div class="mod-item"><h3>Intersegmental Traction</h3><p>Gentle relief for disc problems and nerve compression.</p></div>
+        <div class="mod-item"><h3>Therapeutic Massage</h3><p>Swedish massage in ½-hour, 1-hour, and 1½-hour sessions.</p></div>
+        <div class="mod-item"><h3>Orthopedic Appliances</h3><p>Custom-fitted supports designed to aid healing.</p></div>
+        <div class="mod-item"><h3>Therapeutic Exercise</h3><p>Targeted movement to keep the body balanced between visits.</p></div>
+        <div class="mod-item"><h3>Wellness Supplementation</h3><p>Supporting nutrients to assist recovery and daily wellness.</p></div>
       </div>
     </div>
 
-    <div class="visit-grid" id="hours">
-      <div class="card">
-        <div class="sec-kicker">Burbank Clinic</div>
-        <h2 style="font-size:28px">Location &amp; Contact</h2>
-        <div class="h-row"><span>Address</span><strong>2811 W. Olive Ave., Burbank, CA 91505</strong></div>
-        <div class="h-row"><span>Phone</span><strong><a href="tel:+18185571337" style="color:var(--euc)">(818) 557-1337</a></strong></div>
-        <div class="h-row"><span>Email</span><strong><a href="mailto:wood_famchiro@yahoo.com">wood_famchiro@yahoo.com</a></strong></div>
-        <div style="margin-top:18px">
-          <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=2811+W+Olive+Ave%2C+Burbank%2C+CA+91505" target="_blank" rel="noopener">Get Directions</a>
-        </div>
+    <div class="zz-text tinted" id="insurance">
+      <p class="eyebrow">Insurance &amp; Payment Options</p>
+      <h2>Insurance Accepted — Claims Processed for You</h2>
+      <p>Wood Family Chiropractic accepts most group insurance plans and processes your claims so you simply pay your deductible or coinsurance.</p>
+      <div class="ins-tags">
+        <span>All PPO Plans</span>
+        <span>American Specialty Health (ASH)</span>
+        <span>Optum Health Plans (ACN)</span>
+        <span>Motion Picture</span>
+        <span>SAG</span>
+        <span>Most Group Insurance Plans</span>
       </div>
-      <div class="card">
-        <div class="sec-kicker">Clinic Hours</div>
-        <h2 style="font-size:28px">Monday, Wednesday &amp; Friday</h2>
-        <div class="h-row"><span>Monday, Wednesday, Friday</span><strong>9:00 AM – 6:00 PM</strong></div>
-        <div class="h-row"><span>Major Holidays</span><strong>Closed</strong></div>
-        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 18px">Hours and pricing details as published on woodfamilychiro.com — please call (818) 557-1337 to confirm.</p>
-        <button class="btn btn-euc" style="width:100%" data-open-booking>Request Appointment (Demo)</button>
-      </div>
+      <p><strong>Free Initial Consultation:</strong> One complimentary initial consultation for new patients.</p>
+      <p><strong>Cash Rates Available:</strong> Call (818) 557-1337 for current cash rates. <em>Cash or check only — no credit/debit cards.</em></p>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- Open Uncluttered Hours & Booking Band -->
+  <section class="open-hours" id="hours">
+    <div>
+      <p class="eyebrow">Burbank Clinic</p>
+      <h2>Visit on West Olive Avenue</h2>
+      <p style="color:var(--muted);">2811 W. Olive Ave., Burbank, CA 91505<br>Phone: <a href="tel:+18185571337" style="color:var(--eucalyptus);font-weight:600;">(818) 557-1337</a><br>Email: wood_famchiro@yahoo.com</p>
+      <button class="btn-euc" type="button" data-open-booking style="margin-top:10px;">Request Appointment (Demo)</button>
+    </div>
+    <div>
+      <div class="hr-row"><span>Monday, Wednesday, Friday</span><strong>9:00 AM – 6:00 PM</strong></div>
+      <div class="hr-row"><span>Major Holidays</span><strong>Closed</strong></div>
+      <p style="font-size:13px;color:var(--muted);margin-top:12px;">Hours and payment details as published on woodfamilychiro.com — please call (818) 557-1337 to confirm.</p>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div><strong style="color:#fff">Wood Family Chiropractic</strong> · 2811 W. Olive Ave., Burbank, CA 91505</div>
-      <div>This is an independent preview, not the official website of Wood Family Chiropractic.</div>
-    </div>
-    <div class="foot-credits">
-      <strong>Image credits:</strong>
-      Wellness treatment room stock photo (not photographed at this clinic) via <a href="https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-      Wellness studio rolled towels stock photo (not photographed at this clinic) via <a href="https://www.pexels.com/photo/luxurious-spa-interior-with-rolled-towels-29962514/" target="_blank" rel="noopener">Pexels</a> (Pexels License).
-    </div>
-  </div>
+  <p>Wood Family Chiropractic · 2811 W. Olive Ave., Burbank, CA 91505</p>
+  <p>This is an independent preview, not the official website of Wood Family Chiropractic.</p>
+  <p>Image credits: Wellness treatment room and linen towel photos via Pexels (Pexels License; official site woodfamilychiro.com contains only 320px medical clipart and 3D anatomy stock graphics).</p>
 </footer>
-
 <script id="dc-config">window.DEMO_CHAT_CONFIG={"name":"Wood Family Chiropractic","phone":"(818) 557-1337","phoneTel":"+18185571337","address":"2811 W. Olive Ave., Burbank, CA 91505","colors":{"primary":"#2f5d50","onPrimary":"#ffffff","surface":"#ffffff","text":"#22332e","tint":"#e8edec","muted":"#6d7875","border":"#c1ceca","ring":"#ffffff"},"hours":[["Monday, Wednesday, Friday","9:00 AM – 6:00 PM"],["Major holidays","Closed"]],"days":["Not listed — please call","9:00 AM – 6:00 PM","Not listed — please call","9:00 AM – 6:00 PM","Not listed — please call","9:00 AM – 6:00 PM","Not listed — please call"],"services":["Spinal adjustments","Ultrasound","Electrical stimulation","Intersegmental traction","Therapeutic massage (½-hour, 1-hour and 1½-hour sessions)","Orthopedic appliances","Therapeutic exercise","Wellness supplementation"],"pricing":{"summary":"Your first consultation is free. Claims are processed for you—you pay your deductible/coinsurance. No insurance? Cash rates are available (call for current rates; cash or check only—no cards).","lines":["Accepted: all PPO plans, American Specialty Health (ASH), Optum Health Plans (ACN), Motion Picture, SAG, and most group insurance plans"],"note":"Pricing details as published on woodfamilychiro.com."},"book":{"text":"Call (818) 557-1337 to book your free initial consultation. Same-day treatment is possible as the schedule allows."},"launchLabel":"Ask us anything","email":"wood_famchiro@yahoo.com","hoursNote":"Hours from the clinic’s website—call to confirm.","servicesIntro":"Dr. Ron A. Wood, D.C. treats auto, sports, home and work-related injuries:","chips":{"book":"Book / Contact","pricing":"Pricing & insurance"},"extras":[{"k":["insurance","ppo","sag","motion picture","ash","optum","medical","covered","coverage","accept"],"a":"They accept all PPO plans, American Specialty Health (ASH), Optum Health Plans (ACN), Motion Picture, SAG, and most group insurance plans. They process claims for you; you pay your deductible/coinsurance."},{"k":["free","consultation","new patient","first visit","first time"],"a":"Yes—new patients get one free initial consultation. Call (818) 557-1337 to book."},{"k":["cash","card","cards","credit"],"a":"No insurance? Cash rates are available—call for current rates. Their site says cash or check only (no cards)."},{"k":["massage"],"a":"Yes—Swedish therapeutic massage in ½-hour, 1-hour and 1½-hour sessions."},{"k":["doctor","dr","wood","experience"],"a":"Clinic director Ron A. Wood, D.C. has over thirty years of experience and is the second in his family to practice chiropractic."}],"mapsUrl":"https://www.google.com/maps/dir/?api=1&destination=2811%20W%20Olive%20Ave%2C%20Burbank%2C%20CA%2091505","accent":"#1f4b47","accentHover":"#153633","onAccent":"#ffffff","surface":"#ffffff","bg":"#f8f7f3","text":"#1a2b29","muted":"#546664","tint":"#e3eeeb","border":"#d3dfdc","headBg":"#1f4b47","headText":"#f8f7f3","fontBody":"'Plus Jakarta Sans',system-ui,sans-serif","fontHead":"'DM Serif Display',Georgia,serif"};</script>
 <script src="../assets/chat-widget.js" defer></script>
 <script id="db-config">window.DEMO_BOOKING_CONFIG={"name":"Wood Family Chiropractic","mode":"light","accent":"#1f4b47","accentHover":"#153633","onAccent":"#ffffff","surface":"#ffffff","bg":"#f8f7f3","text":"#1a2b29","muted":"#546664","tint":"#e3eeeb","border":"#d3dfdc","headBg":"#1f4b47","headText":"#f8f7f3","fontBody":"'Plus Jakarta Sans',system-ui,sans-serif","fontHead":"'DM Serif Display',Georgia,serif","services":[{"name":"Spinal adjustments","desc":"Correct misalignments and reduced motion of the spine."},{"name":"Ultrasound","desc":"Reduces inflammation, swelling and pain in deep tissue."},{"name":"Electrical stimulation","desc":"Interferential and muscle stimulation for pain and spasm."},{"name":"Intersegmental traction","desc":"Relief for disc problems and nerve compression."},{"name":"Therapeutic massage","desc":"Swedish massage in ½-hour, 1-hour and 1½-hour sessions."},{"name":"Orthopedic appliances","desc":"Custom-fitted supports for healing."},{"name":"Therapeutic exercise","desc":"Keeps the body balanced between visits."},{"name":"Wellness supplementation","desc":"Supporting nutrients for recovery."}],"visitTypes":["New Patient","Returning Patient"],"visitNote":"New patients get one free initial consultation.","weekdayHours":[null,["09:00","18:00"],null,["09:00","18:00"],null,["09:00","18:00"],null],"closedHolidays":true,"slotMinutes":30,"dateCount":8,"hoursNote":"Demo time requests shown only for the clinic's listed open days (Monday, Wednesday, Friday, 9:00 AM – 6:00 PM; closed major holidays). Hours from the clinic's website — call to confirm.","customerWord":"patient"};</script>

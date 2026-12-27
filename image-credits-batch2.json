@@ -1,144 +1,224 @@
 {
-  "keithley-plumbing": [
-    {
-      "file": "assets/keithley-plumbing-faucet.jpg",
-      "what": "Stock photo of a kitchen faucet over a sink (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/close-up-of-kitchen-faucet-over-sink-32633673/",
-      "license": "Pexels License"
+  "generated": "2026-12-26",
+  "batch": 2,
+  "note": "Audit of real photos pulled from each business's official website vs. local Pexels stock fallbacks where a site had no usable photography.",
+  "sites": {
+    "keithley-plumbing": {
+      "official_website": "https://www.keithleyplumbing.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-keithley-plumbing-solder.jpg",
+          "source_url": "https://www.keithleyplumbing.com/wp-content/uploads/2015/02/SODER.jpg",
+          "description": "Copper pipe soldering with a torch (banner photo from keithleyplumbing.com)",
+          "dimensions": "1654x538"
+        },
+        {
+          "file": "../assets/real-keithley-plumbing-logo.png",
+          "source_url": "https://www.keithleyplumbing.com/wp-content/uploads/2015/02/Logo.png",
+          "description": "Keithley Plumbing wordmark logo from keithleyplumbing.com",
+          "dimensions": "400x82"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/keithley-plumbing-faucet.jpg",
+          "source": "Pexels stock fallback",
+          "description": "Brushed brass faucet fixture (secondary detail photo)"
+        }
+      ]
     },
-    {
-      "file": "assets/keithley-plumbing-pipes.jpg",
-      "what": "Stock photo of plumbing wrench and pipe fittings on a blueprint sketch (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/wrench-and-pipes-on-sketch-14953886/",
-      "license": "Pexels License"
+    "right-price-rooter": {
+      "official_website": "https://rightpricerooter.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-right-price-rooter-logo.png",
+          "source_url": "https://rightpricerooter.com/wp-content/uploads/2018/02/cropped-Logo-270x270.png",
+          "description": "Right Price Rooter mascot emblem from rightpricerooter.com",
+          "dimensions": "270x270"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/right-price-rooter-sink.jpg",
+          "source": "Pexels stock fallback (official site has only mascot logo, coupon graphics, and a 300x300 text-overlaid bathroom thumbnail)",
+          "description": "Dark-lit sink & plumbing fixture background for full-bleed hero"
+        }
+      ]
+    },
+    "abc-auto-electric": {
+      "official_website": "http://abcae.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-abc-auto-electric-bay.jpg",
+          "source_url": "http://abcae.com/images/slider/image_01.jpg",
+          "description": "Technician inspecting engine bay from abcae.com",
+          "dimensions": "1600x500"
+        },
+        {
+          "file": "../assets/real-abc-auto-electric-tools.jpg",
+          "source_url": "http://abcae.com/images/samples/960x680/image_01.jpg",
+          "description": "Shop wall of metric/SAE socket sets and diagnostic tools from abcae.com",
+          "dimensions": "960x680"
+        },
+        {
+          "file": "../assets/real-abc-auto-electric-alternator.jpg",
+          "source_url": "http://www.abcae.com/images/samples/570x380/image_03.jpg",
+          "description": "Engine alternator and serpentine belt assembly from abcae.com",
+          "dimensions": "570x380"
+        },
+        {
+          "file": "../assets/real-abc-auto-electric-ac.jpg",
+          "source_url": "http://www.abcae.com/images/samples/570x380/image_04.jpg",
+          "description": "A/C manifold diagnostic gauges connected to engine bay from abcae.com",
+          "dimensions": "570x380"
+        },
+        {
+          "file": "../assets/real-abc-auto-electric-lift.jpg",
+          "source_url": "http://www.abcae.com/images/samples/570x380/image_07.jpg",
+          "description": "Vehicle on hydraulic lift inside service bay from abcae.com",
+          "dimensions": "570x380"
+        },
+        {
+          "file": "../assets/real-abc-auto-electric-logo.png",
+          "source_url": "http://abcae.com/images/logos/abc-auto-electric-logo.png",
+          "description": "ABC Auto Electric logo from abcae.com",
+          "dimensions": "370x100"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "thrifty-auto-glendale": {
+      "official_website": "https://glendalemechanic.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-thrifty-auto-glendale-logo.png",
+          "source_url": "https://glendalemechanic.com/images/logo.png",
+          "description": "Thrifty Auto Parts & Service 'Family Owned and Operated Since 1980' logo from glendalemechanic.com",
+          "dimensions": "274x153"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/thrifty-auto-glendale-brakes.jpg",
+          "source": "Pexels stock fallback (official site only has two 277x241 thumbnails and a 400x330 map image)",
+          "description": "Brake rotor and shop service cutout photo"
+        },
+        {
+          "file": "../assets/thrifty-auto-glendale-tools.jpg",
+          "source": "Pexels stock fallback",
+          "description": "Mechanic hand tools cutout photo"
+        }
+      ]
+    },
+    "marios-italian-deli": {
+      "official_website": "https://www.mariosdeli.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-marios-italian-deli-logo.png",
+          "source_url": "https://www.mariosdeli.com/images/logo.gif",
+          "description": "Mario's Italian Deli & Market tricolor logo from mariosdeli.com",
+          "dimensions": "193x114"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/marios-italian-deli-sub.jpg",
+          "source": "Pexels stock fallback (official site mariosdeli.com contains only logo.gif, phnumber.gif, PDF menu, and a YouTube embed)",
+          "description": "Italian submarine sandwich hero banner"
+        },
+        {
+          "file": "../assets/marios-italian-deli-spread.jpg",
+          "source": "Pexels stock fallback",
+          "description": "Italian charcuterie and antipasto spread"
+        }
+      ]
+    },
+    "seed-bakery-pasadena": {
+      "official_website": "https://www.seedbakerypasadena.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-seed-bakery-banner.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_83a4763a02974ae39c203861eb1ae340.jpg",
+          "description": "Artisan bread shaping on flour-dusted board from seedbakerypasadena.com",
+          "dimensions": "1800x801"
+        },
+        {
+          "file": "../assets/real-seed-bakery-boule.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_134b2d17bb61489a9330698dc42baf0b.jpg",
+          "description": "Freshly baked artisan boule loaf from seedbakerypasadena.com",
+          "dimensions": "720x540"
+        },
+        {
+          "file": "../assets/real-seed-bakery-batard.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_7d7775b31154498d82efaed68161cf44.jpg",
+          "description": "Rustic fruit & nut batard loaf from seedbakerypasadena.com",
+          "dimensions": "720x540"
+        },
+        {
+          "file": "../assets/real-seed-bakery-oven.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_06c1b0f083f0495f88f851a7d964f572.jpg",
+          "description": "Deck oven with proofing sourdough rounds on wooden peel from seedbakerypasadena.com",
+          "dimensions": "576x768"
+        },
+        {
+          "file": "../assets/real-seed-bakery-mill.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_9d926ec655c240b996aca724a8f3d132.jpg",
+          "description": "In-house stone grain mill from seedbakerypasadena.com",
+          "dimensions": "576x879"
+        },
+        {
+          "file": "../assets/real-seed-bakery-bannetons.jpg",
+          "source_url": "https://static.wixstatic.com/media/41b5fb_d62ce36218744a2c92f46aff6896ac1d.jpg",
+          "description": "Sourdough loaves proofing in linen-lined bannetons from seedbakerypasadena.com",
+          "dimensions": "720x823"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "wood-family-chiropractic": {
+      "official_website": "http://woodfamilychiro.com",
+      "real_site_assets": [],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/wood-family-chiropractic-room.jpg",
+          "source": "Pexels stock fallback (official site woodfamilychiro.com contains only 320px medical clipart / 3D anatomy stock graphics and a blue gradient background)",
+          "description": "Calm treatment room interior"
+        },
+        {
+          "file": "../assets/wood-family-chiropractic-towels.jpg",
+          "source": "Pexels stock fallback",
+          "description": "Rolled linen towels and wellness table detail"
+        }
+      ]
+    },
+    "salon-de-la-v": {
+      "official_website": "https://www.salondelav.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-salon-de-la-v-editorial.jpg",
+          "source_url": "https://static.wixstatic.com/media/a6d9f3_ad2a19b8ef0344eb9434b0fc21aafb0f~mv2.jpg",
+          "description": "High-fashion dark studio editorial portrait from salondelav.com",
+          "dimensions": "1800x1200"
+        },
+        {
+          "file": "../assets/real-salon-de-la-v-logo.png",
+          "source_url": "https://static.wixstatic.com/media/a6d9f3_0b3301a2b5f649dc8512878c65102efe~mv2_d_4800_4800_s_4_2.png",
+          "description": "Salon de la V ornate monogram crest from salondelav.com",
+          "dimensions": "600x600"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/salon-de-la-v-interior.jpg",
+          "source": "Pexels stock fallback (secondary staggered gallery photo)",
+          "description": "Warm salon styling stations interior"
+        },
+        {
+          "file": "../assets/salon-de-la-v-tools.jpg",
+          "source": "Pexels stock fallback (secondary staggered gallery photo)",
+          "description": "Precision shears and styling tools detail"
+        }
+      ]
     }
-  ],
-  "right-price-rooter": [
-    {
-      "file": "assets/right-price-rooter-sink.jpg",
-      "what": "Stock photo of a modern bathroom sink with stainless steel faucet (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/modern-bathroom-sink-with-stainless-steel-faucet-30547730/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/right-price-rooter-water.jpg",
-      "what": "Stock photo of running water from a stainless steel faucet (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/running-water-on-stainless-steel-faucet-10221977/",
-      "license": "Pexels License"
-    }
-  ],
-  "abc-auto-electric": [
-    {
-      "file": "assets/abc-auto-electric-battery.jpg",
-      "what": "Stock photo of a car battery in an engine bay (not photographed at this shop)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/close-up-of-car-battery-in-engine-bay-37177070/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/abc-auto-electric-engine.jpg",
-      "what": "Stock photo of a clean automotive engine bay (not photographed at this shop)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/black-and-silver-car-engine-bay-4116207/",
-      "license": "Pexels License"
-    }
-  ],
-  "thrifty-auto-glendale": [
-    {
-      "file": "assets/thrifty-auto-glendale-brakes.jpg",
-      "what": "Stock photo of automotive brake maintenance in a workshop (not photographed at this shop)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/automotive-brake-maintenance-in-workshop-30470930/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/thrifty-auto-glendale-tools.jpg",
-      "what": "Stock photo of assorted mechanic hand tools on a garage workbench (not photographed at this shop)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/assorted-hand-tools-on-workbench-in-garage-29785581/",
-      "license": "Pexels License"
-    }
-  ],
-  "marios-italian-deli": [
-    {
-      "file": "assets/marios-italian-deli-sub.jpg",
-      "what": "Stock photo of an Italian sub sandwich with melted cheese (not photographed at this deli)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/delicious-italian-sub-sandwich-with-melted-cheese-37624173/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/marios-italian-deli-pizza.jpg",
-      "what": "Stock photo of a pepperoni pizza on a wooden table (not photographed at this deli)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/delicious-pepperoni-pizza-on-wooden-table-33457949/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/marios-italian-deli-spread.jpg",
-      "what": "Stock photo of an Italian food spread (not photographed at this deli)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/table-of-italian-cuisine-18754796/",
-      "license": "Pexels License"
-    }
-  ],
-  "seed-bakery-pasadena": [
-    {
-      "file": "assets/seed-bakery-pasadena-sourdough.jpg",
-      "what": "Stock photo of a freshly baked artisan sourdough loaf (not photographed at this bakery)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/freshly-baked-artisan-sourdough-bread-loaf-33972459/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/seed-bakery-pasadena-croissants.jpg",
-      "what": "Stock photo of freshly baked croissants in a bakery display (not photographed at this bakery)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/freshly-baked-croissants-in-a-bakery-display-39418341/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/seed-bakery-pasadena-showcase.jpg",
-      "what": "Stock photo of artisanal bread and croissants on display (not photographed at this bakery)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/artisanal-bread-and-croissants-in-bakery-display-29307618/",
-      "license": "Pexels License"
-    }
-  ],
-  "wood-family-chiropractic": [
-    {
-      "file": "assets/wood-family-chiropractic-room.jpg",
-      "what": "Stock photo of a calm wellness treatment room with massage table (not photographed at this clinic)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/wood-family-chiropractic-towels.jpg",
-      "what": "Stock photo of a calm wellness studio interior with rolled towels (not photographed at this clinic)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/luxurious-spa-interior-with-rolled-towels-29962514/",
-      "license": "Pexels License"
-    }
-  ],
-  "salon-de-la-v": [
-    {
-      "file": "assets/salon-de-la-v-interior.jpg",
-      "what": "Stock photo of leather styling chairs and round mirrors in a hair salon (not photographed at this salon)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/leather-chairs-in-front-of-round-mirrors-7750124/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/salon-de-la-v-tools.jpg",
-      "what": "Stock photo of hairstyling scissors, brushes and hair care bottles (not photographed at this salon)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/hairdresser-tools-and-cosmetics-10317444/",
-      "license": "Pexels License"
-    }
-  ]
+  }
 }
