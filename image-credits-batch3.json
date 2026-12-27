@@ -1,0 +1,144 @@
+{
+  "dan-the-handyman": [
+    {
+      "file": "assets/dan-the-handyman-tools.jpg",
+      "what": "Stock photo of carpentry and repair tools in a workshop (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/set-of-carpentry-tools-in-workshop-5711873/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/dan-the-handyman-bench.jpg",
+      "what": "Stock photo of handyman carpentry tools on a wooden workbench (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/carpentry-tools-on-a-wooden-surface-5484718/",
+      "license": "Pexels License"
+    }
+  ],
+  "flams-lock-and-key": [
+    {
+      "file": "assets/flams-lock-and-key-brass.jpg",
+      "what": "Stock photo of keys inserted into a door lock (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/keys-inserted-in-the-lock-of-a-door-7641991/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/flams-lock-and-key-locks.jpg",
+      "what": "Stock photo of brass and silver security locks in close-up (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/silver-and-gold-locks-in-close-up-photography-6654806/",
+      "license": "Pexels License"
+    }
+  ],
+  "allstate-auto-repair": [
+    {
+      "file": "assets/allstate-auto-repair-engine.jpg",
+      "what": "Stock photo of a mechanic checking a car engine in a clean bay (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/mechanic-checking-the-engine-of-a-car-6870313/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/allstate-auto-repair-bay.jpg",
+      "what": "Stock photo of an auto technician servicing a vehicle (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/close-up-of-mechanic-working-on-car-13065689/",
+      "license": "Pexels License"
+    }
+  ],
+  "petes-complete-auto": [
+    {
+      "file": "assets/petes-complete-auto-wheel.jpg",
+      "what": "Stock photo of a technician servicing a car wheel and tire (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/man-changing-a-car-tire-3806249/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/petes-complete-auto-garage.jpg",
+      "what": "Stock photo of tire and brake service in an auto garage (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/man-fixing-the-tire-of-a-car-11198985/",
+      "license": "Pexels License"
+    }
+  ],
+  "belle-bakery-cafe": [
+    {
+      "file": "assets/belle-bakery-cafe-croissants.jpg",
+      "what": "Stock photo of a French cafe pastry and breakfast spread (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/delicious-french-cafe-breakfast-spread-34517063/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/belle-bakery-cafe-coffee.jpg",
+      "what": "Stock photo of freshly baked golden French croissants (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/food-france-morning-breakfast-2135/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/belle-bakery-cafe-cake.jpg",
+      "what": "Stock photo of cake slice, pastries, and coffee at a bakery cafe (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/cozy-coffee-break-with-pastries-and-cake-36641953/",
+      "license": "Pexels License"
+    }
+  ],
+  "byblos-mediterranean-bakery": [
+    {
+      "file": "assets/byblos-mediterranean-bakery-mezze.jpg",
+      "what": "Stock photo of hummus, falafel, and warm pita breads on a table (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/shakshouka-falafel-hummus-and-pita-breads-on-the-table-6275158/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/byblos-mediterranean-bakery-kebab.jpg",
+      "what": "Stock photo of grilled kebab served on warm flatbread (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/cooked-kebab-on-a-flatbread-14457215/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/byblos-mediterranean-bakery-spread.jpg",
+      "what": "Stock photo of seasoned Mediterranean flatbread and grilled meat (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/meat-on-top-of-a-pita-bread-5175618/",
+      "license": "Pexels License"
+    }
+  ],
+  "studio-city-chiropractors": [
+    {
+      "file": "assets/studio-city-chiropractors-room.jpg",
+      "what": "Stock photo of a sunlit treatment table in a calm therapy room (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/a-massage-table-near-the-window-blinds-6560308/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/studio-city-chiropractors-studio.jpg",
+      "what": "Stock photo of a clean modern chiropractic and wellness treatment room (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/new-treatment-room-16571739/",
+      "license": "Pexels License"
+    }
+  ],
+  "anew-luke-salon": [
+    {
+      "file": "assets/anew-luke-salon-interior.jpg",
+      "what": "Stock photo of hair salon styling chairs in front of round mirrors (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/leather-chairs-in-front-of-round-mirrors-7750124/",
+      "license": "Pexels License"
+    },
+    {
+      "file": "assets/anew-luke-salon-tools.jpg",
+      "what": "Stock photo of professional hair styling tools and salon products (not photographed at this business)",
+      "by": "Pexels contributor",
+      "source": "https://www.pexels.com/photo/hairdresser-tools-and-cosmetics-10317444/",
+      "license": "Pexels License"
+    }
+  ]
+}
