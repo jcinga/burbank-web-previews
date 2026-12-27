@@ -2,218 +2,287 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Pete’s Complete Auto Repair — Tujunga, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --cream:#f8f4ec; --card:#fffdf9; --pine:#1e3a2f; --pine2:#2a4f40;
-  --copper:#c96420; --copper-hi:#a85117; --ink:#1c1f1e; --muted:#58615d; --line:#dcd3c3;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'IBM Plex Mono',monospace}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  :root {
+    --cream: #f4eee1;
+    --cream-deep: #ebe2ce;
+    --olive: #243b2c;
+    --copper: #b65328;
+    --ink: #1e1d19;
+    --muted: #565248;
+    --rule: #c5baa4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif; line-height: 1.58;
+  }
+  .prev-bar {
+    background: #1a291f; color: #e8e2d2; font-size: 13px; text-align: center; padding: 9px 16px;
+  }
+  .prev-bar strong { color: #f2b483; }
 
-.prev-bar{background:var(--pine);color:#dce8e2;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:3px solid var(--copper)}
-.prev-bar strong{color:#f7c59f}
+  .broadsheet { max-width: 1080px; margin: 0 auto; padding: 24px 28px 56px; }
 
-header.site-nav{position:sticky;top:0;z-index:40;background:rgba(248,244,236,.95);backdrop-filter:blur(10px);border-bottom:2px solid var(--pine)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand-name{font-family:'Oswald',sans-serif;font-weight:700;font-size:24px;letter-spacing:.03em;text-transform:uppercase;color:var(--pine);line-height:1}
-.brand-sub{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-.nav-links{display:flex;gap:24px;font-size:15px;font-weight:600;color:var(--pine)}
-.nav-links a:hover{color:var(--copper)}
-.nav-act{display:flex;gap:10px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:6px;font-weight:700;font-size:14.5px;border:2px solid transparent;cursor:pointer;transition:.16s ease}
-.btn-copper{background:var(--copper);color:#fff}
-.btn-copper:hover{background:var(--copper-hi)}
-.btn-pine{background:var(--pine);color:#fff}
-.btn-pine:hover{background:var(--pine2)}
-.btn-out{background:transparent;border-color:var(--pine);color:var(--pine)}
-.btn-out:hover{background:var(--pine);color:#fff}
+  /* Centered Double-Ruled Masthead */
+  .masthead {
+    text-align: center; padding-bottom: 20px;
+    border-top: 4px double var(--ink); border-bottom: 4px double var(--ink);
+  }
+  .mast-meta {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid var(--ink);
+    font-family: "IBM Plex Mono", monospace; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .mast-meta a { color: var(--copper); font-weight: 600; text-decoration: none; }
+  .star-line {
+    margin: 18px 0 6px; font-family: "IBM Plex Mono", monospace; font-size: 12px;
+    font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--olive);
+  }
+  h1 {
+    margin: 4px 0 10px; font-family: "Playfair Display", Georgia, serif; font-weight: 900;
+    font-size: clamp(38px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.015em; color: var(--ink);
+  }
+  .mast-sub {
+    font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 19px; color: var(--muted);
+    margin: 0 0 16px;
+  }
+  .mast-nav {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; padding-top: 12px;
+    border-top: 1px solid var(--rule); font-family: "IBM Plex Mono", monospace; font-size: 12px; text-transform: uppercase;
+  }
+  .mast-nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  .mast-nav a:hover { color: var(--copper); }
 
-.hero{padding:52px 0 64px;border-bottom:1px solid var(--line)}
-.hero-top{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
-.star-badge{display:inline-flex;align-items:center;gap:8px;background:var(--pine);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:12px;padding:6px 13px;border-radius:4px;margin-bottom:16px;letter-spacing:.06em;text-transform:uppercase}
-.star-badge b{color:#f7c59f}
-.hero h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(46px,6.2vw,74px);line-height:.98;text-transform:uppercase;letter-spacing:.01em;margin:0 0 16px;color:var(--pine)}
-.hero h1 span{color:var(--copper)}
-.hero-lead{font-size:18px;color:var(--muted);margin:0 0 26px;max-width:52ch}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  /* Asymmetric 2-Column Family Story + Framed Photo Cutouts */
+  .story-spread {
+    display: grid; grid-template-columns: 1.15fr 1fr; gap: 36px;
+    padding: 36px 0; border-bottom: 2px solid var(--ink);
+  }
+  .story-col { border-right: 1px solid var(--rule); padding-right: 32px; }
+  .kicker {
+    font-family: "IBM Plex Mono", monospace; font-size: 11.5px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--copper);
+  }
+  .story-col h2 {
+    font-family: "Playfair Display", Georgia, serif; font-size: 34px; line-height: 1.12;
+    margin: 8px 0 14px; color: var(--olive);
+  }
+  .story-col p { font-size: 16.5px; color: var(--muted); margin: 0 0 14px; }
+  .names-strip {
+    display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 22px;
+    font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
+  }
+  .names-strip span {
+    padding: 5px 12px; border: 1.5px solid var(--olive); color: var(--olive); font-weight: 600;
+  }
+  .btn-olive {
+    padding: 13px 22px; background: var(--olive); color: #fff; border: 1.5px solid var(--olive);
+    font-weight: 600; font-size: 14.5px; cursor: pointer; text-decoration: none;
+  }
+  .btn-olive:hover { background: #192b20; }
+  .btn-outline {
+    padding: 13px 22px; background: transparent; color: var(--ink); border: 1.5px solid var(--ink);
+    font-weight: 600; font-size: 14.5px; text-decoration: none;
+  }
+  .cutout-stack { display: flex; flex-direction: column; gap: 18px; }
+  .cutout {
+    margin: 0; background: #fffcf5; border: 1.5px solid var(--ink); padding: 8px;
+  }
+  .cutout img { width: 100%; display: block; object-fit: cover; }
+  .cutout figcaption {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--muted);
+    margin-top: 7px; text-transform: uppercase; letter-spacing: 0.04em;
+  }
 
-.coupon{background:var(--card);border:2px dashed var(--copper);border-radius:12px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.coupon-amt{font-family:'Oswald',sans-serif;font-size:34px;font-weight:700;color:var(--copper);line-height:1}
-.coupon-txt strong{display:block;font-size:16px;color:var(--pine)}
-.coupon-txt span{font-size:13.5px;color:var(--muted)}
+  /* Panoramic Garage Strip */
+  .bay-panorama {
+    padding: 22px 0; border-bottom: 2px solid var(--ink);
+  }
+  .bay-panorama img { width: 100%; height: 185px; object-fit: cover; display: block; border: 1.5px solid var(--ink); }
+  .bay-panorama .cap {
+    font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: var(--muted);
+    margin-top: 8px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
 
-.garage-frame{background:var(--pine);padding:12px;border-radius:14px;box-shadow:0 20px 40px rgba(30,58,47,.16)}
-.garage-frame img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-.garage-cap{color:#d3e2db;font-family:'IBM Plex Mono',monospace;font-size:11.5px;padding-top:10px;display:flex;justify-content:space-between}
+  /* Tabular Service Directory */
+  .dir-sec { padding: 38px 0; border-bottom: 2px solid var(--ink); }
+  .dir-sec h2 {
+    font-family: "Playfair Display", Georgia, serif; font-size: 32px; margin: 6px 0 18px; color: var(--ink);
+  }
+  .svc-table { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+  .svc-table tr { border-bottom: 1px solid var(--rule); }
+  .svc-table td { padding: 14px 12px; vertical-align: top; }
+  .svc-table td:first-child {
+    width: 34%; font-family: "Playfair Display", Georgia, serif; font-weight: 700;
+    font-size: 19px; color: var(--olive);
+  }
+  .svc-table td:last-child { font-size: 15.5px; color: var(--muted); }
+  .dir-note {
+    margin-top: 14px; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted);
+  }
 
-section{padding:70px 0}
-.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--copper);font-weight:600;margin-bottom:6px}
-h2{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(32px,4vw,46px);text-transform:uppercase;line-height:1.05;margin:0 0 12px;color:var(--pine)}
-.sub{color:var(--muted);max-width:58ch;margin:0 0 32px;font-size:16.5px}
+  /* Perforated $5 OFF Coupon Stub */
+  .coupon-wrap { padding: 38px 0; border-bottom: 2px solid var(--ink); }
+  .coupon {
+    border: 2.5px dashed var(--copper); background: #fffbf2; padding: 26px 30px;
+    display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center;
+  }
+  .coupon-amt {
+    font-family: "Playfair Display", Georgia, serif; font-weight: 900; font-size: 56px;
+    line-height: 0.95; color: var(--copper); text-align: center;
+    padding-right: 26px; border-right: 1px dashed var(--rule);
+  }
+  .coupon-amt small {
+    display: block; font-family: "IBM Plex Mono", monospace; font-size: 12px;
+    letter-spacing: 0.14em; color: var(--ink); margin-top: 4px;
+  }
+  .coupon h3 { margin: 0 0 6px; font-family: "Playfair Display", Georgia, serif; font-size: 26px; }
+  .coupon p { margin: 0; font-size: 14.5px; color: var(--muted); }
 
-.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.m-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;border-left:4px solid var(--pine)}
-.m-card.hl{border-left-color:var(--copper);background:#fffaf3}
-.m-card h3{font-family:'Oswald',sans-serif;font-size:21px;text-transform:uppercase;margin:0 0 6px;color:var(--pine)}
-.m-card p{margin:0;font-size:15px;color:var(--muted)}
-.note-strip{margin-top:20px;font-size:14px;color:var(--muted);font-style:italic}
-
-.family-band{background:var(--pine);color:#f4f0e8}
-.family-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:42px;align-items:center}
-.family-photo{border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,.18)}
-.family-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.names{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-.names span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:8px 16px;border-radius:6px;font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.04em;text-transform:uppercase;color:#f7c59f}
-
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.v-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:30px}
-.v-card h3{font-family:'Oswald',sans-serif;font-size:26px;text-transform:uppercase;margin:0 0 14px;color:var(--pine)}
-.hr{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-.hr:last-of-type{border-bottom:0}
-
-footer{background:#152921;color:#c8d6cf;padding:42px 0;font-size:13.5px}
-.foot-title{font-family:'Oswald',sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:.04em;color:#fff;margin-bottom:8px}
-.credits{font-size:12px;color:#93aba0;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;margin-top:14px}
-
-@media(max-width:900px){
-  .menu-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:780px){
-  .nav-links{display:none}
-  .hero-top,.family-grid,.visit-grid,.menu-grid{grid-template-columns:1fr}
-}
+  /* Colophon Hours & Contact */
+  .colophon {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 36px 0 28px;
+    border-bottom: 4px double var(--ink);
+  }
+  .hr-row {
+    display: flex; justify-content: space-between; padding: 9px 0;
+    border-bottom: 1px solid var(--rule); font-size: 15px;
+  }
+  footer { margin-top: 22px; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+  @media (max-width: 820px) {
+    .broadsheet { padding: 18px 16px 40px; }
+    .story-spread, .coupon, .colophon { grid-template-columns: 1fr; }
+    .story-col { border-right: 0; padding-right: 0; }
+    .coupon-amt { border-right: 0; border-bottom: 1px dashed var(--rule); padding: 0 0 16px; }
+    .svc-table td { display: block; width: 100% !important; padding: 8px 4px; }
+  }
 </style>
 </head>
 <body>
 <div class="prev-bar"><strong>Website Preview for Pete’s Complete Auto Repair</strong> — Independent redesign demo prepared locally in Burbank. Booking &amp; chat widgets are in demo mode.</div>
 
-<header class="site-nav">
-  <div class="wrap nav-in">
-    <a href="#top">
-      <div class="brand-name">Pete’s Complete Auto Repair</div>
-      <div class="brand-sub">Tujunga · STAR-Certified Smog Station</div>
-    </a>
-    <nav class="nav-links">
-      <a href="#services">Auto Services</a>
+<div class="broadsheet" id="top">
+  <header class="masthead">
+    <div class="mast-meta">
+      <span>TUJUNGA, CALIFORNIA · EST. FAMILY SHOP</span>
+      <span>7545 FOOTHILL BLVD. · ALL WORK GUARANTEED</span>
+      <a href="tel:+18183532342">TEL: 818-353-2342</a>
+    </div>
+    <div class="star-line">★ Official California STAR-Certified Smog Inspection Station ★</div>
+    <h1>Pete’s Complete Auto Repair</h1>
+    <p class="mast-sub">Families helping families — complete repairs, tires, alignments &amp; STAR smog checks under one roof.</p>
+    <nav class="mast-nav">
       <a href="#family">Our Family</a>
+      <a href="#services">Service Directory</a>
+      <a href="#coupon">$5 Off Coupon</a>
       <a href="#visit">Hours &amp; Location</a>
     </nav>
-    <div class="nav-act">
-      <a class="btn btn-out" href="tel:+18183532342">818-353-2342</a>
-      <button class="btn btn-copper" type="button" data-open-booking>Book Service</button>
+  </header>
+
+  <section class="story-spread" id="family">
+    <div class="story-col">
+      <div class="kicker">Family Owned &amp; Operated · Foothill Blvd</div>
+      <h2>Our family helping your family</h2>
+      <p>Pete’s Complete Auto Repair is a fixture on Foothill Blvd in Tujunga, run day to day by Pete and his sons, Paul and Victor. Honest advice, fair prices on tires and repairs, and STAR-certified smog inspections from neighbors who stand behind their work.</p>
+      <p>From routine oil changes and official California STAR smog checks to brakes, alignments, A/C, auto electric and engine repair — all work is guaranteed by our certified technicians.</p>
+      <div class="names-strip">
+        <span>PETE</span><span>PAUL</span><span>VICTOR</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-olive" type="button" data-open-booking>Book Repair or Smog (Demo)</button>
+        <a class="btn-outline" href="tel:+18183532342">Call 818-353-2342</a>
+      </div>
+    </div>
+    <div class="cutout-stack">
+      <figure class="cutout">
+        <img src="../assets/real-petes-complete-auto-team.jpg" style="height:175px" alt="The Pete's Complete Auto Repair team inside the Tujunga shop">
+        <figcaption>The Pete’s Complete Auto Repair team · petescompleteautorepair.com</figcaption>
+      </figure>
+      <figure class="cutout">
+        <img src="../assets/real-petes-complete-auto-tires.jpg" style="height:210px" alt="Tire rack and Pete's Auto Repair and Smog shop sign">
+        <figcaption>Tires &amp; shop signage on Foothill Blvd · petescompleteautorepair.com</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="bay-panorama">
+    <img src="../assets/real-petes-complete-auto-bay.jpg" alt="Vehicle on lift inside Pete's Complete Auto Repair bay in Tujunga">
+    <div class="cap">
+      <span>INSIDE THE SERVICE BAYS · 7545 FOOTHILL BLVD., TUJUNGA, CA 91042</span>
+      <span>PHOTO: PETESCOMPLETEAUTOREPAIR.COM</span>
     </div>
   </div>
-</header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-top">
+  <section class="dir-sec" id="services">
+    <div class="kicker">Under One Roof</div>
+    <h2>Complete Auto Repair &amp; Smog Directory</h2>
+    <table class="svc-table">
+      <tbody>
+        <tr><td>STAR Smog Check &amp; Repair</td><td>Official California STAR-Certified Smog Inspection Station for fast smog checks and smog-related repairs.</td></tr>
+        <tr><td>Auto Repair &amp; Service</td><td>Scheduled maintenance through full engine repair, guaranteed by certified technicians.</td></tr>
+        <tr><td>Tires</td><td>Low-priced tires for all makes and models, plus tire mounting and service.</td></tr>
+        <tr><td>Wheel Alignments</td><td>Keep your car driving straight and your tires lasting longer. <strong>Appointments required — no walk-ins.</strong></td></tr>
+        <tr><td>Brakes</td><td>Thorough brake inspection, pad and rotor replacement, and hydraulic repair.</td></tr>
+        <tr><td>Oil Change</td><td>Routine oil and filter service to keep your engine running clean. ($5 off coupon available below.)</td></tr>
+        <tr><td>Auto Air Conditioning</td><td>Automotive A/C system diagnosis, recharge and repair.</td></tr>
+        <tr><td>Auto Electric</td><td>Electrical system troubleshooting, battery/charging and wiring repair.</td></tr>
+        <tr><td>Transmission Service</td><td>Transmission maintenance, diagnosis and repair.</td></tr>
+      </tbody>
+    </table>
+    <p class="dir-note">*Diagnostics fee may apply. All work is guaranteed by our certified technicians.</p>
+  </section>
+
+  <section class="coupon-wrap" id="coupon">
+    <div class="coupon">
+      <div class="coupon-amt">$5<small>OFF</small></div>
       <div>
-        <div class="star-badge"><b>★ CALIFORNIA STAR-CERTIFIED</b> Smog Inspection Station</div>
-        <h1>Pete’s Complete <span>Auto Repair</span></h1>
-        <p class="hero-lead"><strong>Families helping families.</strong> A family-owned shop on Foothill Blvd in Tujunga run by Pete and his sons, Paul and Victor — complete repairs, tires, alignments and STAR-certified smog checks under one roof.</p>
-        <div class="hero-cta">
-          <button class="btn btn-copper" type="button" data-open-booking>Book Repair or Smog (Demo)</button>
-          <a class="btn btn-out" href="tel:+18183532342">Call 818-353-2342</a>
-          <a class="btn btn-out" href="https://maps.google.com/?q=7545+Foothill+Blvd+Tujunga+CA+91042" target="_blank" rel="noopener">Directions</a>
-        </div>
-        <div class="coupon">
-          <div class="coupon-amt">$5 OFF</div>
-          <div class="coupon-txt">
-            <strong>Any Oil Change or Smog Check</strong>
-            <span>Coupon offered on Pete’s website — mention it when you call or book.</span>
-          </div>
-        </div>
-      </div>
-      <div class="garage-frame">
-        <img src="../assets/petes-complete-auto-wheel.jpg" alt="Technician servicing a vehicle wheel and tire in an auto repair shop">
-        <div class="garage-cap"><span>7545 FOOTHILL BLVD · TUJUNGA</span><span>ALL WORK GUARANTEED</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="eyebrow">Under One Roof</div>
-      <h2>Complete auto repairs — we do it all</h2>
-      <p class="sub">From routine oil changes and official California STAR smog inspections to brakes, tires, alignments and engine repair — all work is guaranteed by certified technicians.</p>
-      <div class="menu-grid">
-        <div class="m-card hl"><h3>STAR Smog Check &amp; Repair</h3><p>Official California STAR-Certified Smog Inspection Station for fast smog checks and smog-related repairs.</p></div>
-        <div class="m-card"><h3>Auto Repair &amp; Service</h3><p>Scheduled maintenance through full engine repair, guaranteed by certified technicians.</p></div>
-        <div class="m-card"><h3>Tires</h3><p>Low-priced tires for all makes and models, plus tire mounting and service.</p></div>
-        <div class="m-card hl"><h3>Wheel Alignments</h3><p>Keep your car driving straight and your tires lasting longer. <strong>Appointments required — no walk-ins.</strong></p></div>
-        <div class="m-card"><h3>Brakes</h3><p>Thorough brake inspection, pad and rotor replacement, and hydraulic repair.</p></div>
-        <div class="m-card"><h3>Oil Change</h3><p>Routine oil and filter service to keep your engine running clean. ($5 off coupon available.)</p></div>
-        <div class="m-card"><h3>Auto Air Conditioning</h3><p>Automotive A/C system diagnosis, recharge and repair.</p></div>
-        <div class="m-card"><h3>Auto Electric</h3><p>Electrical system troubleshooting, battery/charging and wiring repair.</p></div>
-        <div class="m-card"><h3>Transmission Service</h3><p>Transmission maintenance, diagnosis and repair.</p></div>
-      </div>
-      <p class="note-strip">*Diagnostics fee may apply. All work is guaranteed by our certified technicians.</p>
-    </div>
-  </section>
-
-  <section id="family" class="family-band">
-    <div class="wrap family-grid">
-      <div class="family-photo">
-        <img src="../assets/petes-complete-auto-garage.jpg" alt="Tire and automotive maintenance work in a local garage">
+        <div class="kicker">Clip-Out Shop Coupon · petescompleteautorepair.com</div>
+        <h3>Any Oil Change or Smog Check</h3>
+        <p>Coupon offered on Pete’s Complete Auto Repair website — mention it when you call 818-353-2342 or request your appointment.</p>
       </div>
       <div>
-        <div class="eyebrow" style="color:#f7c59f">Family Owned &amp; Operated</div>
-        <h2 style="color:#fff">Our family helping your family</h2>
-        <p style="color:#d6e3dd;font-size:16.5px;margin:0 0 14px">Pete’s Complete Auto Repair is a fixture on Foothill Blvd in Tujunga, run day to day by Pete and his sons, Paul and Victor. Honest advice, fair prices on tires and repairs, and STAR-certified smog inspections from neighbors who stand behind their work.</p>
-        <div class="names">
-          <span>Pete</span>
-          <span>Paul</span>
-          <span>Victor</span>
-        </div>
-        <button class="btn btn-copper" type="button" data-open-booking>Request an Appointment (Demo)</button>
+        <button class="btn-olive" type="button" data-open-booking>Claim &amp; Book (Demo)</button>
       </div>
     </div>
   </section>
 
-  <section id="visit">
-    <div class="wrap visit-grid">
-      <div class="v-card">
-        <div class="eyebrow">Shop Hours</div>
-        <h3>Business Hours</h3>
-        <div class="hr"><span>Monday – Friday</span><strong>8:00 AM – 5:00 PM</strong></div>
-        <div class="hr"><span>Saturday</span><strong>8:00 AM – 12:30 PM</strong></div>
-        <div class="hr"><span>Sunday</span><strong>Closed</strong></div>
-        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 20px">Alignments are by appointment only (no walk-ins). Hours from petescompleteautorepair.com — call to confirm.</p>
-        <button class="btn btn-pine" type="button" data-open-booking>Book Repair or Smog (Demo)</button>
-      </div>
-      <div class="v-card">
-        <div class="eyebrow">Visit Us in Tujunga</div>
-        <h3>Location &amp; Contact</h3>
-        <p style="font-size:17px;font-weight:700;margin:0 0 8px">7545 Foothill Blvd.<br>Tujunga, CA 91042</p>
-        <p style="margin:0 0 6px"><a href="tel:+18183532342" style="font-weight:700;color:var(--copper)">818-353-2342</a></p>
-        <p style="margin:0 0 20px"><a href="mailto:petesautos@aol.com" style="color:var(--muted)">petesautos@aol.com</a></p>
-        <a class="btn btn-out" href="https://maps.google.com/?q=7545+Foothill+Blvd+Tujunga+CA+91042" target="_blank" rel="noopener">Get Directions</a>
+  <section class="colophon" id="visit">
+    <div>
+      <div class="kicker">Shop Hours</div>
+      <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:28px;margin:6px 0 12px">Business Hours</h2>
+      <div class="hr-row"><span>Monday – Friday</span><strong>8:00 AM – 5:00 PM</strong></div>
+      <div class="hr-row"><span>Saturday</span><strong>8:00 AM – 12:30 PM</strong></div>
+      <div class="hr-row"><span>Sunday</span><strong>Closed</strong></div>
+      <p style="font-size:13.5px;color:var(--muted);margin-top:10px">Alignments are by appointment only (no walk-ins). Hours from petescompleteautorepair.com — call to confirm.</p>
+    </div>
+    <div>
+      <div class="kicker">Visit Us in Tujunga</div>
+      <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:28px;margin:6px 0 12px">Location &amp; Contact</h2>
+      <div class="hr-row"><span>Address</span><strong>7545 Foothill Blvd., Tujunga, CA 91042</strong></div>
+      <div class="hr-row"><span>Phone</span><a href="tel:+18183532342" style="color:var(--copper);font-weight:700;text-decoration:none">818-353-2342</a></div>
+      <div class="hr-row"><span>Email</span><a href="mailto:petesautos@aol.com" style="color:var(--ink);font-weight:600;text-decoration:none">petesautos@aol.com</a></div>
+      <div style="margin-top:16px">
+        <a class="btn-outline" href="https://maps.google.com/?q=7545+Foothill+Blvd+Tujunga+CA+91042" target="_blank" rel="noopener">Get Directions</a>
       </div>
     </div>
   </section>
-</main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-title">Pete’s Complete Auto Repair · 7545 Foothill Blvd., Tujunga, CA 91042 · 818-353-2342</div>
-    <div>This is an independent preview, not the official website of Pete’s Complete Auto Repair. Details come from the business’s public website (petescompleteautorepair.com) as of December 2026 — please call to confirm.</div>
-    <div class="credits">Image credits (illustrative stock photos, not photographed at this business): Tire &amp; wheel service photos via Pexels (Pexels License; photo IDs 3806249 &amp; 11198985).</div>
-  </div>
-</footer>
+  <footer>
+    <p><strong>Pete’s Complete Auto Repair</strong> · 7545 Foothill Blvd., Tujunga, CA 91042 · 818-353-2342</p>
+    <p>This is an independent preview, not the official website of Pete’s Complete Auto Repair. Details come from the business’s public website (petescompleteautorepair.com) as of December 2026 — please call to confirm.</p>
+    <p>Image credits: All three shop photographs (team portrait, tire rack &amp; shop sign, and service bay panorama) are real photos sourced directly from petescompleteautorepair.com.</p>
+  </footer>
+</div>
 
 <script>window.DEMO_CHAT_CONFIG={"name":"Pete’s Complete Auto Repair","phone":"818-353-2342","phoneTel":"+18183532342","address":"7545 Foothill Blvd., Tujunga, CA 91042","colors":{"primary":"#1e3a2f","onPrimary":"#ffffff","surface":"#fffdf9","text":"#1c1f1e","tint":"#f3ece0","muted":"#58615d","border":"#dcd3c3","ring":"#c96420"},"hours":[["Monday – Friday","8:00 AM – 5:00 PM"],["Saturday","8:00 AM – 12:30 PM"],["Sunday","Closed"]],"days":["Closed","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 5:00 PM","8:00 AM – 12:30 PM"],"services":["Auto repair & service","Smog check & repair (STAR-certified)","Tires","Alignments (by appointment only)","Brakes","Oil change","Auto air conditioning","Auto electric","Transmission service & repair"],"faqs":[]};</script>
 <script>window.DEMO_BOOKING_CONFIG={"name":"Pete’s Complete Auto Repair","mode":"light","accent":"#c96420","accentHover":"#a85117","onAccent":"#ffffff","surface":"#fffdf9","bg":"#f8f4ec","text":"#1c1f1e","muted":"#58615d","tint":"#f3ece0","border":"#dcd3c3","headBg":"#1e3a2f","headText":"#fffdf9","fontBody":"'Source Sans 3',system-ui,sans-serif","fontHead":"'Oswald',system-ui,sans-serif","badge":"Interactive Service Booking Demo","serviceLabel":"What can we help with?","services":[{"name":"Smog check","desc":"STAR-certified station · $5 off coupon"},{"name":"Oil change","desc":"$5 off coupon"},{"name":"Wheel alignment","desc":"Appointment required"},{"name":"Tires"},{"name":"Brakes"},{"name":"Auto A/C"},{"name":"Auto electric"},{"name":"General repair / diagnosis","desc":"Diagnostics fee may apply"}],"notePlaceholder":"Vehicle year/make/model and preferred day (mention $5 off oil/smog coupon)…"};</script>

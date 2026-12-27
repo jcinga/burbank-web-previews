@@ -2,278 +2,288 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Byblos Mediterranean Bakery — La Crescenta, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --sand:#f7f0e4; --paper:#fffdf8; --cedar:#1b3b36; --cedar2:#254e47;
-  --clay:#b34828; --clay-hi:#92391d; --saffron:#d1942e; --ink:#1b2b28; --muted:#5c6864; --line:#e0d3be;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--sand);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'JetBrains Mono',monospace}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  :root {
+    --parchment: #faf5ea;
+    --parchment-deep: #f1e7d3;
+    --cedar: #1e4b34;
+    --terra: #b54523;
+    --saffron: #c98f22;
+    --ink: #231c15;
+    --muted: #5c5044;
+    --rule: #d8cab0;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--parchment); color: var(--ink);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif; line-height: 1.55;
+  }
+  .prev-bar {
+    background: #173626; color: #f1e9d8; font-size: 13px; text-align: center; padding: 9px 16px;
+  }
+  .prev-bar strong { color: #f2cb79; }
 
-.prev-bar{background:var(--cedar);color:#dfece8;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:3px solid var(--clay)}
-.prev-bar strong{color:#f5cf86}
+  /* Full-Width Warm Mediterranean Food Photo Banner */
+  .market-hero {
+    position: relative;
+    background:
+      linear-gradient(180deg, rgba(23, 35, 27, 0.72) 0%, rgba(23, 35, 27, 0.84) 100%),
+      url("../assets/real-byblos-platter.jpg") center/cover no-repeat;
+    color: #fff; padding: 36px 28px 46px; border-bottom: 4px solid var(--terra);
+  }
+  .hero-in {
+    max-width: 1220px; margin: 0 auto;
+    display: grid; grid-template-columns: auto 1fr auto; gap: 26px; align-items: center;
+  }
+  .hero-logo {
+    width: 108px; height: 108px; border-radius: 50%; background: #fff; padding: 8px;
+    object-fit: contain; box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  }
+  .hero-kicker {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #f2cb79; font-weight: 700;
+  }
+  h1 {
+    margin: 6px 0 8px; font-family: "DM Serif Display", Georgia, serif;
+    font-size: clamp(36px, 5.2vw, 64px); line-height: 1; font-weight: 400; color: #fff;
+  }
+  .hero-sub { margin: 0; max-width: 62ch; font-size: 15.5px; color: rgba(250, 245, 234, 0.92); }
+  .hero-btns { display: flex; flex-direction: column; gap: 10px; min-width: 210px; }
+  .btn-terra {
+    padding: 13px 20px; background: var(--terra); color: #fff; border: 0;
+    font-weight: 700; font-size: 14px; cursor: pointer; text-align: center; text-decoration: none;
+  }
+  .btn-terra:hover { background: #963619; }
+  .btn-light {
+    padding: 12px 20px; background: rgba(255,255,255,0.12); color: #fff;
+    border: 1px solid rgba(255,255,255,0.55); font-weight: 600; font-size: 14px;
+    text-align: center; text-decoration: none;
+  }
 
-header.site-nav{position:sticky;top:0;z-index:40;background:rgba(247,240,228,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand-name{font-family:'Fraunces',serif;font-weight:700;font-size:23px;color:var(--cedar);line-height:1.05}
-.brand-sub{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay);font-weight:700}
-.nav-links{display:flex;gap:22px;font-size:14px;font-weight:600;color:var(--cedar)}
-.nav-links a:hover{color:var(--clay)}
-.nav-act{display:flex;gap:10px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:10px;font-weight:700;font-size:14px;border:1.5px solid transparent;cursor:pointer;transition:.16s ease}
-.btn-clay{background:var(--clay);color:#fff}
-.btn-clay:hover{background:var(--clay-hi)}
-.btn-cedar{background:var(--cedar);color:#fff}
-.btn-cedar:hover{background:var(--cedar2)}
-.btn-out{background:transparent;border-color:var(--cedar);color:var(--cedar)}
-.btn-out:hover{background:var(--cedar);color:#fff}
+  .promise-bar {
+    background: var(--cedar); color: #f8f2e4; font-size: 12.5px; letter-spacing: 0.08em;
+    text-transform: uppercase; text-align: center; padding: 10px 16px;
+  }
 
-.hero{background:linear-gradient(135deg,#1b3b36 0%,#234943 65%,#2b554e 100%);color:#f9f4eb;padding:58px 0 66px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
-.eyebrow-hi{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#f5cf86;background:rgba(209,148,46,.16);border:1px solid rgba(245,207,134,.35);padding:6px 12px;border-radius:999px;margin-bottom:16px}
-.hero h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(42px,5.6vw,68px);line-height:1.02;margin:0 0 16px}
-.hero h1 span{color:#f5cf86}
-.hero-lead{font-size:17.5px;color:#d6e4e0;margin:0 0 26px;max-width:52ch}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
-.badges{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:#f5cf86}
-.badges span{background:rgba(255,255,255,.08);padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.14)}
+  /* Broadsheet Menu Board + Narrow Story/Hours Side Column */
+  .board-wrap {
+    max-width: 1240px; margin: 0 auto; padding: 40px 28px 56px;
+    display: grid; grid-template-columns: 1fr 310px; gap: 44px; align-items: start;
+  }
+  .menu-board-head {
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px;
+    border-bottom: 3px double var(--cedar); padding-bottom: 14px; margin-bottom: 28px;
+  }
+  .menu-board-head h2 {
+    margin: 0; font-family: "DM Serif Display", Georgia, serif; font-size: 38px; font-weight: 400; color: var(--cedar);
+  }
+  .menu-board-head span { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--terra); font-weight: 700; }
 
-.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mosaic img{width:100%;object-fit:cover;border-radius:14px;border:2px solid rgba(255,255,255,.18)}
-.mosaic .big{grid-column:1/-1;aspect-ratio:16/9}
-.mosaic .sm{aspect-ratio:4/3}
+  .menu-two-col {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 36px 40px;
+  }
+  .cat-block { break-inside: avoid; }
+  .cat-title {
+    font-family: "DM Serif Display", Georgia, serif; font-size: 25px; color: var(--terra);
+    margin: 0 0 3px; padding-bottom: 6px; border-bottom: 1.5px solid var(--cedar);
+  }
+  .cat-sub { font-size: 12.5px; color: var(--muted); margin: 5px 0 12px; font-style: italic; }
 
-section{padding:70px 0}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);font-weight:600;margin-bottom:6px}
-h2{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0 0 10px;color:var(--cedar)}
-.sub{color:var(--muted);max-width:60ch;margin:0 0 32px;font-size:16px}
+  /* Typographic Dot-Leader Price Rows (No Card Boxes) */
+  .dl-item { margin-bottom: 11px; }
+  .dl-top { display: flex; align-items: baseline; gap: 8px; }
+  .dl-name { font-weight: 700; font-size: 14.5px; color: var(--ink); }
+  .dl-dots { flex: 1; border-bottom: 1.5px dotted #bcae92; min-width: 18px; transform: translateY(-3px); }
+  .dl-price { font-weight: 700; font-size: 14.5px; color: var(--cedar); white-space: nowrap; }
+  .dl-desc { font-size: 12.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
 
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.m-sec{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;border-top:4px solid var(--clay)}
-.m-sec.cedar{border-top-color:var(--cedar)}
-.m-sec h3{font-family:'Fraunces',serif;font-size:24px;margin:0 0 4px;color:var(--cedar)}
-.m-sec .m-sub{font-size:13px;color:var(--muted);margin:0 0 14px}
-.m-rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.m-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:9px;border-bottom:1px dashed var(--line);font-size:14.5px}
-.m-rows li:last-child{border-bottom:0;padding-bottom:0}
-.m-rows strong{display:block;color:var(--ink)}
-.m-rows small{display:block;color:var(--muted);font-size:12.5px}
-.pr{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;color:var(--clay);white-space:nowrap}
-
-.story-box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
-.v-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px}
-.v-card h3{font-family:'Fraunces',serif;font-size:25px;margin:0 0 14px;color:var(--cedar)}
-.hr{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.hr:last-of-type{border-bottom:0}
-
-footer{background:var(--cedar);color:#cce0da;padding:42px 0;font-size:13.5px}
-.foot-title{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:#fff;margin-bottom:8px}
-.credits{font-size:12px;color:#93b6ac;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;margin-top:14px}
-
-@media(max-width:860px){
-  .nav-links{display:none}
-  .hero-grid,.menu-grid,.story-box,.visit-grid{grid-template-columns:1fr}
-}
+  /* Narrow Bakery Story / Hours / Real Food Photo Side Column */
+  .side-col {
+    border-left: 1.5px solid var(--rule); padding-left: 28px;
+  }
+  .side-photo { margin: 0 0 18px; }
+  .side-photo img { width: 100%; height: 185px; object-fit: cover; display: block; border: 1px solid var(--rule); }
+  .side-photo figcaption { font-size: 11.5px; color: var(--muted); margin-top: 5px; }
+  .side-sec { padding: 18px 0; border-top: 1px solid var(--rule); }
+  .side-sec h3 {
+    font-family: "DM Serif Display", Georgia, serif; font-size: 23px; font-weight: 400;
+    color: var(--cedar); margin: 0 0 8px;
+  }
+  .hr-row {
+    display: flex; justify-content: space-between; gap: 8px; padding: 7px 0;
+    border-bottom: 1px dotted var(--rule); font-size: 13.5px;
+  }
+  footer {
+    background: var(--parchment-deep); border-top: 2px solid var(--cedar);
+    padding: 30px 28px 42px; font-size: 12.5px; color: var(--muted); line-height: 1.65;
+  }
+  .foot-in { max-width: 1240px; margin: 0 auto; }
+  @media (max-width: 980px) {
+    .hero-in { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+    .board-wrap { grid-template-columns: 1fr; }
+    .side-col { border-left: 0; border-top: 2px solid var(--cedar); padding-left: 0; padding-top: 28px; }
+    .menu-two-col { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
 <div class="prev-bar"><strong>Website Preview for Byblos Mediterranean Bakery</strong> — Independent redesign demo prepared locally in Burbank. Order-ahead &amp; chat widgets are in demo mode.</div>
 
-<header class="site-nav">
-  <div class="wrap nav-in">
-    <a href="#top">
-      <div class="brand-name">Byblos Mediterranean Bakery</div>
-      <div class="brand-sub">La Crescenta · Authentic Lebanese Stone-Oven Kitchen</div>
-    </a>
-    <nav class="nav-links">
-      <a href="#menu">Full Menu</a>
-      <a href="#story">Our Story</a>
-      <a href="#visit">Hours &amp; Location</a>
-    </nav>
-    <div class="nav-act">
-      <a class="btn btn-out" href="tel:+18183307168">(818) 330-7168</a>
-      <button class="btn btn-clay" type="button" data-open-booking>Order Ahead</button>
+<header class="market-hero" id="top">
+  <div class="hero-in">
+    <img class="hero-logo" src="../assets/real-byblos-logo.png" alt="Byblos Mediterranean Bakery logo from byblosmb.com">
+    <div>
+      <div class="hero-kicker">Family Owned &amp; Operated · 3115 Foothill Blvd. Unit #O, La Crescenta</div>
+      <h1>Byblos Mediterranean Bakery</h1>
+      <p class="hero-sub">Authentic Lebanese mezze, stone-oven flatbreads and pizzas, charcoal-grilled kebab plates, shawarma and wraps — baked on fresh daily dough with no preservatives and no additives.</p>
+    </div>
+    <div class="hero-btns">
+      <button class="btn-terra" type="button" data-open-booking>Pickup / Catering (Demo)</button>
+      <a class="btn-light" href="tel:+18183307168">Call (818) 330-7168</a>
     </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow-hi">Family Owned &amp; Operated · Foothill Blvd, La Crescenta</div>
-        <h1>Byblos <span>Mediterranean Bakery</span></h1>
-        <p class="hero-lead">Authentic Lebanese mezze, stone-oven flatbreads and pizzas, charcoal-grilled kebab plates, shawarma and wraps — baked on fresh daily dough with no preservatives and no additives.</p>
-        <div class="hero-cta">
-          <button class="btn btn-clay" type="button" data-open-booking>Pickup / Catering Request (Demo)</button>
-          <a class="btn btn-out" style="border-color:rgba(255,255,255,.35);color:#fff" href="tel:+18183307168">Call (818) 330-7168</a>
-        </div>
-        <div class="badges">
-          <span>Dough Made Fresh Daily</span>
-          <span>No Preservatives or Additives</span>
-          <span>Catering (24-Hr Notice)</span>
-        </div>
+<div class="promise-bar">
+  Dough Made Fresh Daily &nbsp;·&nbsp; No Preservatives or Additives &nbsp;·&nbsp; Catering (24-Hr Notice) &nbsp;·&nbsp; Verified Menu from byblosmb.com/menu
+</div>
+
+<main class="board-wrap">
+  <section aria-label="Full stone-oven menu board">
+    <div class="menu-board-head">
+      <h2>Stone-Oven &amp; Grill Menu Board</h2>
+      <span>6 Verified Categories · byblosmb.com/menu</span>
+    </div>
+
+    <div class="menu-two-col">
+      <div class="cat-block">
+        <h3 class="cat-title">Cold Mezze</h3>
+        <p class="cat-sub">Served with fresh veggies &amp; pita bread where noted</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Hummus w/ Sides</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div><div class="dl-desc">Pureed chickpeas, lemon juice, spices &amp; sesame paste</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Lebni w/ Sides</span><span class="dl-dots"></span><span class="dl-price">$12.99</span></div><div class="dl-desc">Thick &amp; creamy yogurt with veggies &amp; bread</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Muhammara w/ Sides</span><span class="dl-dots"></span><span class="dl-price">$17.99</span></div><div class="dl-desc">Walnuts, pomegranate molasses, Aleppo pepper &amp; olive oil</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Mutabal w/ Sides</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div><div class="dl-desc">Mashed roasted eggplant, spices &amp; sesame paste</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Grape Leaves Plate</span><span class="dl-dots"></span><span class="dl-price">$13.99</span></div><div class="dl-desc">8 grape leaves stuffed with rice &amp; Mediterranean seasonings</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Cucumber &amp; Yogurt (Jajekh)</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div><div class="dl-desc">Cucumber, yogurt, salt &amp; dry mint</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Eech w/ Fries</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div><div class="dl-desc">Bulgur wheat, tomato, pomegranate molasses, parsley &amp; fries</div></div>
       </div>
-      <div class="mosaic">
-        <img class="big" src="../assets/byblos-mediterranean-bakery-mezze.jpg" alt="Mediterranean hummus, falafel and warm pita breads on a table">
-        <img class="sm" src="../assets/byblos-mediterranean-bakery-kebab.jpg" alt="Grilled Mediterranean kebab served over warm flatbread">
-        <img class="sm" src="../assets/byblos-mediterranean-bakery-spread.jpg" alt="Seasoned grilled meat over fresh pita flatbread">
+
+      <div class="cat-block">
+        <h3 class="cat-title">Hot Appetizers</h3>
+        <p class="cat-sub">Savory Lebanese starters &amp; shawarma fries</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Arayes</span><span class="dl-dots"></span><span class="dl-price">$24.99</span></div><div class="dl-desc">Seasoned ground beef stuffed in pita w/ onion, parsley &amp; pickles</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Halloumi w/ Sides</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div><div class="dl-desc">4 pieces of pan-grilled halloumi cheese w/ veggies &amp; bread</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Fatteh with Hummus</span><span class="dl-dots"></span><span class="dl-price">$17.99</span></div><div class="dl-desc">Garbanzo, tahini, fried pita, sumac &amp; pine nuts</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Sujuk &amp; Tomatoes</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div><div class="dl-desc">Sautéed Armenian sausage &amp; tomatoes w/ pita</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Ma’anek Plate</span><span class="dl-dots"></span><span class="dl-price">$19.99</span></div><div class="dl-desc">Sautéed Lebanese pine-nut sausage in lemon juice</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Fried Cauliflower Plate</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div><div class="dl-desc">Tahini sauce, garlic-lemon dressing &amp; pita</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Beef or Chicken Shawarma Fries</span><span class="dl-dots"></span><span class="dl-price">$20.99</span></div><div class="dl-desc">Available after 10:30 AM</div></div>
+      </div>
+
+      <div class="cat-block">
+        <h3 class="cat-title">Flat Breads</h3>
+        <p class="cat-sub">Baked fresh to order in our stone oven</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Lahmajoun Flatbread</span><span class="dl-dots"></span><span class="dl-price">$2.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Zaatar Flatbread</span><span class="dl-dots"></span><span class="dl-price">$2.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Pepper Flat Bread</span><span class="dl-dots"></span><span class="dl-price">$6.49</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Cheese Flat Bread</span><span class="dl-dots"></span><span class="dl-price">$7.49</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Zaatar &amp; Cheese Flatbread</span><span class="dl-dots"></span><span class="dl-price">$8.49</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Sujuk &amp; Cheese / Basturma &amp; Cheese</span><span class="dl-dots"></span><span class="dl-price">$9.49</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Duplex Zaatar &amp; Cheese</span><span class="dl-dots"></span><span class="dl-price">$12.99</span></div></div>
+      </div>
+
+      <div class="cat-block">
+        <h3 class="cat-title">Stone-Oven Pizzas (12" | 14")</h3>
+        <p class="cat-sub">Fresh daily dough · no preservatives or additives</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Cheese Pizza</span><span class="dl-dots"></span><span class="dl-price">$14.99 | $16.99</span></div><div class="dl-desc">Red sauce &amp; shredded mozzarella</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Zaatar Pizza</span><span class="dl-dots"></span><span class="dl-price">$16.99 | $18.99</span></div><div class="dl-desc">Olive oil, mozzarella, dry zaatar, basil, tomato &amp; green olives</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Margherita Pizza</span><span class="dl-dots"></span><span class="dl-price">$18.99 | $20.99</span></div><div class="dl-desc">Fresh mozzarella, basil &amp; tomatoes</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Sujuk Pizza</span><span class="dl-dots"></span><span class="dl-price">$19.99 | $21.99</span></div><div class="dl-desc">Armenian sausage, mozzarella &amp; tomatoes</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Byblos Pizza</span><span class="dl-dots"></span><span class="dl-price">$21.99 | $23.99</span></div><div class="dl-desc">Pepperoni, sausage, mushrooms, peppers, onions, olives</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Garlic Chicken Pizza</span><span class="dl-dots"></span><span class="dl-price">$21.99 | $23.99</span></div><div class="dl-desc">White sauce, grilled chicken, fresh garlic &amp; veggies</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Beef or Chicken Shawarma Pizza</span><span class="dl-dots"></span><span class="dl-price">$23.99 | $25.99</span></div><div class="dl-desc">Available after 10:30 AM</div></div>
+      </div>
+
+      <div class="cat-block">
+        <h3 class="cat-title">Kebab Entrees, Shawarma &amp; House Specials</h3>
+        <p class="cat-sub">Kebab &amp; shawarma plates available after 10:30 AM</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Byblos Combo Kebab Plate</span><span class="dl-dots"></span><span class="dl-price">$32.99</span></div><div class="dl-desc">Half skewer each: chicken, beef lule &amp; filet mignon w/ rice, salad &amp; hummus</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Filet Mignon Kebab Plate</span><span class="dl-dots"></span><span class="dl-price">$29.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Lamb Chops Kebab Plate (4 Pieces)</span><span class="dl-dots"></span><span class="dl-price">$32.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Beef Lule or Chicken Breast Kebab Plate</span><span class="dl-dots"></span><span class="dl-price">$25.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Chicken or Beef Shawarma Plate</span><span class="dl-dots"></span><span class="dl-price">$23.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Mantee Plate</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div><div class="dl-desc">Oven-baked beef dumplings w/ garlic yogurt &amp; tomato sauce</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Kibbeh Maklieh Plate</span><span class="dl-dots"></span><span class="dl-price">$17.99</span></div><div class="dl-desc">3 pieces w/ hummus, house salad &amp; pita</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Falafel Plate</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div></div>
+      </div>
+
+      <div class="cat-block">
+        <h3 class="cat-title">Wraps, Paninis &amp; Breakfast</h3>
+        <p class="cat-sub">Wraps listed without sides (also available with fries)</p>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Falafel or Fried Cauliflower Wrap</span><span class="dl-dots"></span><span class="dl-price">$12.99</span></div><div class="dl-desc">Tahini, tomatoes, pickles &amp; romaine</div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Beef Lule Kebab or Garlic Chicken Wrap</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Beef or Chicken Shawarma Wrap</span><span class="dl-dots"></span><span class="dl-price">$15.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Sujuk or Ma’anek Press Panini</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Ajarski (Breakfast)</span><span class="dl-dots"></span><span class="dl-price">$18.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Foul Mudammas (Breakfast)</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Shakshuka w/ Sides (Breakfast)</span><span class="dl-dots"></span><span class="dl-price">$20.99</span></div></div>
+        <div class="dl-item"><div class="dl-top"><span class="dl-name">Fattoush or Greek Salad</span><span class="dl-dots"></span><span class="dl-price">$14.99</span></div></div>
       </div>
     </div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:24px;border-top:1px solid var(--rule);padding-top:12px">Prices from byblosmb.com/menu — please confirm current availability and pricing when ordering.</p>
   </section>
 
-  <section id="menu">
-    <div class="wrap">
-      <div class="eyebrow">Verified Menu · byblosmb.com/menu</div>
-      <h2>From the Stone Oven &amp; Grill</h2>
-      <p class="sub">Highlights and prices directly from Byblos Mediterranean Bakery’s menu. Pizza dough is made fresh every morning with no preservatives or additives.</p>
+  <aside class="side-col" aria-label="Bakery story, photos, and hours">
+    <figure class="side-photo">
+      <img src="../assets/real-byblos-flatbread.jpg" alt="Freshly baked stone-oven flatbread from Byblos Mediterranean Bakery">
+      <figcaption>Stone-oven flatbread · byblosmb.com</figcaption>
+    </figure>
+    <figure class="side-photo">
+      <img src="../assets/real-byblos-mezze.jpg" alt="Cheese and za'atar triangles with fresh mint from Byblos Mediterranean Bakery">
+      <figcaption>Fresh mezze &amp; mint · byblosmb.com</figcaption>
+    </figure>
+    <figure class="side-photo">
+      <img src="../assets/real-byblos-kibbeh.jpg" alt="Kibbeh, hummus and Mediterranean salad plate from Byblos Mediterranean Bakery">
+      <figcaption>Kibbeh, hummus &amp; salad · byblosmb.com</figcaption>
+    </figure>
 
-      <div class="menu-grid">
-        <div class="m-sec">
-          <h3>Cold Mezze</h3>
-          <p class="m-sub">Served with fresh veggies &amp; pita bread where noted</p>
-          <ul class="m-rows">
-            <li><div><strong>Hummus w/ Sides</strong><small>Pureed chickpeas, lemon juice, spices &amp; sesame paste</small></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Lebni w/ Sides</strong><small>Thick &amp; creamy yogurt with veggies &amp; bread</small></div><span class="pr">$12.99</span></li>
-            <li><div><strong>Muhammara w/ Sides</strong><small>Walnuts, pomegranate molasses, Aleppo pepper &amp; olive oil</small></div><span class="pr">$17.99</span></li>
-            <li><div><strong>Mutabal w/ Sides</strong><small>Mashed roasted eggplant, spices &amp; sesame paste</small></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Grape Leaves Plate</strong><small>8 grape leaves stuffed with rice &amp; Mediterranean seasonings</small></div><span class="pr">$13.99</span></li>
-            <li><div><strong>Cucumber &amp; Yogurt (Jajekh)</strong><small>Cucumber, yogurt, salt &amp; dry mint</small></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Eech w/ Fries</strong><small>Bulgur wheat, tomato, pomegranate molasses, parsley &amp; fries</small></div><span class="pr">$18.99</span></li>
-          </ul>
-        </div>
-
-        <div class="m-sec cedar">
-          <h3>Hot Appetizers</h3>
-          <p class="m-sub">Savory Lebanese starters &amp; shawarma fries</p>
-          <ul class="m-rows">
-            <li><div><strong>Arayes</strong><small>Seasoned ground beef stuffed in pita w/ onion, parsley &amp; pickles</small></div><span class="pr">$24.99</span></li>
-            <li><div><strong>Halloumi w/ Sides</strong><small>4 pieces of pan-grilled halloumi cheese w/ veggies &amp; bread</small></div><span class="pr">$18.99</span></li>
-            <li><div><strong>Fatteh with Hummus</strong><small>Garbanzo, tahini, fried pita, sumac &amp; pine nuts</small></div><span class="pr">$17.99</span></li>
-            <li><div><strong>Sujuk &amp; Tomatoes</strong><small>Sautéed Armenian sausage &amp; tomatoes w/ pita</small></div><span class="pr">$18.99</span></li>
-            <li><div><strong>Ma’anek Plate</strong><small>Sautéed Lebanese pine-nut sausage in lemon juice</small></div><span class="pr">$19.99</span></li>
-            <li><div><strong>Fried Cauliflower Plate</strong><small>Tahini sauce, garlic-lemon dressing &amp; pita</small></div><span class="pr">$18.99</span></li>
-            <li><div><strong>Beef or Chicken Shawarma Fries</strong><small>Available after 10:30 AM</small></div><span class="pr">$20.99</span></li>
-          </ul>
-        </div>
-
-        <div class="m-sec cedar">
-          <h3>Flat Breads</h3>
-          <p class="m-sub">Baked fresh to order in our stone oven</p>
-          <ul class="m-rows">
-            <li><div><strong>Lahmajoun Flatbread</strong></div><span class="pr">$2.99</span></li>
-            <li><div><strong>Zaatar Flatbread</strong></div><span class="pr">$2.99</span></li>
-            <li><div><strong>Pepper Flat Bread</strong></div><span class="pr">$6.49</span></li>
-            <li><div><strong>Cheese Flat Bread</strong></div><span class="pr">$7.49</span></li>
-            <li><div><strong>Zaatar &amp; Cheese Flatbread</strong></div><span class="pr">$8.49</span></li>
-            <li><div><strong>Sujuk &amp; Cheese / Basturma &amp; Cheese</strong></div><span class="pr">$9.49</span></li>
-            <li><div><strong>Duplex Zaatar &amp; Cheese</strong></div><span class="pr">$12.99</span></li>
-          </ul>
-        </div>
-
-        <div class="m-sec">
-          <h3>Stone-Oven Pizzas (12" | 14")</h3>
-          <p class="m-sub">Fresh daily dough · no preservatives or additives</p>
-          <ul class="m-rows">
-            <li><div><strong>Cheese Pizza</strong><small>Red sauce &amp; shredded mozzarella</small></div><span class="pr">$14.99 | $16.99</span></li>
-            <li><div><strong>Zaatar Pizza</strong><small>Olive oil, mozzarella, dry zaatar, basil, tomato &amp; green olives</small></div><span class="pr">$16.99 | $18.99</span></li>
-            <li><div><strong>Margherita Pizza</strong><small>Fresh mozzarella, basil &amp; tomatoes</small></div><span class="pr">$18.99 | $20.99</span></li>
-            <li><div><strong>Sujuk Pizza</strong><small>Armenian sausage, mozzarella &amp; tomatoes</small></div><span class="pr">$19.99 | $21.99</span></li>
-            <li><div><strong>Byblos Pizza</strong><small>Pepperoni, sausage, mushrooms, peppers, onions, olives</small></div><span class="pr">$21.99 | $23.99</span></li>
-            <li><div><strong>Garlic Chicken Pizza</strong><small>White sauce, grilled chicken, fresh garlic &amp; veggies</small></div><span class="pr">$21.99 | $23.99</span></li>
-            <li><div><strong>Beef or Chicken Shawarma Pizza</strong><small>Available after 10:30 AM</small></div><span class="pr">$23.99 | $25.99</span></li>
-          </ul>
-        </div>
-
-        <div class="m-sec">
-          <h3>Kebab Entrees, Shawarma &amp; House Specials</h3>
-          <p class="m-sub">Kebab &amp; shawarma plates available after 10:30 AM</p>
-          <ul class="m-rows">
-            <li><div><strong>Byblos Combo Kebab Plate</strong><small>Half skewer each: chicken, beef lule &amp; filet mignon w/ rice, salad &amp; hummus</small></div><span class="pr">$32.99</span></li>
-            <li><div><strong>Filet Mignon Kebab Plate</strong></div><span class="pr">$29.99</span></li>
-            <li><div><strong>Lamb Chops Kebab Plate (4 Pieces)</strong></div><span class="pr">$32.99</span></li>
-            <li><div><strong>Beef Lule or Chicken Breast Kebab Plate</strong></div><span class="pr">$25.99</span></li>
-            <li><div><strong>Chicken or Beef Shawarma Plate</strong></div><span class="pr">$23.99</span></li>
-            <li><div><strong>Mantee Plate</strong><small>Oven-baked beef dumplings w/ garlic yogurt &amp; tomato sauce</small></div><span class="pr">$18.99</span></li>
-            <li><div><strong>Kibbeh Maklieh Plate</strong><small>3 pieces w/ hummus, house salad &amp; pita</small></div><span class="pr">$17.99</span></li>
-            <li><div><strong>Falafel Plate</strong></div><span class="pr">$18.99</span></li>
-          </ul>
-        </div>
-
-        <div class="m-sec cedar">
-          <h3>Wraps, Paninis &amp; Breakfast</h3>
-          <p class="m-sub">Wraps listed without sides (also available with fries)</p>
-          <ul class="m-rows">
-            <li><div><strong>Falafel or Fried Cauliflower Wrap</strong><small>Tahini, tomatoes, pickles &amp; romaine</small></div><span class="pr">$12.99</span></li>
-            <li><div><strong>Beef Lule Kebab or Garlic Chicken Wrap</strong></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Beef or Chicken Shawarma Wrap</strong></div><span class="pr">$15.99</span></li>
-            <li><div><strong>Sujuk or Ma’anek Press Panini</strong></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Ajarski (Breakfast)</strong></div><span class="pr">$18.99</span></li>
-            <li><div><strong>Foul Mudammas (Breakfast)</strong></div><span class="pr">$14.99</span></li>
-            <li><div><strong>Shakshuka w/ Sides (Breakfast)</strong></div><span class="pr">$20.99</span></li>
-            <li><div><strong>Fattoush or Greek Salad</strong></div><span class="pr">$14.99</span></li>
-          </ul>
-        </div>
-      </div>
-      <p style="text-align:center;font-size:13.5px;color:var(--muted);margin-top:20px">Prices from byblosmb.com/menu — please confirm current availability and pricing when ordering.</p>
+    <div class="side-sec">
+      <h3>Our Story</h3>
+      <p style="font-size:14px;color:var(--muted);margin:0 0 12px">Family owned and operated, Byblos Mediterranean Bakery brings the flavors of Lebanon and the Middle East right to Foothill Blvd. Ambitious and full of passion, Avo crafts each dish with care — from morning flatbreads and foul mudammas to evening kebabs and catering platters.</p>
+      <button class="btn-terra" style="width:100%" type="button" data-open-booking>Start Pickup / Catering (Demo)</button>
     </div>
-  </section>
 
-  <section id="story" style="padding-top:10px">
-    <div class="wrap">
-      <div class="story-box">
-        <div>
-          <div class="eyebrow">Our Story</div>
-          <h2>La Crescenta’s favorite Mediterranean bakery</h2>
-          <p style="color:var(--muted);margin:10px 0 0">Family owned and operated, Byblos Mediterranean Bakery brings the flavors of Lebanon and the Middle East right to Foothill Blvd. Ambitious and full of passion, <strong>Avo</strong> crafts each dish with care — from morning flatbreads and foul mudammas to evening kebabs and catering platters.</p>
-        </div>
-        <div style="text-align:right">
-          <button class="btn btn-clay" type="button" data-open-booking>Start Pickup / Catering Request (Demo)</button>
-        </div>
-      </div>
-
-      <div id="visit" class="visit-grid">
-        <div class="v-card">
-          <div class="eyebrow">Take-Out Hours</div>
-          <h3>Hours of Operation</h3>
-          <div class="hr"><span>Tuesday – Saturday</span><strong>9:00 AM – 7:45 PM</strong></div>
-          <div class="hr"><span>Sunday</span><strong>9:00 AM – 3:45 PM</strong></div>
-          <div class="hr"><span>Monday</span><strong>Closed</strong></div>
-          <div class="hr"><span>Dec 24 &amp; Dec 31 (Take-out)</span><strong>9:00 AM – 1:00 PM</strong></div>
-          <div class="hr"><span>Dec 25 &amp; Jan 1</span><strong>Closed</strong></div>
-        </div>
-        <div class="v-card">
-          <div class="eyebrow">Visit or Call</div>
-          <h3>La Crescenta Bakery</h3>
-          <p style="font-size:16.5px;font-weight:700;margin:0 0 8px">3115 Foothill Blvd. Unit #O<br>La Crescenta, CA 91214</p>
-          <p style="margin:0 0 6px"><a href="tel:+18183307168" style="font-weight:700;color:var(--clay)">(818) 330-7168</a></p>
-          <p style="margin:0 0 20px"><a href="mailto:info@byblosmb.com" style="color:var(--muted)">info@byblosmb.com</a></p>
-          <a class="btn btn-cedar" href="https://maps.google.com/?q=3115+Foothill+Blvd+Unit+O+La+Crescenta+CA+91214" target="_blank" rel="noopener">Get Directions</a>
-        </div>
-      </div>
+    <div class="side-sec">
+      <h3>Take-Out Hours</h3>
+      <div class="hr-row"><span>Tue – Sat</span><strong>9:00 AM – 7:45 PM</strong></div>
+      <div class="hr-row"><span>Sunday</span><strong>9:00 AM – 3:45 PM</strong></div>
+      <div class="hr-row"><span>Monday</span><strong>Closed</strong></div>
+      <div class="hr-row"><span>Dec 24 &amp; 31</span><strong>9:00 AM – 1:00 PM</strong></div>
+      <div class="hr-row"><span>Dec 25 &amp; Jan 1</span><strong>Closed</strong></div>
     </div>
-  </section>
+
+    <div class="side-sec">
+      <h3>La Crescenta Bakery</h3>
+      <p style="font-size:14px;margin:0 0 8px"><strong>3115 Foothill Blvd. Unit #O</strong><br>La Crescenta, CA 91214</p>
+      <p style="font-size:14px;margin:0 0 12px"><a href="tel:+18183307168" style="color:var(--terra);font-weight:700;text-decoration:none">(818) 330-7168</a><br><a href="mailto:info@byblosmb.com" style="color:var(--cedar);text-decoration:none">info@byblosmb.com</a></p>
+      <a href="https://maps.google.com/?q=3115+Foothill+Blvd+Unit+O+La+Crescenta+CA+91214" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;color:var(--cedar)">Get Directions →</a>
+    </div>
+  </aside>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-title">Byblos Mediterranean Bakery · 3115 Foothill Blvd. Unit #O, La Crescenta, CA 91214 · (818) 330-7168</div>
-    <div>This is an independent preview, not the official website of Byblos Mediterranean Bakery. Menu and details come from byblosmb.com as of December 2026 — please call to confirm.</div>
-    <div class="credits">Image credits (illustrative stock photos, not photographed at this business): Hummus, falafel &amp; pita spread, grilled kebab on flatbread, and grilled meat over pita via Pexels (Pexels License; photo IDs 6275158, 14457215 &amp; 5175618).</div>
+  <div class="foot-in">
+    <p><strong>Byblos Mediterranean Bakery</strong> · 3115 Foothill Blvd. Unit #O, La Crescenta, CA 91214 · (818) 330-7168</p>
+    <p>This is an independent preview, not the official website of Byblos Mediterranean Bakery. Menu and details come from byblosmb.com as of December 2026 — please call to confirm.</p>
+    <p>Image credits: Logo and all food photographs (catering platter, stone-oven flatbread, cheese &amp; mint mezze, and kibbeh &amp; hummus plate) are real photos sourced directly from byblosmb.com.</p>
   </div>
 </footer>
 

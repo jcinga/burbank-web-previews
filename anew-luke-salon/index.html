@@ -2,224 +2,287 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Anew Luke Salon — Montrose, CA (Website Preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Jost:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/chat-widget.css">
 <link rel="stylesheet" href="../assets/booking-widget.css">
 <style>
-:root{
-  --alabaster:#faf6f2; --paper:#fffdf9; --cashmere:#efe6df;
-  --plum:#2e1b24; --plum2:#442936; --bronze:#b4766c; --bronze-hi:#9a5e54;
-  --muted:#756069; --line:#e4d6ce;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--alabaster);color:var(--plum);font-family:'Jost',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.mono{font-family:'JetBrains Mono',monospace}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  :root {
+    --silk: #fbf8f4;
+    --champagne: #f2ebe2;
+    --espresso: #1a1316;
+    --plum: #4d2938;
+    --bronze: #9e7652;
+    --muted: #665a5e;
+    --hairline: #dfd5cc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--silk); color: var(--espresso);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif; line-height: 1.65;
+  }
+  .prev-bar {
+    background: #1a1316; color: #efe5dc; font-size: 13px; text-align: center; padding: 9px 16px;
+  }
+  .prev-bar strong { color: #dfc09d; }
 
-.prev-bar{background:var(--plum);color:#eadde2;font-size:12.5px;text-align:center;padding:9px 16px;border-bottom:2px solid var(--bronze)}
-.prev-bar strong{color:#f2c9c2}
+  /* Magazine Cover Masthead */
+  .mag-folio {
+    max-width: 1280px; margin: 0 auto; padding: 16px 32px;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+    border-bottom: 1px solid var(--espresso);
+    font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  }
+  .mag-folio nav { display: flex; gap: 24px; flex-wrap: wrap; }
+  .mag-folio a { color: var(--espresso); text-decoration: none; }
+  .mag-folio a:hover { color: var(--plum); }
+  .mag-logo { height: 34px; width: auto; object-fit: contain; }
 
-header.site-nav{position:sticky;top:0;z-index:40;background:rgba(250,246,242,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0}
-.brand-name{font-family:'Playfair Display',serif;font-weight:700;font-size:24px;letter-spacing:.02em;line-height:1;color:var(--plum)}
-.brand-sub{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);font-weight:600}
-.nav-links{display:flex;gap:26px;font-size:13.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.nav-links a:hover{color:var(--plum)}
-.nav-act{display:flex;gap:10px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:4px;font-weight:500;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid transparent;cursor:pointer;transition:.16s ease}
-.btn-plum{background:var(--plum);color:#fff}
-.btn-plum:hover{background:var(--plum2)}
-.btn-out{background:transparent;border-color:var(--plum);color:var(--plum)}
-.btn-out:hover{background:var(--plum);color:#fff}
+  .cover-head {
+    max-width: 1280px; margin: 0 auto; padding: 28px 32px 24px; text-align: center;
+  }
+  h1 {
+    margin: 0; font-family: "Bodoni Moda", Georgia, serif; font-weight: 700;
+    font-size: clamp(46px, 9.2vw, 126px); line-height: 0.88; letter-spacing: 0.04em;
+    text-transform: uppercase; color: var(--espresso);
+  }
+  .cover-deck {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+    margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--hairline); text-align: left;
+  }
+  .cover-deck p { max-width: 58ch; margin: 0; font-size: 15.5px; color: var(--muted); }
+  .btn-plum {
+    padding: 13px 26px; background: var(--plum); color: #fff; border: 1px solid var(--plum);
+    font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+  }
+  .btn-plum:hover { background: #361b26; }
+  .btn-hair {
+    padding: 13px 22px; background: transparent; color: var(--espresso); border: 1px solid var(--espresso);
+    font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+    text-decoration: none;
+  }
 
-.hero{padding:60px 0 70px;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);font-weight:500;margin-bottom:12px}
-.hero h1{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(46px,6.4vw,76px);line-height:.98;margin:0 0 18px;color:var(--plum)}
-.hero h1 em{font-style:italic;color:var(--bronze);font-weight:600}
-.hero-lead{font-size:17.5px;color:var(--muted);max-width:48ch;margin:0 0 28px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.salon-collage{display:grid;grid-template-columns:1fr .72fr;gap:14px;align-items:end}
-.salon-collage img{width:100%;object-fit:cover;border-radius:10px;border:1px solid var(--line);box-shadow:0 18px 36px rgba(46,27,36,.09)}
-.salon-collage .tall{aspect-ratio:3/4}
-.salon-collage .sq{aspect-ratio:4/5}
+  .cover-photo {
+    max-width: 1280px; margin: 8px auto 0; padding: 0 32px;
+  }
+  .cover-photo img { width: 100%; height: 470px; object-fit: cover; display: block; }
 
-.ethos{background:var(--plum);color:#f4eaee;padding:42px 0}
-.ethos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.e-item{border-left:2px solid var(--bronze);padding-left:18px}
-.e-item strong{display:block;font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:4px}
-.e-item span{font-size:14.5px;color:#d6c4cc}
+  /* Asymmetric Staggered Lookbook & Founder Collage */
+  .lookbook {
+    max-width: 1280px; margin: 76px auto; padding: 0 32px;
+    display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: start;
+  }
+  .collage-left {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+  }
+  .collage-left figure { margin: 0; }
+  .collage-left figure.shift { margin-top: 38px; }
+  .collage-left img { width: 100%; height: 290px; object-fit: cover; display: block; }
+  .collage-left figcaption {
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 7px;
+  }
+  .founder-col { padding-top: 12px; }
+  .eyebrow {
+    font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze); font-weight: 600;
+  }
+  .founder-col h2 {
+    margin: 10px 0 16px; font-family: "Bodoni Moda", Georgia, serif; font-size: 42px;
+    line-height: 1.08; font-weight: 500;
+  }
+  .pillar {
+    padding: 15px 0; border-top: 1px solid var(--hairline);
+  }
+  .pillar strong {
+    display: block; font-family: "Bodoni Moda", Georgia, serif; font-size: 21px; color: var(--plum);
+  }
+  .pillar span { font-size: 14.5px; color: var(--muted); }
 
-section{padding:74px 0}
-h2{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(32px,4.2vw,48px);line-height:1.08;margin:0 0 12px;color:var(--plum)}
-.sub{color:var(--muted);max-width:58ch;margin:0 0 34px;font-size:16px}
+  /* Sleek Hairline-Ruled Price Ledger */
+  .ledger-band {
+    background: var(--champagne); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);
+    padding: 72px 32px;
+  }
+  .ledger-in { max-width: 1180px; margin: 0 auto; }
+  .ledger-top {
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 14px;
+    border-bottom: 1.5px solid var(--espresso); padding-bottom: 14px; margin-bottom: 36px;
+  }
+  .ledger-top h2 {
+    margin: 0; font-family: "Bodoni Moda", Georgia, serif; font-size: 42px; font-weight: 500;
+  }
+  .ledger-cols {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;
+  }
+  .l-group h3 {
+    margin: 0 0 12px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--plum); padding-bottom: 8px; border-bottom: 1px solid var(--espresso);
+  }
+  .p-row {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 11px 0; border-bottom: 1px solid var(--hairline); font-size: 14.5px;
+  }
+  .p-row small { display: block; font-size: 12px; color: var(--muted); }
+  .p-row strong { font-family: "Bodoni Moda", Georgia, serif; font-size: 18px; color: var(--espresso); white-space: nowrap; }
+  .policy-bar {
+    margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--hairline);
+    font-size: 13.5px; color: var(--muted);
+  }
 
-.ledger-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.ledger{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px}
-.ledger h3{font-family:'Playfair Display',serif;font-size:26px;margin:0 0 16px;padding-bottom:10px;border-bottom:1.5px solid var(--plum);color:var(--plum)}
-.l-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.l-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px dashed var(--line);font-size:15px}
-.l-list li:last-child{border-bottom:0;padding-bottom:0}
-.l-list small{display:block;font-size:12.5px;color:var(--muted)}
-.l-pr{font-family:'JetBrains Mono',monospace;font-size:13.5px;font-weight:500;color:var(--bronze-hi);white-space:nowrap}
-
-.policy{margin-top:26px;background:var(--cashmere);border:1px solid var(--line);border-radius:10px;padding:18px 22px;font-size:14px;color:var(--muted)}
-
-.story-band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.story-in{max-width:760px;margin:0 auto;text-align:center}
-
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.v-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:30px}
-.v-card h3{font-family:'Playfair Display',serif;font-size:28px;margin:0 0 14px}
-.hr{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-.hr:last-of-type{border-bottom:0}
-
-footer{background:var(--plum);color:#d7c6ce;padding:42px 0;font-size:13.5px}
-.foot-title{font-family:'Playfair Display',serif;font-size:21px;color:#fff;margin-bottom:8px}
-.credits{font-size:12px;color:#a58e99;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;margin-top:14px}
-
-@media(max-width:920px){
-  .ledger-grid,.ethos-grid{grid-template-columns:1fr}
-}
-@media(max-width:800px){
-  .nav-links{display:none}
-  .hero-grid,.salon-collage,.visit-grid{grid-template-columns:1fr}
-}
+  /* Visit & Hours */
+  .visit-in {
+    max-width: 1180px; margin: 0 auto; padding: 60px 32px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px;
+  }
+  .hr-row {
+    display: flex; justify-content: space-between; padding: 10px 0;
+    border-bottom: 1px solid var(--hairline); font-size: 15px;
+  }
+  footer {
+    background: var(--espresso); color: #bfb4b7; padding: 34px 32px 46px; font-size: 12.5px; line-height: 1.65;
+  }
+  .foot-in { max-width: 1180px; margin: 0 auto; }
+  footer strong { color: #fff; }
+  @media (max-width: 900px) {
+    .cover-photo img { height: 290px; }
+    .lookbook, .ledger-cols, .visit-in { grid-template-columns: 1fr; }
+    .collage-left figure.shift { margin-top: 0; }
+  }
 </style>
 </head>
 <body>
 <div class="prev-bar"><strong>Website Preview for Anew Luke Salon</strong> — Independent redesign demo prepared locally in Burbank. Booking &amp; chat widgets are in demo mode.</div>
 
-<header class="site-nav">
-  <div class="wrap nav-in">
-    <a href="#top">
-      <div class="brand-name">Anew Luke Salon</div>
-      <div class="brand-sub">Honolulu Ave · Montrose · Est. 2011</div>
-    </a>
-    <nav class="nav-links">
-      <a href="#menu">Service Menu</a>
-      <a href="#story">Our Story</a>
-      <a href="#visit">Visit</a>
-    </nav>
-    <div class="nav-act">
-      <a class="btn btn-out" href="tel:+18182481316">(818) 248-1316</a>
-      <button class="btn btn-plum" type="button" data-open-booking>Book Now</button>
+<div class="mag-folio">
+  <img class="mag-logo" src="../assets/real-anew-luke-salon-logo.png" alt="Anew Luke Salon wordmark logo from anewlukesalon.com">
+  <nav>
+    <a href="#lookbook">Lookbook &amp; Story</a>
+    <a href="#menu">Price Ledger</a>
+    <a href="#visit">Hours &amp; Visit</a>
+  </nav>
+  <a href="tel:+18182481316" style="font-weight:600">(818) 248-1316</a>
+</div>
+
+<header class="cover-head" id="top">
+  <h1>Anew Luke Salon</h1>
+  <div class="cover-deck">
+    <p><strong>Montrose Hair Haven · Est. 2011.</strong> Modern cuts, custom color, formaldehyde-free Cezanne smoothing and continuous education — on Honolulu Ave in Montrose.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <button class="btn-plum" type="button" data-open-booking>Book Appointment (Demo)</button>
+      <a class="btn-hair" href="tel:+18182481316">(818) 248-1316</a>
     </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">California · Since 2011 · Montrose Hair Haven</div>
-        <h1>Anew Luke <em>Salon</em></h1>
-        <p class="hero-lead">Modern cuts, custom color, formaldehyde-free Cezanne smoothing and continuous education — a welcoming hair haven right on Honolulu Ave in Montrose.</p>
-        <div class="hero-cta">
-          <button class="btn btn-plum" type="button" data-open-booking>Book an Appointment (Demo)</button>
-          <a class="btn btn-out" href="tel:+18182481316">(818) 248-1316</a>
-          <a class="btn btn-out" href="https://maps.google.com/?q=2418+Honolulu+Ave+Montrose+CA+91020" target="_blank" rel="noopener">Directions</a>
-        </div>
-      </div>
-      <div class="salon-collage">
-        <img class="tall" src="../assets/anew-luke-salon-interior.jpg" alt="Bright modern hair salon styling chairs and round mirrors">
-        <img class="sq" src="../assets/anew-luke-salon-tools.jpg" alt="Professional salon hair styling tools and care products">
-      </div>
-    </div>
-  </section>
+<div class="cover-photo">
+  <img src="../assets/anew-luke-salon-interior.jpg" alt="Modern hair salon styling chairs and round mirrors">
+</div>
 
-  <div class="ethos">
-    <div class="wrap ethos-grid">
-      <div class="e-item"><strong>100% Love &amp; Care</strong><span>Bringing the passion of our craft into real life for every guest in the chair.</span></div>
-      <div class="e-item"><strong>Essence of Virtue</strong><span>Rooted in honesty, integrity and lasting loyalty with our Montrose community.</span></div>
-      <div class="e-item"><strong>Innovation</strong><span>Modern cuts, upcoming fashion trends and ongoing continuous education.</span></div>
-    </div>
+<section class="lookbook" id="lookbook">
+  <div class="collage-left">
+    <figure>
+      <img src="../assets/real-anew-luke-salon-blonde.jpg" alt="Dimensional blonde layered blowout from anewlukesalon.com">
+      <figcaption>Blonde Color &amp; Layers · anewlukesalon.com</figcaption>
+    </figure>
+    <figure class="shift">
+      <img src="../assets/real-anew-luke-salon-brunette.jpg" alt="Rich brunette dimensional styling from anewlukesalon.com">
+      <figcaption>Custom Cut &amp; Blowout · anewlukesalon.com</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/real-anew-luke-salon-balayage.jpg" alt="Creative teal balayage color work from anewlukesalon.com">
+      <figcaption>Creative Balayage · anewlukesalon.com</figcaption>
+    </figure>
+    <figure class="shift">
+      <img src="../assets/real-anew-luke-salon-waves.jpg" alt="Soft highlighted waves from anewlukesalon.com">
+      <figcaption>Soft Highlights · anewlukesalon.com</figcaption>
+    </figure>
   </div>
 
-  <section id="menu">
-    <div class="wrap">
-      <div class="eyebrow">Service Ledger</div>
-      <h2>Hair, Color &amp; Treatments</h2>
-      <p class="sub">Transparent starting prices from Anew Luke Salon’s menu. Final pricing may vary based on hair density and length.</p>
-      <div class="ledger-grid">
-        <div class="ledger">
-          <h3>Hair</h3>
-          <ul class="l-list">
-            <li><span>Women’s Haircut</span><span class="l-pr">$65+</span></li>
-            <li><span>Men’s Haircut</span><span class="l-pr">$50</span></li>
-            <li><span>Bangs</span><span class="l-pr">$25</span></li>
-            <li><span>Simple Blow Dry Style</span><span class="l-pr">$45</span></li>
-          </ul>
-        </div>
-        <div class="ledger">
-          <h3>Color</h3>
-          <ul class="l-list">
-            <li><span>Base Color</span><span class="l-pr">$65 – $105</span></li>
-            <li><span>Partial Highlight</span><span class="l-pr">$125 – $175</span></li>
-            <li><span>Full Highlight</span><span class="l-pr">$175 – $215</span></li>
-            <li><span>Balayage</span><span class="l-pr">$275</span></li>
-            <li><span>Toner or Gloss</span><span class="l-pr">$65 – $85</span></li>
-            <li><span>Men’s Gray Blending</span><span class="l-pr">$40</span></li>
-            <li><span>Bleach + Tone Retouch</span><span class="l-pr">$195</span></li>
-          </ul>
-        </div>
-        <div class="ledger">
-          <h3>Treatments</h3>
-          <ul class="l-list">
-            <li><div><span>Hot Oil Treatment</span><small>Steam included</small></div><span class="l-pr">$65+</span></li>
-            <li><div><span>Cezanne Classic &amp; Ultimate Blonde</span><small>Formaldehyde-free</small></div><span class="l-pr">$300+</span></li>
-            <li><div><span>Cezanne Express Treatment</span><small>Formaldehyde-free</small></div><span class="l-pr">$225+</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="policy"><strong>Salon policy:</strong> All services are starting prices and may change depending on hair density and length. Please give at least 24–48 hours’ notice to cancel or reschedule; there is a 15-minute grace period, and a no-show incurs a $25 charge.</div>
-    </div>
-  </section>
+  <div class="founder-col">
+    <div class="eyebrow">Our Story · Founded by Shara Shahouni</div>
+    <h2>Craft, Virtue &amp; Modern Hair Since 2011</h2>
+    <p style="color:var(--muted);margin:0 0 24px">Since 2011, Anew Luke Salon has strived to excel in the hair game — blending modern cuts, upcoming fashion trends and ongoing continuous education. Our goal is to bring the passion of our craft into real life and share it with every valued guest.</p>
+    <div class="pillar"><strong>100% Love &amp; Care</strong><span>Bringing the passion of our craft into real life for every guest in the chair.</span></div>
+    <div class="pillar"><strong>Essence of Virtue</strong><span>Rooted in honesty, integrity and lasting loyalty with our Montrose community.</span></div>
+    <div class="pillar"><strong>Innovation</strong><span>Modern cuts, upcoming fashion trends and ongoing continuous education.</span></div>
+  </div>
+</section>
 
-  <section id="story" class="story-band">
-    <div class="wrap story-in">
-      <div class="eyebrow">Our Story</div>
-      <h2>Founded by Shara Shahouni</h2>
-      <p style="font-size:17px;color:var(--muted);margin:0 0 24px">Since 2011, Anew Luke Salon has strived to excel in the hair game — blending modern cuts, upcoming fashion trends and ongoing continuous education. Our goal is to bring the passion of our craft into real life and share it with every valued guest.</p>
-      <button class="btn btn-plum" type="button" data-open-booking>Book an Appointment (Demo)</button>
+<section class="ledger-band" id="menu">
+  <div class="ledger-in">
+    <div class="ledger-top">
+      <div>
+        <div class="eyebrow">Service Ledger</div>
+        <h2>Hair, Color &amp; Treatments</h2>
+      </div>
+      <span style="font-size:13.5px;color:var(--muted)">Transparent starting prices from anewlukesalon.com</span>
     </div>
-  </section>
 
-  <section id="visit">
-    <div class="wrap visit-grid">
-      <div class="v-card">
-        <div class="eyebrow">Salon Hours</div>
-        <h3>Tuesday – Saturday</h3>
-        <div class="hr"><span>Tuesday – Friday</span><strong>10:00 AM – 7:00 PM</strong></div>
-        <div class="hr"><span>Saturday</span><strong>9:00 AM – 6:00 PM</strong></div>
-        <div class="hr"><span>Sunday – Monday</span><strong>Closed</strong></div>
-        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 20px">Hours from the salon’s website — please call to confirm.</p>
-        <button class="btn btn-plum" type="button" data-open-booking>Book an Appointment (Demo)</button>
+    <div class="ledger-cols">
+      <div class="l-group">
+        <h3>Hair</h3>
+        <div class="p-row"><span>Women’s Haircut</span><strong>$65+</strong></div>
+        <div class="p-row"><span>Men’s Haircut</span><strong>$50</strong></div>
+        <div class="p-row"><span>Bangs</span><strong>$25</strong></div>
+        <div class="p-row"><span>Simple Blow Dry Style</span><strong>$45</strong></div>
       </div>
-      <div class="v-card">
-        <div class="eyebrow">Visit the Salon</div>
-        <h3>Honolulu Ave, Montrose</h3>
-        <p style="font-size:16.5px;font-weight:600;margin:0 0 8px">2418 Honolulu Ave<br>Montrose, CA 91020</p>
-        <p style="margin:0 0 20px"><a href="tel:+18182481316" style="font-weight:600;color:var(--bronze-hi)">(818) 248-1316</a></p>
-        <a class="btn btn-out" href="https://maps.google.com/?q=2418+Honolulu+Ave+Montrose+CA+91020" target="_blank" rel="noopener">Get Directions</a>
+
+      <div class="l-group">
+        <h3>Color</h3>
+        <div class="p-row"><span>Base Color</span><strong>$65 – $105</strong></div>
+        <div class="p-row"><span>Partial Highlight</span><strong>$125 – $175</strong></div>
+        <div class="p-row"><span>Full Highlight</span><strong>$175 – $215</strong></div>
+        <div class="p-row"><span>Balayage</span><strong>$275</strong></div>
+        <div class="p-row"><span>Toner or Gloss</span><strong>$65 – $85</strong></div>
+        <div class="p-row"><span>Men’s Gray Blending</span><strong>$40</strong></div>
+        <div class="p-row"><span>Bleach + Tone Retouch</span><strong>$195</strong></div>
+      </div>
+
+      <div class="l-group">
+        <h3>Treatments</h3>
+        <div class="p-row"><span>Hot Oil Treatment<small>Steam included</small></span><strong>$65+</strong></div>
+        <div class="p-row"><span>Cezanne Classic &amp; Ultimate Blonde<small>Formaldehyde-free</small></span><strong>$300+</strong></div>
+        <div class="p-row"><span>Cezanne Express Treatment<small>Formaldehyde-free</small></span><strong>$225+</strong></div>
       </div>
     </div>
-  </section>
-</main>
+
+    <div class="policy-bar">
+      <strong>Salon policy:</strong> All services are starting prices and may change depending on hair density and length. Please give at least 24–48 hours’ notice to cancel or reschedule; there is a 15-minute grace period, and a no-show incurs a $25 charge.
+    </div>
+  </div>
+</section>
+
+<section class="visit-in" id="visit">
+  <div>
+    <div class="eyebrow">Salon Hours</div>
+    <h2 style="font-family:'Bodoni Moda',Georgia,serif;font-size:34px;font-weight:500;margin:6px 0 14px">Tuesday – Saturday</h2>
+    <div class="hr-row"><span>Tuesday – Friday</span><strong>10:00 AM – 7:00 PM</strong></div>
+    <div class="hr-row"><span>Saturday</span><strong>9:00 AM – 6:00 PM</strong></div>
+    <div class="hr-row"><span>Sunday – Monday</span><strong>Closed</strong></div>
+    <p style="font-size:13px;color:var(--muted);margin-top:10px">Hours from anewlukesalon.com — please call to confirm.</p>
+  </div>
+  <div>
+    <div class="eyebrow">Visit the Salon</div>
+    <h2 style="font-family:'Bodoni Moda',Georgia,serif;font-size:34px;font-weight:500;margin:6px 0 14px">Honolulu Ave, Montrose</h2>
+    <div class="hr-row"><span>Address</span><strong>2418 Honolulu Ave, Montrose, CA 91020</strong></div>
+    <div class="hr-row"><span>Phone</span><a href="tel:+18182481316" style="color:var(--plum);font-weight:600;text-decoration:none">(818) 248-1316</a></div>
+    <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
+      <button class="btn-plum" type="button" data-open-booking>Book an Appointment (Demo)</button>
+      <a class="btn-hair" href="https://maps.google.com/?q=2418+Honolulu+Ave+Montrose+CA+91020" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</section>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-title">Anew Luke Salon · 2418 Honolulu Ave, Montrose, CA 91020 · (818) 248-1316</div>
-    <div>This is an independent preview, not the official website of Anew Luke Salon. Details come from the salon’s public website as of December 2026 — please call to confirm.</div>
-    <div class="credits">Image credits (illustrative stock photos, not photographed at this business): Modern hair salon chairs &amp; round mirrors and hair styling tools via Pexels (Pexels License; photo IDs 7750124 &amp; 10317444).</div>
+  <div class="foot-in">
+    <p><strong>Anew Luke Salon</strong> · 2418 Honolulu Ave, Montrose, CA 91020 · (818) 248-1316</p>
+    <p>This is an independent preview, not the official website of Anew Luke Salon. Details come from the salon’s public website (anewlukesalon.com) as of December 2026 — please call to confirm.</p>
+    <p>Image credits: Wordmark logo and all four hair-styling lookbook photos are real assets from anewlukesalon.com. The wide salon interior cover photo uses a Pexels stock fallback (photo ID 7750124; the official site’s homepage hero is an unrelated NYC skyline WordPress theme demo image).</p>
   </div>
 </footer>
 

@@ -1,144 +1,281 @@
 {
-  "dan-the-handyman": [
-    {
-      "file": "assets/dan-the-handyman-tools.jpg",
-      "what": "Stock photo of carpentry and repair tools in a workshop (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/set-of-carpentry-tools-in-workshop-5711873/",
-      "license": "Pexels License"
+  "generated": "2026-12-26",
+  "batch": 3,
+  "note": "Audit of real photos and logos pulled from each business's official website vs. local Pexels stock fallbacks where a site had no usable high-res photography or only third-party stock/theme demo images.",
+  "sites": {
+    "dan-the-handyman": {
+      "official_website": "https://www.heycalldan.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-dan-the-handyman-measure.jpg",
+          "source_url": "https://static.wixstatic.com/media/83c8c4_6b0f52c5b840455d8aa803635da73fe9~mv2.jpg",
+          "description": "Gloved hands measuring lumber with square and pencil (from heycalldan.com)",
+          "dimensions": "1600x1168"
+        },
+        {
+          "file": "../assets/real-dan-the-handyman-framing.jpg",
+          "source_url": "https://static.wixstatic.com/media/83c8c4_42656330c0d74523919bb4ac9348e4ab~mv2.jpg",
+          "description": "Craftsman working on interior wood framing and trim (from heycalldan.com)",
+          "dimensions": "1275x1400"
+        }
+      ],
+      "stock_fallbacks": []
     },
-    {
-      "file": "assets/dan-the-handyman-bench.jpg",
-      "what": "Stock photo of handyman carpentry tools on a wooden workbench (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/carpentry-tools-on-a-wooden-surface-5484718/",
-      "license": "Pexels License"
+    "flams-lock-and-key": {
+      "official_website": "https://www.flamslockandkey.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-flams-lock-and-key-vintage.jpg",
+          "source_url": "https://irp.cdn-website.com/54b22097/dms3rep/multi/opt/Flam-s+history+photo-1920w.jpg",
+          "description": "Historic black-and-white Flam's Key Service shop photograph (from flamslockandkey.com)",
+          "dimensions": "299x238"
+        },
+        {
+          "file": "../assets/real-flams-lock-and-key-storefront.jpg",
+          "source_url": "https://irp.cdn-website.com/54b22097/dms3rep/multi/opt/Flam-s+our+history+photo-1920w.jpg",
+          "description": "Sherman Oaks Flam's Lock and Key storefront photograph (from flamslockandkey.com)",
+          "dimensions": "300x237"
+        },
+        {
+          "file": "../assets/real-flams-lock-and-key-multlock.png",
+          "source_url": "https://irp.cdn-website.com/54b22097/dms3rep/multi/Mul-T-Lock_Logo.gif",
+          "description": "Mul-T-Lock hardware brand mark (from flamslockandkey.com)",
+          "dimensions": "407x168"
+        },
+        {
+          "file": "../assets/real-flams-lock-and-key-medeco.png",
+          "source_url": "https://irp.cdn-website.com/54b22097/dms3rep/multi/opt/Medeco_Logo-1920w.png",
+          "description": "Medeco ASSA ABLOY hardware brand mark (from flamslockandkey.com)",
+          "dimensions": "160x85"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/flams-lock-and-key-brass.jpg",
+          "source": "Pexels stock fallback (photo ID 7641991; official site's large banners are third-party GettyImages stock)",
+          "description": "Keys inserted in door lock cylinder (wide horizontal band)"
+        },
+        {
+          "file": "../assets/flams-lock-and-key-locks.jpg",
+          "source": "Pexels stock fallback (photo ID 6654806; official site's large banners are third-party GettyImages stock)",
+          "description": "Brass and silver commercial security locks close-up (wide horizontal band)"
+        }
+      ]
+    },
+    "allstate-auto-repair": {
+      "official_website": "https://allstateautorepair.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-allstate-auto-repair-front.jpg",
+          "source_url": "https://allstateautorepair.com/shared_resources/top.jpg",
+          "description": "Panoramic storefront photo of Allstate Auto Repair bays on Foothill Blvd (from allstateautorepair.com)",
+          "dimensions": "780x201"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/allstate-auto-repair-engine.jpg",
+          "source": "Pexels stock fallback (photo ID 6870313; official site only hosts a 780x201 header banner)",
+          "description": "Full-bleed garage poster hero background"
+        },
+        {
+          "file": "../assets/allstate-auto-repair-bay.jpg",
+          "source": "Pexels stock fallback (photo ID 13065689; official site only hosts a 780x201 header banner)",
+          "description": "Secondary auto service bay photograph"
+        }
+      ]
+    },
+    "petes-complete-auto": {
+      "official_website": "https://www.petescompleteautorepair.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-petes-complete-auto-team.jpg",
+          "source_url": "https://le-cdn.hibuwebsites.com/b799bfad84bf41d8a5aecbd344d92918/dms3rep/multi/opt/Untitled-1_02-1920w.jpg",
+          "description": "Pete's Complete Auto Repair team inside the Tujunga shop (from petescompleteautorepair.com)",
+          "dimensions": "1600x589"
+        },
+        {
+          "file": "../assets/real-petes-complete-auto-tires.jpg",
+          "source_url": "https://le-cdn.hibuwebsites.com/b799bfad84bf41d8a5aecbd344d92918/dms3rep/multi/opt/51684110491__3CC71872-A6B4-458C-9F3B-C85AC888FA6D-2880w.JPG",
+          "description": "Shop tire rack and Pete's Auto Repair & Smog signage (from petescompleteautorepair.com)",
+          "dimensions": "1600x1200"
+        },
+        {
+          "file": "../assets/real-petes-complete-auto-bay.jpg",
+          "source_url": "https://le-cdn.hibuwebsites.com/b799bfad84bf41d8a5aecbd344d92918/dms3rep/multi/opt/Untitled-3_02-1920w.jpg",
+          "description": "Panoramic view inside Pete's Complete Auto Repair lift bays (from petescompleteautorepair.com)",
+          "dimensions": "1600x269"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "belle-bakery-cafe": {
+      "official_website": "https://www.bellebakerycafe.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-belle-bakery-cafe-logo.png",
+          "source_url": "https://static.wixstatic.com/media/fe052b_251a77b1230e4a199eb305fb16ae8d44~mv2.png",
+          "description": "Belle Bakery Cafe line-art emblem logo (from bellebakerycafe.com)",
+          "dimensions": "400x381"
+        },
+        {
+          "file": "../assets/real-belle-bakery-cafe-croissants.jpg",
+          "source_url": "https://static.wixstatic.com/media/fe052b_0c83413fa2c344ab9f2fd1f371c395ecf000.jpg",
+          "description": "Freshly baked golden French croissants on sheet pan (from bellebakerycafe.com)",
+          "dimensions": "1600x900"
+        },
+        {
+          "file": "../assets/real-belle-bakery-cafe-kitchen.jpg",
+          "source_url": "https://static.wixstatic.com/media/fe052b_03f0f5020cb9408782a27139391013fb~mv2.jpg",
+          "description": "Baker with fresh tray of pastries inside Belle Bakery Cafe kitchen (from bellebakerycafe.com)",
+          "dimensions": "1400x1400"
+        },
+        {
+          "file": "../assets/real-belle-bakery-cafe-baguettes.jpg",
+          "source_url": "https://static.wixstatic.com/media/fe052b_33b0e140ab194cb58805c5c01ca01f68~mv2.jpg",
+          "description": "Daily vegan French baguettes (from bellebakerycafe.com)",
+          "dimensions": "1090x1200"
+        },
+        {
+          "file": "../assets/real-belle-bakery-cafe-tiramisu.jpg",
+          "source_url": "https://static.wixstatic.com/media/fe052b_0555ef66cc08453ba4e67527a7ecf5d3~mv2.jpg",
+          "description": "Alcohol-free tiramisu slice with coffee (from bellebakerycafe.com)",
+          "dimensions": "1200x1200"
+        },
+        {
+          "file": "../assets/real-belle-bakery-cafe-cupcakes.jpg",
+          "source_url": "https://static.wixstatic.com/media/fe052b_1a502fefbe9b4328a04013152c984b7a~mv2.jpg",
+          "description": "House cupcakes display (from bellebakerycafe.com)",
+          "dimensions": "1200x1200"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "byblos-mediterranean-bakery": {
+      "official_website": "https://www.byblosmb.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-byblos-logo.png",
+          "source_url": "https://www.blizzstatic.com/dynamicmedia/image/263/555e790d815ef.png",
+          "description": "Byblos Mediterranean Bakery Phoenician ship & cedar logo (from byblosmb.com)",
+          "dimensions": "300x300"
+        },
+        {
+          "file": "../assets/real-byblos-platter.jpg",
+          "source_url": "https://blizzstatic.com/dynamicmedia/image/263/5f7522329ead2.jpg",
+          "description": "Mediterranean catering wrap & flatbread platter (from byblosmb.com)",
+          "dimensions": "1475x1600"
+        },
+        {
+          "file": "../assets/real-byblos-flatbread.jpg",
+          "source_url": "https://blizzstatic.com/dynamicmedia/image/263/5f751a8137216.jpg",
+          "description": "Fresh stone-oven flatbread (from byblosmb.com)",
+          "dimensions": "1333x1400"
+        },
+        {
+          "file": "../assets/real-byblos-mezze.jpg",
+          "source_url": "https://blizzstatic.com/dynamicmedia/image/263/5f752031b6cc7.jpg",
+          "description": "Cheese and za'atar triangles with fresh mint platter (from byblosmb.com)",
+          "dimensions": "1343x1400"
+        },
+        {
+          "file": "../assets/real-byblos-kibbeh.jpg",
+          "source_url": "https://blizzstatic.com/dynamicmedia/image/263/5f6bdb50d8be8.jpg",
+          "description": "Kibbeh, hummus, and Mediterranean salad plate (from byblosmb.com)",
+          "dimensions": "1400x1258"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "studio-city-chiropractors": {
+      "official_website": "https://www.studiocitychiropractors.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-studio-city-chiropractors-logo.png",
+          "source_url": "https://static.wixstatic.com/media/24ba95_fdc7a9d96c0041bb989dffa72f695339~mv2.png",
+          "description": "Studio City Chiropractors skyline wordmark logo (from studiocitychiropractors.com)",
+          "dimensions": "800x293"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-lobby.jpg",
+          "source_url": "https://static.wixstatic.com/media/24ba95_dfcdb1b47b3b467d94f5da07f0417672~mv2.png",
+          "description": "Sunlit clinic reception lobby on Ventura Blvd (from studiocitychiropractors.com)",
+          "dimensions": "1600x1398"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-room.jpg",
+          "source_url": "https://static.wixstatic.com/media/24ba95_03894080382f4fdeb6211551e9a6356e~mv2.png",
+          "description": "Private chiropractic treatment room with adjusting table (from studiocitychiropractors.com)",
+          "dimensions": "935x1400"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-manual.jpg",
+          "source_url": "https://static.wixstatic.com/media/11062b_ccb95aacf1e04a4aa7336997baeceb0b~mv2.jpg",
+          "description": "Hands-on manual chiropractic therapy (from studiocitychiropractors.com)",
+          "dimensions": "934x1400"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-cupping.jpg",
+          "source_url": "https://static.wixstatic.com/media/11062b_1cd33a811c224c289d977190d0c81efc~mv2.jpg",
+          "description": "Cupping therapy recovery session (from studiocitychiropractors.com)",
+          "dimensions": "1400x933"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-care.jpg",
+          "source_url": "https://static.wixstatic.com/media/24ba95_aeb9a89ed3e647908a1f9ea8b2023112~mv2.jpg",
+          "description": "Clinical shoulder mobility examination inside the studio (from studiocitychiropractors.com)",
+          "dimensions": "1170x1120"
+        },
+        {
+          "file": "../assets/real-studio-city-chiropractors-rehab.jpg",
+          "source_url": "https://static.wixstatic.com/media/11062b_4a440473579d4c3f88605cc386c3075c~mv2.jpg",
+          "description": "Rehabilitative exercise session (from studiocitychiropractors.com)",
+          "dimensions": "1400x934"
+        }
+      ],
+      "stock_fallbacks": []
+    },
+    "anew-luke-salon": {
+      "official_website": "https://anewlukesalon.com",
+      "real_site_assets": [
+        {
+          "file": "../assets/real-anew-luke-salon-logo.png",
+          "source_url": "https://anewlukesalon.com/wp-content/uploads/2023/03/12x12-logo.png",
+          "description": "Anew Luke Salon wordmark logo (from anewlukesalon.com)",
+          "dimensions": "600x600"
+        },
+        {
+          "file": "../assets/real-anew-luke-salon-blonde.jpg",
+          "source_url": "https://i0.wp.com/anewlukesalon.com/wp-content/uploads/2023/04/276231264_4430285460404932_7072663804",
+          "description": "Blonde layered blowout lookbook photo (from anewlukesalon.com)",
+          "dimensions": "1200x1200"
+        },
+        {
+          "file": "../assets/real-anew-luke-salon-brunette.jpg",
+          "source_url": "https://i0.wp.com/anewlukesalon.com/wp-content/uploads/2023/04/277559506_4465671973532947_2929157290",
+          "description": "Dimensional brunette cut and styling lookbook photo (from anewlukesalon.com)",
+          "dimensions": "1200x1200"
+        },
+        {
+          "file": "../assets/real-anew-luke-salon-balayage.jpg",
+          "source_url": "https://i0.wp.com/anewlukesalon.com/wp-content/uploads/2023/04/200036751_3584104135023073_8582103432",
+          "description": "Creative teal balayage color lookbook photo (from anewlukesalon.com)",
+          "dimensions": "1200x1200"
+        },
+        {
+          "file": "../assets/real-anew-luke-salon-waves.jpg",
+          "source_url": "https://i0.wp.com/anewlukesalon.com/wp-content/uploads/2023/04/291839749_4715712825195526_3997269455",
+          "description": "Soft highlighted waves lookbook photo (from anewlukesalon.com)",
+          "dimensions": "1200x1200"
+        }
+      ],
+      "stock_fallbacks": [
+        {
+          "file": "../assets/anew-luke-salon-interior.jpg",
+          "source": "Pexels stock fallback (photo ID 7750124; official site's homepage hero is an unrelated NYC skyline WordPress theme demo image)",
+          "description": "Wide salon interior cover photo"
+        }
+      ]
     }
-  ],
-  "flams-lock-and-key": [
-    {
-      "file": "assets/flams-lock-and-key-brass.jpg",
-      "what": "Stock photo of keys inserted into a door lock (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/keys-inserted-in-the-lock-of-a-door-7641991/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/flams-lock-and-key-locks.jpg",
-      "what": "Stock photo of brass and silver security locks in close-up (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/silver-and-gold-locks-in-close-up-photography-6654806/",
-      "license": "Pexels License"
-    }
-  ],
-  "allstate-auto-repair": [
-    {
-      "file": "assets/allstate-auto-repair-engine.jpg",
-      "what": "Stock photo of a mechanic checking a car engine in a clean bay (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/mechanic-checking-the-engine-of-a-car-6870313/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/allstate-auto-repair-bay.jpg",
-      "what": "Stock photo of an auto technician servicing a vehicle (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/close-up-of-mechanic-working-on-car-13065689/",
-      "license": "Pexels License"
-    }
-  ],
-  "petes-complete-auto": [
-    {
-      "file": "assets/petes-complete-auto-wheel.jpg",
-      "what": "Stock photo of a technician servicing a car wheel and tire (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/man-changing-a-car-tire-3806249/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/petes-complete-auto-garage.jpg",
-      "what": "Stock photo of tire and brake service in an auto garage (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/man-fixing-the-tire-of-a-car-11198985/",
-      "license": "Pexels License"
-    }
-  ],
-  "belle-bakery-cafe": [
-    {
-      "file": "assets/belle-bakery-cafe-croissants.jpg",
-      "what": "Stock photo of a French cafe pastry and breakfast spread (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/delicious-french-cafe-breakfast-spread-34517063/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/belle-bakery-cafe-coffee.jpg",
-      "what": "Stock photo of freshly baked golden French croissants (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/food-france-morning-breakfast-2135/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/belle-bakery-cafe-cake.jpg",
-      "what": "Stock photo of cake slice, pastries, and coffee at a bakery cafe (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/cozy-coffee-break-with-pastries-and-cake-36641953/",
-      "license": "Pexels License"
-    }
-  ],
-  "byblos-mediterranean-bakery": [
-    {
-      "file": "assets/byblos-mediterranean-bakery-mezze.jpg",
-      "what": "Stock photo of hummus, falafel, and warm pita breads on a table (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/shakshouka-falafel-hummus-and-pita-breads-on-the-table-6275158/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/byblos-mediterranean-bakery-kebab.jpg",
-      "what": "Stock photo of grilled kebab served on warm flatbread (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/cooked-kebab-on-a-flatbread-14457215/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/byblos-mediterranean-bakery-spread.jpg",
-      "what": "Stock photo of seasoned Mediterranean flatbread and grilled meat (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/meat-on-top-of-a-pita-bread-5175618/",
-      "license": "Pexels License"
-    }
-  ],
-  "studio-city-chiropractors": [
-    {
-      "file": "assets/studio-city-chiropractors-room.jpg",
-      "what": "Stock photo of a sunlit treatment table in a calm therapy room (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/a-massage-table-near-the-window-blinds-6560308/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/studio-city-chiropractors-studio.jpg",
-      "what": "Stock photo of a clean modern chiropractic and wellness treatment room (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/new-treatment-room-16571739/",
-      "license": "Pexels License"
-    }
-  ],
-  "anew-luke-salon": [
-    {
-      "file": "assets/anew-luke-salon-interior.jpg",
-      "what": "Stock photo of hair salon styling chairs in front of round mirrors (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/leather-chairs-in-front-of-round-mirrors-7750124/",
-      "license": "Pexels License"
-    },
-    {
-      "file": "assets/anew-luke-salon-tools.jpg",
-      "what": "Stock photo of professional hair styling tools and salon products (not photographed at this business)",
-      "by": "Pexels contributor",
-      "source": "https://www.pexels.com/photo/hairdresser-tools-and-cosmetics-10317444/",
-      "license": "Pexels License"
-    }
-  ]
+  }
 }
